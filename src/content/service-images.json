@@ -1,0 +1,27 @@
+{
+  "demenagement": {
+    "url": "https://images.unsplash.com/photo-1600518462881-9169a4d4d040?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Équipe de déménagement chargeant des cartons et du mobilier",
+    "credit": "Unsplash"
+  },
+  "transport-marchandises": {
+    "url": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Transport et logistique de marchandises",
+    "credit": "Unsplash"
+  },
+  "nettoyage": {
+    "url": "https://images.unsplash.com/photo-1628177142948-61c6983ae399?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Prestation de nettoyage professionnel",
+    "credit": "Unsplash"
+  },
+  "renovation": {
+    "url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Travaux de rénovation intérieure",
+    "credit": "Unsplash"
+  },
+  "hero": {
+    "url": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1600&q=80",
+    "alt": "Camion de déménagement et intervention sur site",
+    "credit": "Unsplash"
+  }
+}

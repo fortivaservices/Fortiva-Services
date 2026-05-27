@@ -1,0 +1,38 @@
+import siteContent from "@/content/site.json";
+import servicesContent from "@/content/services.json";
+import supportingServicesContent from "@/content/supporting-services.json";
+import type { Service, SiteContent, SupportingService } from "@/types";
+
+export function getSiteContent(): SiteContent {
+  return siteContent as SiteContent;
+}
+
+export function getAllServices(): Service[] {
+  return (servicesContent as Service[]).sort((a, b) => a.order - b.order);
+}
+
+export function getFeaturedServices(): Service[] {
+  return getAllServices().filter((service) => service.featured);
+}
+
+export function getServiceBySlug(slug: string): Service | undefined {
+  return getAllServices().find((service) => service.slug === slug);
+}
+
+export function getServiceSlugs(): string[] {
+  return getAllServices().map((service) => service.slug);
+}
+
+export function getAllSupportingServices(): SupportingService[] {
+  return (supportingServicesContent as SupportingService[]).sort(
+    (a, b) => a.order - b.order,
+  );
+}
+
+export function getSupportingServicesByParent(
+  parentSlug: string,
+): SupportingService[] {
+  return getAllSupportingServices().filter(
+    (service) => service.parentSlug === parentSlug,
+  );
+}

@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "demenagement",
+    "title": "Déménagement",
+    "shortDescription": "Déménagements résidentiels et professionnels à Genève et dans la région, planifiés avec soin.",
+    "icon": "truck",
+    "featured": true,
+    "order": 1,
+    "hero": {
+      "eyebrow": "Service",
+      "headline": "Déménagement",
+      "subheadline": "Un déménagement sans stress, de l'emballage à l'installation dans vos nouveaux locaux — particuliers et entreprises."
+    },
+    "overview": "Fortiva Services accompagne vos déménagements résidentiels et professionnels à Genève et dans la région, de A à Z. Emballage, transport, manutention et remise en place : nous organisons chaque étape pour protéger vos biens et respecter vos délais.",
+    "benefits": [
+      "Devis gratuit et visite sur site pour estimer précisément votre projet",
+      "Emballage et protection du mobilier, des équipements et des objets fragiles",
+      "Équipe formée à la manutention et au transport sécurisé",
+      "Déménagements à Genève, dans le canton et les communes voisines"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Évaluation",
+        "description": "Nous analysons vos besoins, le volume à déménager et les contraintes d'accès pour établir un devis détaillé."
+      },
+      {
+        "step": "02",
+        "title": "Planification",
+        "description": "Nous définissons le calendrier, les ressources et le matériel nécessaires pour une exécution fluide."
+      },
+      {
+        "step": "03",
+        "title": "Déménagement",
+        "description": "Notre équipe prend en charge le chargement, le transport et la livraison de vos biens en toute sécurité."
+      },
+      {
+        "step": "04",
+        "title": "Installation",
+        "description": "Nous remettons en place votre mobilier et vos équipements selon vos instructions, prêts à l'emploi."
+      }
+    ],
+    "cta": {
+      "headline": "Un déménagement à planifier ?",
+      "description": "Contactez-nous pour un devis gratuit et une date d'intervention adaptée à votre calendrier.",
+      "button": "Demander un devis"
+    }
+  },
+  {
+    "slug": "transport-marchandises",
+    "title": "Transport de marchandises",
+    "shortDescription": "Transport fiable de marchandises à Genève et dans la région, adapté à vos volumes et délais.",
+    "icon": "cargo",
+    "featured": true,
+    "order": 2,
+    "hero": {
+      "eyebrow": "Service",
+      "headline": "Transport de marchandises",
+      "subheadline": "Des solutions de transport adaptées à vos volumes, vos délais et vos contraintes logistiques."
+    },
+    "overview": "Fortiva Services assure le transport de marchandises et de matériel pour les professionnels et les particuliers à Genève et dans la région lémanique. Livraisons ponctuelles ou régulières, nous adaptons nos moyens à la nature de vos produits et à vos exigences de délai.",
+    "benefits": [
+      "Transport de colis, palettes et charges volumineuses",
+      "Planification flexible selon vos créneaux de livraison",
+      "Manutention et chargement pris en charge par nos équipes",
+      "Suivi clair de la prise en charge à la livraison"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Prise de brief",
+        "description": "Nous identifions le type de marchandise, les volumes, les points de départ et d'arrivée."
+      },
+      {
+        "step": "02",
+        "title": "Organisation",
+        "description": "Nous planifions le véhicule, l'équipe et le créneau d'intervention les plus adaptés."
+      },
+      {
+        "step": "03",
+        "title": "Transport",
+        "description": "Vos marchandises sont chargées, sécurisées et transportées dans le respect des délais convenus."
+      },
+      {
+        "step": "04",
+        "title": "Livraison",
+        "description": "Remise sur site, déchargement et confirmation de la bonne réception de la marchandise."
+      }
+    ],
+    "cta": {
+      "headline": "Besoin de transporter des marchandises ?",
+      "description": "Décrivez-nous votre besoin et recevez une proposition adaptée à votre flux logistique.",
+      "button": "Obtenir un devis"
+    }
+  },
+  {
+    "slug": "nettoyage",
+    "title": "Nettoyage",
+    "shortDescription": "Nettoyage professionnel de locaux à Genève et dans la région, avec des résultats visibles et durables.",
+    "icon": "sparkle",
+    "featured": true,
+    "order": 3,
+    "hero": {
+      "eyebrow": "Service",
+      "headline": "Nettoyage",
+      "subheadline": "Des prestations de nettoyage rigoureuses pour des espaces propres, sains et accueillants."
+    },
+    "overview": "Fortiva Services propose des prestations de nettoyage pour bureaux, commerces, locaux professionnels et espaces après travaux à Genève et dans le canton. Nous adaptons la fréquence, les méthodes et les produits à la nature de vos surfaces et à vos exigences.",
+    "benefits": [
+      "Nettoyage régulier ou ponctuel selon vos besoins",
+      "Intervention en bureaux, commerces et locaux professionnels",
+      "Nettoyage après déménagement, travaux ou rénovation",
+      "Équipes équipées de matériel professionnel adapté"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Diagnostic",
+        "description": "Nous évaluons la surface, le type de locaux et le niveau de prestation attendu."
+      },
+      {
+        "step": "02",
+        "title": "Proposition",
+        "description": "Nous définissons la fréquence, le périmètre d'intervention et le devis correspondant."
+      },
+      {
+        "step": "03",
+        "title": "Intervention",
+        "description": "Notre équipe intervient avec méthode, en respectant vos horaires et vos contraintes d'accès."
+      },
+      {
+        "step": "04",
+        "title": "Contrôle",
+        "description": "Nous vérifions la qualité du résultat et ajustons la prestation si nécessaire."
+      }
+    ],
+    "cta": {
+      "headline": "Des locaux à entretenir ?",
+      "description": "Parlez-nous de vos espaces et obtenez une offre de nettoyage sur mesure.",
+      "button": "Demander un devis"
+    }
+  },
+  {
+    "slug": "renovation",
+    "title": "Rénovation",
+    "shortDescription": "Rénovation intérieure à Genève et dans la région, menée avec rigueur du devis à la livraison.",
+    "icon": "tools",
+    "featured": true,
+    "order": 4,
+    "hero": {
+      "eyebrow": "Service",
+      "headline": "Rénovation",
+      "subheadline": "Rénovation et aménagement de vos espaces intérieurs, avec un suivi clair à chaque étape du projet."
+    },
+    "overview": "Fortiva Services réalise des travaux de rénovation intérieure pour particuliers et professionnels à Genève et dans la région : rafraîchissement, remise en état, aménagement et finitions. Nous coordonnons les interventions pour livrer un résultat soigné, dans les délais convenus.",
+    "benefits": [
+      "Rénovation de bureaux, commerces et logements",
+      "Travaux de peinture, finitions et aménagements intérieurs",
+      "Coordination des étapes pour limiter les interruptions",
+      "Devis détaillé et suivi transparent du chantier"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Consultation",
+        "description": "Nous échangeons sur vos objectifs, visitons les locaux et identifions l'étendue des travaux."
+      },
+      {
+        "step": "02",
+        "title": "Devis",
+        "description": "Nous établissons un devis détaillé avec le planning prévisionnel d'intervention."
+      },
+      {
+        "step": "03",
+        "title": "Travaux",
+        "description": "Nos équipes interviennent selon le calendrier défini, avec un suivi régulier de l'avancement."
+      },
+      {
+        "step": "04",
+        "title": "Livraison",
+        "description": "Réception du chantier, finitions et remise des espaces prêts à être utilisés."
+      }
+    ],
+    "cta": {
+      "headline": "Un projet de rénovation en vue ?",
+      "description": "Décrivez-nous votre projet et recevez une estimation adaptée à vos travaux.",
+      "button": "Demander un devis"
+    }
+  }
+]

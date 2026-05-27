@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "debarras",
+    "title": "Débarras",
+    "shortDescription": "Vidage et débarras de caves, greniers, bureaux et locaux commerciaux à Genève et dans la région.",
+    "icon": "box",
+    "parentSlug": "demenagement",
+    "order": 1
+  },
+  {
+    "slug": "manutention",
+    "title": "Manutention",
+    "shortDescription": "Manutention professionnelle pour charges lourdes, équipements et mobilier — en toute sécurité.",
+    "icon": "lift",
+    "parentSlug": "demenagement",
+    "order": 2
+  },
+  {
+    "slug": "montage-demontage",
+    "title": "Montage & démontage",
+    "shortDescription": "Montage et démontage de mobilier, armoires et équipements avant ou après déménagement.",
+    "icon": "tools",
+    "parentSlug": "demenagement",
+    "order": 3
+  },
+  {
+    "slug": "transport-ponctuel",
+    "title": "Transport ponctuel",
+    "shortDescription": "Livraisons et transports ponctuels pour particuliers et entreprises, selon vos créneaux.",
+    "icon": "cargo",
+    "parentSlug": "transport-marchandises",
+    "order": 4
+  },
+  {
+    "slug": "evacuation",
+    "title": "Évacuation & enlèvement",
+    "shortDescription": "Enlèvement et évacuation de matériel, encombrants et déchets encombrants en toute conformité.",
+    "icon": "truck",
+    "parentSlug": "transport-marchandises",
+    "order": 5
+  },
+  {
+    "slug": "nettoyage-fin-bail",
+    "title": "Nettoyage de fin de bail",
+    "shortDescription": "Remise en état complète de logements et bureaux en fin de bail, selon les exigences requises.",
+    "icon": "sparkle",
+    "parentSlug": "nettoyage",
+    "order": 6
+  }
+]

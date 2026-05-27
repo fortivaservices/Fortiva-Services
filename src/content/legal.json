@@ -1,0 +1,20 @@
+{
+  "operator": {
+    "tradeName": "Fortiva Services",
+    "legalName": "Fortiva Services BOLANOS SALCEDO",
+    "legalForm": "Entreprise individuelle",
+    "uid": "",
+    "streetAddress": "",
+    "postalCode": "",
+    "city": "Genève",
+    "country": "Suisse",
+    "email": "info@fortivaservices.com",
+    "phone": "+41 76 794 22 17",
+    "website": "https://fortivaservices.com",
+    "responsiblePerson": "Camilo Bolanos",
+    "dataProtectionContact": "info@fortivaservices.com",
+    "hostingProvider": "Vercel Inc.",
+    "hostingAddress": "440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis"
+  },
+  "lastUpdated": "2026-05-23"
+}

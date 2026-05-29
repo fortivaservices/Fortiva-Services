@@ -1,8 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { LogoBadge } from "@/components/layout/logo";
 import { ServiceIcon } from "@/components/ui/service-icon";
 import { getServiceImage } from "@/lib/service-images";
+import { getSiteContent } from "@/lib/content";
 
 interface PillarServiceCardProps {
   slug: string;
@@ -23,6 +25,7 @@ export function PillarServiceCard({
 }: PillarServiceCardProps) {
   const number = String(index + 1).padStart(2, "0");
   const image = getServiceImage(slug);
+  const { name: siteName } = getSiteContent();
 
   return (
     <Link
@@ -54,9 +57,12 @@ export function PillarServiceCard({
           </span>
           <ServiceIcon icon={icon} variant="inverse" />
         </div>
-        <p className="absolute right-4 top-4 rounded-full bg-white/15 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-content-inverse backdrop-blur-sm">
-          Fortiva Services
-        </p>
+        <div className="absolute right-4 top-4 flex items-center gap-2 rounded-full bg-white/20 px-2.5 py-1 backdrop-blur-sm">
+          <LogoBadge siteName={siteName} />
+          <span className="text-[10px] font-semibold uppercase tracking-wider text-content-inverse">
+            Fortiva
+          </span>
+        </div>
       </div>
 
       <div className="flex flex-1 flex-col p-6 sm:p-7">

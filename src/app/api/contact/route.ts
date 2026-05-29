@@ -23,25 +23,25 @@ export async function POST(request: Request) {
     );
   }
 
+  const data = validation.data;
+
+  if (!process.env.RESEND_API_KEY) {
+    console.info("[Contact Form — DEMO MODE]", {
+      ...data,
+      submittedAt: new Date().toISOString(),
+    });
+
+    return NextResponse.json({
+      success: true,
+      message: "Message reçu (mode démo — voir console serveur)",
+    });
+  }
+
   try {
-    await sendContactEmail(validation.data);
+    await sendContactEmail(data);
   } catch (error) {
     const message =
       error instanceof Error ? error.message : "Erreur d'envoi inconnue";
-
-    if (message === "MISSING_RESEND_API_KEY") {
-      console.error(
-        "[Contact Form] RESEND_API_KEY is not configured. Set it in your environment variables.",
-      );
-      return NextResponse.json(
-        {
-          success: false,
-          message:
-            "Le service d'envoi n'est pas configuré. Veuillez nous écrire directement à info@fortivaservices.com.",
-        },
-        { status: 503 },
-      );
-    }
 
     console.error("[Contact Form] Email delivery failed:", message);
     return NextResponse.json(

@@ -1,6 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { DarkSection } from "@/components/ui/dark-section";
-import { FadeIn, StaggerContainer, StaggerItem } from "@/components/ui/motion";
+import { FadeIn, StaggerContainer, StaggerItem, SectionReveal } from "@/components/ui/motion";
 
 interface TrustBarProps {
   items: Array<{ label: string; detail: string }>;
@@ -8,7 +8,7 @@ interface TrustBarProps {
 
 export function TrustBar({ items }: TrustBarProps) {
   return (
-    <section className="border-y border-surface-border bg-surface-elevated">
+    <SectionReveal className="border-y border-surface-border bg-surface-elevated">
       <Container>
         <StaggerContainer className="grid grid-cols-1 divide-y divide-surface-border sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:grid-cols-4">
           {items.map((item) => (
@@ -26,7 +26,7 @@ export function TrustBar({ items }: TrustBarProps) {
           ))}
         </StaggerContainer>
       </Container>
-    </section>
+    </SectionReveal>
   );
 }
 

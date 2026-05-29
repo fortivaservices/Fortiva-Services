@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Fortiva Services">
+  <rect width="320" height="320" rx="24" fill="#ffffff"/>
+  <text x="160" y="118" text-anchor="middle" fill="#002699" font-family="Georgia, serif" font-size="88" font-weight="700">FS</text>
+  <text x="160" y="188" text-anchor="middle" fill="#002699" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="6">FORTIVA</text>
+  <line x1="72" y1="202" x2="248" y2="202" stroke="#b8944f" stroke-width="2"/>
+  <text x="160" y="238" text-anchor="middle" fill="#002699" font-family="Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="8">SERVICES</text>
+</svg>

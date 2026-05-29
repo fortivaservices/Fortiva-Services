@@ -1,6 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { StaggerContainer, StaggerItem, FadeIn } from "@/components/ui/motion";
+import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover } from "@/components/ui/motion";
 import { cn } from "@/lib/utils";
 import type { ReviewsContent } from "@/types";
 
@@ -47,13 +47,15 @@ export function ReviewsSection({
       }
     >
       <Container>
-        <SectionHeading
-          eyebrow={reviews.eyebrow}
-          headline={reviews.headline}
-          description={reviews.description}
-          align={compact ? "left" : "center"}
-          className={compact ? "max-w-3xl" : "mx-auto max-w-3xl"}
-        />
+        <FadeIn>
+          <SectionHeading
+            eyebrow={reviews.eyebrow}
+            headline={reviews.headline}
+            description={reviews.description}
+            align={compact ? "left" : "center"}
+            className={compact ? "max-w-3xl" : "mx-auto max-w-3xl"}
+          />
+        </FadeIn>
 
         <StaggerContainer
           className={cn(
@@ -62,10 +64,12 @@ export function ReviewsSection({
               ? "sm:grid-cols-2"
               : "sm:grid-cols-2 xl:grid-cols-4",
           )}
+          stagger={0.12}
         >
           {items.map((item, index) => (
             <StaggerItem key={`${item.author}-${index}`}>
-              <article className="hover-lift flex h-full flex-col rounded-2xl border border-surface-border bg-surface-elevated p-6 shadow-soft sm:p-7">
+              <ScaleOnHover scale={1.02}>
+                <article className="flex h-full flex-col rounded-2xl border border-surface-border bg-surface-elevated p-6 shadow-soft sm:p-7">
                 <StarRating />
                 <blockquote className="mt-5 flex-1 text-base leading-relaxed text-content">
                   <p>&laquo;&nbsp;{item.quote}&nbsp;&raquo;</p>
@@ -82,6 +86,7 @@ export function ReviewsSection({
                   </p>
                 </footer>
               </article>
+              </ScaleOnHover>
             </StaggerItem>
           ))}
         </StaggerContainer>

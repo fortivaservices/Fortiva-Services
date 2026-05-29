@@ -2,7 +2,7 @@
   "name": "Fortiva Services",
   "legalName": "Fortiva Services BOLANOS SALCEDO",
   "tagline": "Déménagement, transport, nettoyage et rénovation à Genève",
-  "description": "Fortiva Services — entreprise genevoise spécialisée en déménagement, transport de marchandises, nettoyage et rénovation. Interventions pour particuliers, PME, commerces et syndics dans le canton de Genève et la région lémanique. Devis gratuit, réponse sous 24 h.",
+  "description": "Fortiva Services — déménagement Genève, nettoyage Genève, rénovation Genève et transport marchandises Genève. Entreprise genevoise pour particuliers, PME, commerces et syndics. Devis gratuit, réponse sous 12 h.",
   "url": "https://fortivaservices.com",
   "footerTagline": "Entreprise de services basée à Genève, Fortiva Services accompagne particuliers et professionnels avec rigueur, réactivité et un interlocuteur unique — du devis à la livraison.",
   "serviceArea": {
@@ -13,11 +13,11 @@
   },
   "contact": {
     "email": "info@fortivaservices.com",
-    "phone": "+41 76 794 22 17",
-    "phoneTel": "+41767942217",
-    "address": "Genève, canton de Genève, Suisse",
+    "phone": "+41 78 268 96 00",
+    "phoneTel": "+41782689600",
+    "address": "Rue de Montchoisy 34, 1207 Genève",
     "hours": "Lundi – vendredi, sur rendez-vous",
-    "responseTime": "Réponse sous 24 heures ouvrées"
+    "responseTime": "Réponse sous 12 heures ouvrées"
   },
   "social": {
     "linkedin": "",
@@ -52,7 +52,6 @@
     "hours": "Disponibilité",
     "responseTime": "Délai de réponse",
     "serviceArea": "Zone d'intervention",
-    "mapPlaceholder": "Plan d'accès disponible sur demande",
     "teamPhotoPlaceholder": "Réalisations et équipes — visuels à venir"
   },
   "legal": {
@@ -66,7 +65,7 @@
     "privacyPolicyUrl": "/politique-de-confidentialite",
     "termsUrl": "/mentions-legales",
     "cookiesPolicyUrl": "/politique-cookies",
-    "legalNotice": "Fortiva Services BOLANOS SALCEDO · Entreprise individuelle · Genève, Suisse · Responsable de publication : Camilo Bolanos"
+    "legalNotice": "Fortiva Services BOLANOS SALCEDO · Entreprise individuelle · Rue de Montchoisy 34, 1207 Genève · Responsable de publication : Camilo Bolanos"
   },
   "cookieConsent": {
     "message": "Nous utilisons uniquement des cookies et stockages locaux strictement nécessaires au fonctionnement du site et à la mémorisation de vos préférences. Aucun outil d'analyse ou de publicité n'est activé à ce jour.",
@@ -133,8 +132,8 @@
   "home": {
     "hero": {
       "eyebrow": "Entreprise de services · Genève",
-      "headline": "Déménagement, transport, nettoyage et rénovation",
-      "subheadline": "Fortiva Services intervient sur le terrain pour les particuliers, PME, commerces et syndics. Devis gratuit, équipes organisées et réponse sous 24 h ouvrées dans le canton de Genève et la région lémanique.",
+      "headline": "Déménagement, nettoyage, rénovation et transport à Genève",
+      "subheadline": "Fortiva Services intervient sur le terrain pour les particuliers, PME, commerces et syndics. Devis gratuit, équipes organisées et réponse sous 12 h ouvrées dans le canton de Genève et la région lémanique.",
       "primaryCta": "Demander un devis gratuit",
       "secondaryCta": "Nos prestations"
     },
@@ -147,7 +146,7 @@
     "stats": [
       { "value": "4", "label": "Pôles d'expertise" },
       { "value": "Genève", "label": "Ancrage cantonal" },
-      { "value": "24 h", "label": "Réponse ouvrée garantie" }
+      { "value": "12 h", "label": "Réponse ouvrée garantie" }
     ],
     "features": {
       "eyebrow": "Comment nous travaillons",
@@ -176,7 +175,7 @@
       "headline": "Un projet à Genève ou dans la région ?",
       "description": "Décrivez-nous votre besoin — déménagement, transport, nettoyage ou travaux. Nous revenons vers vous avec un devis gratuit et un créneau d'intervention.",
       "button": "Demander un devis",
-      "note": "Devis gratuit · Réponse sous 24 h ouvrées"
+      "note": "Devis gratuit · Réponse sous 12 h ouvrées"
     }
   },
   "about": {
@@ -215,7 +214,7 @@
     { "label": "Devis gratuit", "detail": "Estimation détaillée, sans engagement" },
     { "label": "Genève & région", "detail": "Canton de Genève et Vaud limitrophe" },
     { "label": "Particuliers & pros", "detail": "PME, commerces, syndics et régies" },
-    { "label": "Réponse 24 h", "detail": "Retour garanti en jour ouvré" }
+    { "label": "Réponse 12 h", "detail": "Retour garanti en jour ouvré" }
   ],
   "servicesPage": {
     "hero": {
@@ -260,20 +259,20 @@
     "hero": {
       "eyebrow": "Contact & devis",
       "headline": "Parlons de votre projet à Genève",
-      "subheadline": "Déménagement, transport, nettoyage ou rénovation — décrivez votre besoin et recevez un devis gratuit. Réponse garantie sous 24 heures ouvrées."
+      "subheadline": "Déménagement, transport, nettoyage ou rénovation — décrivez votre besoin et recevez un devis gratuit. Réponse garantie sous 12 heures ouvrées."
     },
     "form": {
       "headline": "Demandez votre devis",
       "description": "Complétez le formulaire ci-dessous. Notre équipe analyse votre demande et revient vers vous par e-mail ou téléphone avec une proposition adaptée.",
-      "successMessage": "Merci pour votre message. Nous vous recontacterons sous 24 heures ouvrées.",
+      "successMessage": "Merci pour votre message. Nous vous recontacterons sous 12 heures ouvrées.",
       "errorMessage": "Une erreur est survenue. Veuillez réessayer ou nous écrire directement à info@fortivaservices.com.",
       "nameLabel": "Nom complet",
       "emailLabel": "E-mail",
       "phoneLabel": "Téléphone",
-      "companyLabel": "Entreprise",
+      "addressLabel": "Adresse d'intervention",
       "serviceLabel": "Service concerné",
       "servicePlaceholder": "Sélectionnez un service (optionnel)",
-      "messageLabel": "Votre projet",
+      "messageLabel": "Description du projet",
       "messagePlaceholder": "Décrivez votre besoin, la commune d'intervention (Genève, Carouge, Meyrin…), vos délais et toute contrainte d'accès…",
       "submitLabel": "Envoyer ma demande",
       "submittingLabel": "Envoi en cours…",

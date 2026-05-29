@@ -1,5 +1,5 @@
 import { Container } from "@/components/layout/container";
-import { FadeIn } from "@/components/ui/motion";
+import { FadeIn, StaggerContainer, StaggerItem } from "@/components/ui/motion";
 import type { ServiceArea } from "@/types";
 
 interface ServiceAreaSectionProps {
@@ -27,16 +27,15 @@ export function ServiceAreaSection({
                 {serviceArea.coverage}
               </p>
             </div>
-            <div className="flex flex-wrap gap-2.5 lg:max-w-md lg:justify-end">
+            <StaggerContainer className="flex flex-wrap gap-2.5 lg:max-w-md lg:justify-end" stagger={0.06}>
               {serviceArea.clientTypes.map((type) => (
-                <span
-                  key={type}
-                  className="rounded-full border border-surface-border bg-surface px-4 py-2 text-sm font-medium text-content"
-                >
-                  {type}
-                </span>
+                <StaggerItem key={type}>
+                  <span className="inline-block rounded-full border border-surface-border bg-surface px-4 py-2 text-sm font-medium text-content">
+                    {type}
+                  </span>
+                </StaggerItem>
               ))}
-            </div>
+            </StaggerContainer>
           </div>
         </FadeIn>
       </Container>

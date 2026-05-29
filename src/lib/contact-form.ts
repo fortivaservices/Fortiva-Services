@@ -8,19 +8,17 @@ export const contactFormSchema = z.object({
   email: z.string().email("Veuillez saisir une adresse e-mail valide"),
   phone: z
     .string()
-    .max(30, "Le numéro de téléphone est trop long")
-    .optional()
-    .or(z.literal("")),
-  company: z
+    .min(6, "Veuillez saisir un numéro de téléphone valide")
+    .max(30, "Le numéro de téléphone est trop long"),
+  address: z
     .string()
-    .max(100, "Le nom de l'entreprise est trop long")
-    .optional()
-    .or(z.literal("")),
+    .min(5, "Veuillez saisir une adresse complète")
+    .max(200, "L'adresse ne doit pas dépasser 200 caractères"),
   service: z.string().optional().or(z.literal("")),
   message: z
     .string()
-    .min(10, "Le message doit contenir au moins 10 caractères")
-    .max(5000, "Le message ne doit pas dépasser 5000 caractères"),
+    .min(10, "La description doit contenir au moins 10 caractères")
+    .max(5000, "La description ne doit pas dépasser 5000 caractères"),
   privacyConsent: z.literal("on", {
     errorMap: () => ({
       message:

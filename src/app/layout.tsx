@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   ...buildPageMetadata(),
   icons: {
     icon: "/favicon.svg",
-    apple: "/images/logo.png",
+    apple: "/images/logo.svg",
   },
 };
 

@@ -1,17 +1,27 @@
 import { Container } from "@/components/layout/container";
+import { Logo } from "@/components/layout/logo";
 import { PageHero } from "@/components/ui/section-heading";
 import { ContactForm } from "@/components/sections/contact-form";
 import { ReviewsSection } from "@/components/sections/reviews-section";
-import { FadeIn } from "@/components/ui/motion";
+import { FadeIn, StaggerContainer, StaggerItem, SectionReveal } from "@/components/ui/motion";
 import { getAllServices, getAllSupportingServices, getSiteContent } from "@/lib/content";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Contact & devis gratuit à Genève",
+  title: "Contact & devis gratuit — déménagement, nettoyage, rénovation Genève",
   description:
-    "Contactez Fortiva Services pour un devis gratuit de déménagement, transport, nettoyage ou rénovation à Genève et dans la région lémanique. Réponse garantie sous 24 h ouvrées.",
+    "Demandez un devis gratuit à Genève : déménagement, transport marchandises, nettoyage ou rénovation. Fortiva Services — réponse garantie sous 12 h ouvrées. Rue de Montchoisy 34, 1207 Genève.",
   path: "/contact",
 });
+
+const contactFields = [
+  { key: "email", labelKey: "email" as const, type: "email" as const },
+  { key: "phone", labelKey: "phone" as const, type: "phone" as const },
+  { key: "responseTime", labelKey: "responseTime" as const, type: "text" as const },
+  { key: "serviceArea", labelKey: "serviceArea" as const, type: "area" as const },
+  { key: "address", labelKey: "address" as const, type: "text" as const },
+  { key: "hours", labelKey: "hours" as const, type: "text" as const },
+];
 
 export default function ContactPage() {
   const site = getSiteContent();
@@ -26,7 +36,7 @@ export default function ContactPage() {
         subheadline={site.contactPage.hero.subheadline}
       />
 
-      <section className="section-padding">
+      <SectionReveal className="section-padding">
         <Container>
           <div className="grid gap-12 lg:grid-cols-5 lg:gap-16">
             <div className="lg:col-span-2">
@@ -34,67 +44,58 @@ export default function ContactPage() {
                 <h2 className="font-display text-2xl font-semibold text-content">
                   {site.labels.contactInformation}
                 </h2>
-                <ul className="mt-8 space-y-6">
-                  <li>
-                    <p className="text-sm font-medium uppercase tracking-wider text-brand-accent">
-                      {site.labels.email}
-                    </p>
-                    <a
-                      href={`mailto:${site.contact.email}`}
-                      className="mt-1 block break-all text-lg text-content transition-colors hover:text-brand-accent"
-                    >
-                      {site.contact.email}
-                    </a>
-                  </li>
-                  <li>
-                    <p className="text-sm font-medium uppercase tracking-wider text-brand-accent">
-                      {site.labels.phone}
-                    </p>
-                    <a
-                      href={`tel:${site.contact.phoneTel}`}
-                      className="mt-1 block text-lg text-content transition-colors hover:text-brand-accent"
-                    >
-                      {site.contact.phone}
-                    </a>
-                  </li>
-                  <li>
-                    <p className="text-sm font-medium uppercase tracking-wider text-brand-accent">
-                      {site.labels.responseTime}
-                    </p>
-                    <p className="mt-1 text-lg text-content-muted">
-                      {site.contact.responseTime}
-                    </p>
-                  </li>
-                  <li>
-                    <p className="text-sm font-medium uppercase tracking-wider text-brand-accent">
-                      {site.labels.serviceArea}
-                    </p>
-                    <p className="mt-1 text-lg leading-relaxed text-content-muted">
-                      {site.serviceArea.summary}
-                    </p>
-                  </li>
-                  <li>
-                    <p className="text-sm font-medium uppercase tracking-wider text-brand-accent">
-                      {site.labels.address}
-                    </p>
-                    <p className="mt-1 text-lg text-content-muted">
-                      {site.contact.address}
-                    </p>
-                  </li>
-                  <li>
-                    <p className="text-sm font-medium uppercase tracking-wider text-brand-accent">
-                      {site.labels.hours}
-                    </p>
-                    <p className="mt-1 text-lg text-content-muted">
-                      {site.contact.hours}
-                    </p>
-                  </li>
-                </ul>
+              </FadeIn>
+              <StaggerContainer className="mt-8 space-y-6" stagger={0.08}>
+                {contactFields.map((field) => (
+                  <StaggerItem key={field.key}>
+                    <div>
+                      <p className="text-sm font-medium uppercase tracking-wider text-brand-accent">
+                        {site.labels[field.labelKey]}
+                      </p>
+                      {field.type === "email" && (
+                        <a
+                          href={`mailto:${site.contact.email}`}
+                          className="mt-1 block break-all text-lg text-content transition-colors hover:text-brand-accent"
+                        >
+                          {site.contact.email}
+                        </a>
+                      )}
+                      {field.type === "phone" && (
+                        <a
+                          href={`tel:${site.contact.phoneTel}`}
+                          className="mt-1 block text-lg text-content transition-colors hover:text-brand-accent"
+                        >
+                          {site.contact.phone}
+                        </a>
+                      )}
+                      {field.type === "text" && field.key === "responseTime" && (
+                        <p className="mt-1 text-lg text-content-muted">
+                          {site.contact.responseTime}
+                        </p>
+                      )}
+                      {field.type === "text" && field.key === "address" && (
+                        <p className="mt-1 text-lg text-content-muted">
+                          {site.contact.address}
+                        </p>
+                      )}
+                      {field.type === "text" && field.key === "hours" && (
+                        <p className="mt-1 text-lg text-content-muted">
+                          {site.contact.hours}
+                        </p>
+                      )}
+                      {field.type === "area" && (
+                        <p className="mt-1 text-lg leading-relaxed text-content-muted">
+                          {site.serviceArea.summary}
+                        </p>
+                      )}
+                    </div>
+                  </StaggerItem>
+                ))}
+              </StaggerContainer>
 
-                <div className="mt-10 flex aspect-[4/3] max-w-full items-center justify-center rounded-2xl border-2 border-dashed border-surface-border bg-surface-elevated sm:max-w-xs">
-                  <p className="px-4 text-center text-sm text-content-muted">
-                    {site.labels.mapPlaceholder}
-                  </p>
+              <FadeIn delay={0.2}>
+                <div className="mt-10 flex aspect-[4/3] max-w-full items-center justify-center rounded-2xl border border-surface-border bg-surface-elevated p-8 shadow-soft sm:max-w-xs">
+                  <Logo siteName={site.name} layout="footer" className="items-center text-center" />
                 </div>
               </FadeIn>
             </div>
@@ -119,7 +120,7 @@ export default function ContactPage() {
             </div>
           </div>
         </Container>
-      </section>
+      </SectionReveal>
 
       <ReviewsSection reviews={site.reviews} compact limit={4} offset={4} />
     </>

@@ -18,7 +18,12 @@ interface ContactFormProps {
   privacyPolicyUrl: string;
 }
 
-export function ContactForm({ services, supportingServices = [], form, privacyPolicyUrl }: ContactFormProps) {
+export function ContactForm({
+  services,
+  supportingServices = [],
+  form,
+  privacyPolicyUrl,
+}: ContactFormProps) {
   const [status, setStatus] = useState<
     "idle" | "submitting" | "success" | "error"
   >("idle");
@@ -137,6 +142,7 @@ export function ContactForm({ services, supportingServices = [], form, privacyPo
         <FormField
           label={form.phoneLabel}
           htmlFor="phone"
+          required
           error={fieldErrors.phone}
         >
           <Input
@@ -144,21 +150,25 @@ export function ContactForm({ services, supportingServices = [], form, privacyPo
             name="phone"
             type="tel"
             autoComplete="tel"
+            required
             aria-invalid={!!fieldErrors.phone}
           />
         </FormField>
 
         <FormField
-          label={form.companyLabel}
-          htmlFor="company"
-          error={fieldErrors.company}
+          label={form.addressLabel}
+          htmlFor="address"
+          required
+          error={fieldErrors.address}
         >
           <Input
-            id="company"
-            name="company"
+            id="address"
+            name="address"
             type="text"
-            autoComplete="organization"
-            aria-invalid={!!fieldErrors.company}
+            autoComplete="street-address"
+            required
+            placeholder="Rue, numéro, NPA et ville"
+            aria-invalid={!!fieldErrors.address}
           />
         </FormField>
       </div>
@@ -195,6 +205,7 @@ export function ContactForm({ services, supportingServices = [], form, privacyPo
           id="message"
           name="message"
           required
+          rows={5}
           placeholder={form.messagePlaceholder}
           aria-invalid={!!fieldErrors.message}
         />
@@ -207,7 +218,7 @@ export function ContactForm({ services, supportingServices = [], form, privacyPo
       )}
 
       <div className="rounded-xl border border-surface-border bg-surface-muted/40 p-4">
-        <label className="flex items-start gap-3 text-sm leading-relaxed text-content-muted">
+        <label className="flex items-start gap-3 text-sm leading-relaxed text-content">
           <input
             type="checkbox"
             name="privacyConsent"
@@ -236,7 +247,7 @@ export function ContactForm({ services, supportingServices = [], form, privacyPo
         )}
       </div>
 
-      <Button type="submit" size="lg" disabled={status === "submitting"}>
+      <Button type="submit" size="lg" disabled={status === "submitting"} className="w-full sm:w-auto">
         {status === "submitting" ? form.submittingLabel : form.submitLabel}
       </Button>
     </form>

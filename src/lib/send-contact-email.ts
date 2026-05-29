@@ -37,8 +37,8 @@ function buildEmailContent(data: ContactFormInput) {
   const lines = [
     ["Nom", data.name],
     ["E-mail", data.email],
-    ["Téléphone", data.phone?.trim() || "Non renseigné"],
-    ["Entreprise", data.company?.trim() || "Non renseignée"],
+    ["Téléphone", data.phone],
+    ["Adresse", data.address],
     ["Service", serviceLabel],
     ["Consentement confidentialité", "Accepté"],
     ["Date", submittedAt],

@@ -18,6 +18,10 @@ export function getHeroImage(): ServiceImage {
   return images.hero;
 }
 
+export function getAboutImage(): ServiceImage {
+  return images.about;
+}
+
 export function getAllServiceImages(): Array<ServiceImage & { slug: string }> {
   return (["demenagement", "transport-marchandises", "nettoyage", "renovation"] as const)
     .flatMap((slug) => {

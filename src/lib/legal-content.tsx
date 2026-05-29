@@ -66,7 +66,7 @@ export function getPrivacyPolicyContent(): LegalPageContent {
           "Nous collectons uniquement les données nécessaires à la gestion de vos demandes et à l'exploitation du site :",
         ],
         list: [
-          "Données transmises via le formulaire de contact : nom, e-mail, téléphone (optionnel), entreprise (optionnel), service concerné (optionnel), message, et consentement à la politique de confidentialité.",
+          "Données transmises via le formulaire de contact : nom, e-mail, téléphone, adresse d'intervention, service concerné (optionnel), description du projet, et consentement à la politique de confidentialité.",
           "Données techniques minimales liées à la navigation : journaux serveur (adresse IP, date/heure, pages consultées) pour la sécurité et le bon fonctionnement du site.",
           "Préférence de consentement cookies enregistrée localement dans votre navigateur (localStorage).",
         ],

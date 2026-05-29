@@ -30,7 +30,6 @@ export interface SiteLabels {
   hours: string;
   responseTime: string;
   serviceArea: string;
-  mapPlaceholder: string;
   teamPhotoPlaceholder: string;
 }
 
@@ -42,7 +41,7 @@ export interface ContactFormContent {
   nameLabel: string;
   emailLabel: string;
   phoneLabel: string;
-  companyLabel: string;
+  addressLabel: string;
   serviceLabel: string;
   servicePlaceholder: string;
   messageLabel: string;
@@ -247,8 +246,8 @@ export interface Service {
 export interface ContactFormData {
   name: string;
   email: string;
-  phone?: string;
-  company?: string;
+  phone: string;
+  address: string;
   service?: string;
   message: string;
 }

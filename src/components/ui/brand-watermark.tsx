@@ -5,6 +5,7 @@ interface BrandWatermarkProps {
   className?: string;
   size?: "sm" | "md" | "lg";
   variant?: "light" | "dark";
+  centered?: boolean;
 }
 
 const sizes = {
@@ -17,21 +18,23 @@ export function BrandWatermark({
   className,
   size = "md",
   variant = "light",
+  centered = false,
 }: BrandWatermarkProps) {
   return (
     <div
       className={cn(
         "pointer-events-none absolute select-none",
+        centered && "left-1/2 -translate-x-1/2",
         variant === "dark" ? "opacity-[0.06]" : "opacity-[0.045]",
         className,
       )}
       aria-hidden
     >
       <Image
-        src="/images/logo.png"
+        src="/images/logo.svg"
         alt=""
-        width={1024}
-        height={1024}
+        width={320}
+        height={320}
         className={cn(sizes[size], "object-contain blur-[2px]")}
       />
     </div>

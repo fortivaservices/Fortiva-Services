@@ -71,7 +71,7 @@ export function ServiceCard({
     <Link
       href={`/services/${slug}`}
       className={cn(
-        "group flex flex-col rounded-2xl border border-surface-border bg-surface-elevated p-8",
+        "group flex h-full flex-col rounded-2xl border border-surface-border bg-surface-elevated p-8",
         "transition-all duration-300 hover:border-brand-accent/40 hover:shadow-soft",
         className,
       )}

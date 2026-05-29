@@ -15,6 +15,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import {
   buildPageMetadata,
   buildServiceJsonLd,
+  buildServicePageMetadata,
 } from "@/lib/metadata";
 import type { Metadata } from "next";
 
@@ -36,11 +37,7 @@ export async function generateMetadata({
     return buildPageMetadata({ title: "Service introuvable", noIndex: true });
   }
 
-  return buildPageMetadata({
-    title: `${service.title} à Genève`,
-    description: `${service.shortDescription} Devis gratuit et réponse sous 24 h — Fortiva Services, canton de Genève et région lémanique.`,
-    path: `/services/${slug}`,
-  });
+  return buildServicePageMetadata(slug);
 }
 
 export default async function ServiceDetailPage({ params }: ServicePageProps) {

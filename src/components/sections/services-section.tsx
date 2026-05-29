@@ -2,7 +2,7 @@ import { Container } from "@/components/layout/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { PillarServiceCard } from "@/components/ui/pillar-service-card";
 import { SupportingServiceCard } from "@/components/ui/supporting-service-card";
-import { StaggerContainer, StaggerItem } from "@/components/ui/motion";
+import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover } from "@/components/ui/motion";
 import {
   getAllSupportingServices,
   getServiceBySlug,
@@ -29,26 +29,30 @@ export function ServicesPreviewSection({
   return (
     <section className="section-padding bg-surface-muted/50">
       <Container>
-        <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-end">
-          <SectionHeading
-            eyebrow={eyebrow}
-            headline={headline}
-            description={description}
-          />
-          <ButtonLink href="/services" variant="outline" className="shrink-0">
-            {labels.viewAllServices}
-          </ButtonLink>
-        </div>
+        <FadeIn>
+          <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-end">
+            <SectionHeading
+              eyebrow={eyebrow}
+              headline={headline}
+              description={description}
+            />
+            <ButtonLink href="/services" variant="outline" className="shrink-0">
+              {labels.viewAllServices}
+            </ButtonLink>
+          </div>
+        </FadeIn>
         <StaggerContainer className="mt-14 grid gap-6 sm:grid-cols-2 lg:gap-8">
           {services.map((service, index) => (
-            <StaggerItem key={service.slug}>
-              <PillarServiceCard
-                slug={service.slug}
-                title={service.title}
-                description={service.shortDescription}
-                icon={service.icon}
-                index={index}
-              />
+            <StaggerItem key={service.slug} className="h-full">
+              <ScaleOnHover className="h-full">
+                <PillarServiceCard
+                  slug={service.slug}
+                  title={service.title}
+                  description={service.shortDescription}
+                  icon={service.icon}
+                  index={index}
+                />
+              </ScaleOnHover>
             </StaggerItem>
           ))}
         </StaggerContainer>
@@ -73,21 +77,25 @@ export function PillarServicesSection({
   return (
     <section className="section-padding">
       <Container>
-        <SectionHeading
-          eyebrow={eyebrow}
-          headline={headline}
-          description={description}
-        />
+        <FadeIn>
+          <SectionHeading
+            eyebrow={eyebrow}
+            headline={headline}
+            description={description}
+          />
+        </FadeIn>
         <StaggerContainer className="mt-14 grid gap-6 lg:grid-cols-2 lg:gap-8">
           {services.map((service, index) => (
-            <StaggerItem key={service.slug}>
-              <PillarServiceCard
-                slug={service.slug}
-                title={service.title}
-                description={service.shortDescription}
-                icon={service.icon}
-                index={index}
-              />
+            <StaggerItem key={service.slug} className="h-full">
+              <ScaleOnHover className="h-full">
+                <PillarServiceCard
+                  slug={service.slug}
+                  title={service.title}
+                  description={service.shortDescription}
+                  icon={service.icon}
+                  index={index}
+                />
+              </ScaleOnHover>
             </StaggerItem>
           ))}
         </StaggerContainer>
@@ -113,24 +121,28 @@ export function SupportingServicesSection({
   return (
     <section className="section-padding bg-surface-muted/40">
       <Container>
-        <SectionHeading
-          eyebrow={eyebrow}
-          headline={headline}
-          description={description}
-        />
+        <FadeIn>
+          <SectionHeading
+            eyebrow={eyebrow}
+            headline={headline}
+            description={description}
+          />
+        </FadeIn>
         <StaggerContainer className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {supportingServices.map((service) => {
             const parent = getServiceBySlug(service.parentSlug);
             return (
-              <StaggerItem key={service.slug}>
-                <SupportingServiceCard
-                  slug={service.slug}
-                  title={service.title}
-                  description={service.shortDescription}
-                  icon={service.icon}
-                  parentTitle={parent?.title ?? service.parentSlug}
-                  ctaLabel={labels.requestQuote}
-                />
+              <StaggerItem key={service.slug} className="h-full">
+                <ScaleOnHover className="h-full">
+                  <SupportingServiceCard
+                    slug={service.slug}
+                    title={service.title}
+                    description={service.shortDescription}
+                    icon={service.icon}
+                    parentTitle={parent?.title ?? service.parentSlug}
+                    ctaLabel={labels.requestQuote}
+                  />
+                </ScaleOnHover>
               </StaggerItem>
             );
           })}

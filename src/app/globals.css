@@ -18,13 +18,13 @@
 
   --color-brand-secondary: #122d4f;
 
-  --color-brand-blue: #002699;
+  --color-brand-blue: #0a2d8a;
 
-  --color-brand-blue-hover: #001f7a;
+  --color-brand-blue-hover: #082266;
 
-  --color-brand-accent: #b8944f;
+  --color-brand-accent: #a8874a;
 
-  --color-brand-accent-light: #d4b978;
+  --color-brand-accent-light: #c4a86a;
 
   --color-brand-accent-soft: rgba(184, 148, 79, 0.1);
 
@@ -46,7 +46,7 @@
 
   --color-content: #071428;
 
-  --color-content-muted: #475569;
+  --color-content-muted: #3d4f63;
 
   --color-content-inverse: #f8fafc;
 
@@ -73,6 +73,14 @@
   body {
 
     @apply bg-surface font-sans text-base text-content antialiased;
+
+  }
+
+
+
+  a:not([class*="Button"]):not([class*="btn"]) {
+
+    @apply transition-colors duration-200;
 
   }
 
@@ -256,15 +264,15 @@
   .logo-mark-header {
     @apply inline-block w-fit overflow-hidden rounded-lg;
     box-shadow:
-      0 1px 10px -2px rgba(7, 20, 40, 0.12),
-      0 0 0 1px rgba(221, 227, 234, 0.7);
+      0 2px 14px -2px rgba(0, 0, 0, 0.22),
+      0 0 0 1px rgba(255, 255, 255, 0.12);
     transition: box-shadow 0.3s ease;
   }
 
   .group:hover .logo-mark-header {
     box-shadow:
-      0 4px 18px -4px rgba(7, 20, 40, 0.18),
-      0 0 0 1px rgba(221, 227, 234, 0.85);
+      0 6px 22px -4px rgba(0, 0, 0, 0.28),
+      0 0 0 1px rgba(255, 255, 255, 0.18);
   }
 
 
@@ -287,9 +295,9 @@
 
   .hover-lift:hover {
 
-    transform: translateY(-3px);
+    transform: translateY(-4px);
 
-    box-shadow: 0 20px 50px -20px rgba(7, 20, 40, 0.18);
+    box-shadow: 0 24px 56px -22px rgba(7, 20, 40, 0.22);
 
   }
 

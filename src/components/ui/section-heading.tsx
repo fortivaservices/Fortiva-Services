@@ -1,5 +1,6 @@
 import { type ReactNode } from "react";
 import { Container } from "@/components/layout/container";
+import { Logo } from "@/components/layout/logo";
 import { cn } from "@/lib/utils";
 
 interface SectionHeadingProps {
@@ -64,6 +65,8 @@ interface PageHeroProps {
   headline: string;
   subheadline?: string;
   children?: ReactNode;
+  siteName?: string;
+  showLogo?: boolean;
 }
 
 export function PageHero({
@@ -71,11 +74,18 @@ export function PageHero({
   headline,
   subheadline,
   children,
+  siteName,
+  showLogo = false,
 }: PageHeroProps) {
   return (
     <section className="dark-section relative border-b border-white/10 pt-20 sm:pt-24">
       <div className="section-padding relative !pt-10 sm:!pt-12">
         <Container size="narrow">
+          {showLogo && siteName && (
+            <div className="mb-6">
+              <Logo siteName={siteName} layout="hero" />
+            </div>
+          )}
           {eyebrow && (
             <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-brand-accent-light">
               {eyebrow}

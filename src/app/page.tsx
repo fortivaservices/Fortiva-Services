@@ -11,9 +11,10 @@ import { getFeaturedServices, getSiteContent } from "@/lib/content";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Déménagement, transport, nettoyage & rénovation à Genève",
+  title: "Déménagement, nettoyage, rénovation & transport à Genève",
   description:
-    "Fortiva Services — entreprise genevoise de déménagement, transport de marchandises, nettoyage et rénovation. Particuliers, PME et syndics. Devis gratuit, réponse sous 24 h ouvrées.",
+    "Fortiva Services — déménagement Genève, nettoyage Genève, rénovation Genève et transport marchandises Genève. Particuliers, PME et syndics. Devis gratuit, réponse sous 12 h ouvrées.",
+  ogTitle: "Fortiva Services — Déménagement, nettoyage, rénovation & transport à Genève",
   path: "/",
 });
 

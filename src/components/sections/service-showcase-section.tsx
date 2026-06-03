@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/container";
 import { LogoBadge } from "@/components/layout/logo";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover } from "@/components/ui/motion";
+import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover, SectionReveal } from "@/components/ui/motion";
 import { getServiceBySlug, getSiteContent } from "@/lib/content";
 import { getAllServiceImages } from "@/lib/service-images";
 
@@ -22,7 +22,7 @@ export function ServiceShowcaseSection({
   const { name: siteName } = getSiteContent();
 
   return (
-    <section className="section-padding bg-surface-elevated">
+    <SectionReveal className="section-padding bg-surface-elevated">
       <Container>
         <FadeIn>
           <SectionHeading
@@ -67,6 +67,6 @@ export function ServiceShowcaseSection({
           })}
         </StaggerContainer>
       </Container>
-    </section>
+    </SectionReveal>
   );
 }

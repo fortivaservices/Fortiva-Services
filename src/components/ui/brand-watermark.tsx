@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { BRAND_ASSETS } from "@/lib/brand";
 import { cn } from "@/lib/utils";
 
 interface BrandWatermarkProps {
@@ -31,11 +32,13 @@ export function BrandWatermark({
       aria-hidden
     >
       <Image
-        src="/images/logo.svg"
+        src={BRAND_ASSETS.logo.src}
         alt=""
-        width={320}
-        height={320}
-        className={cn(sizes[size], "object-contain blur-[2px]")}
+        width={BRAND_ASSETS.logo.width}
+        height={BRAND_ASSETS.logo.height}
+        className={cn(sizes[size], "object-contain opacity-90")}
+        sizes="(max-width: 640px) 160px, 320px"
+        quality={90}
       />
     </div>
   );

@@ -12,10 +12,12 @@ interface FooterProps {
   serviceLinks: Array<{ label: string; href: string }>;
   contact: ContactInfo;
   serviceArea: ServiceArea;
+  zoneLinks: Array<{ label: string; href: string }>;
   labels: {
     navigation: string;
     contact: string;
     services: string;
+    zones: string;
   };
   legal: SiteLegal;
 }
@@ -27,6 +29,7 @@ export function Footer({
   serviceLinks,
   contact,
   serviceArea,
+  zoneLinks,
   labels,
   legal,
 }: FooterProps) {
@@ -46,7 +49,7 @@ export function Footer({
             </p>
           </div>
 
-          <div className="grid gap-10 sm:grid-cols-2 lg:col-span-8 lg:grid-cols-3 lg:gap-8">
+          <div className="grid gap-10 sm:grid-cols-2 lg:col-span-8 lg:grid-cols-2 xl:grid-cols-4 lg:gap-8">
             <div>
               <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-accent-light">
                 {labels.navigation}
@@ -71,6 +74,24 @@ export function Footer({
               </h3>
               <ul className="mt-4 space-y-3">
                 {serviceLinks.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      className="text-base text-content-inverse-muted transition-colors duration-200 hover:text-content-inverse"
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-accent-light">
+                {labels.zones}
+              </h3>
+              <ul className="mt-4 space-y-3">
+                {zoneLinks.map((item) => (
                   <li key={item.href}>
                     <Link
                       href={item.href}

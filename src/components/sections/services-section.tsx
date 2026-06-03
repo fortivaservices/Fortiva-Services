@@ -2,7 +2,8 @@ import { Container } from "@/components/layout/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { PillarServiceCard } from "@/components/ui/pillar-service-card";
 import { SupportingServiceCard } from "@/components/ui/supporting-service-card";
-import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover } from "@/components/ui/motion";
+import { TrustChips } from "@/components/ui/trust-chips";
+import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover, SectionReveal } from "@/components/ui/motion";
 import {
   getAllSupportingServices,
   getServiceBySlug,
@@ -24,10 +25,10 @@ export function ServicesPreviewSection({
   description,
   services,
 }: ServicesPreviewSectionProps) {
-  const { labels } = getSiteContent();
+  const site = getSiteContent();
 
   return (
-    <section className="section-padding bg-surface-muted/50">
+    <SectionReveal className="section-padding bg-surface-muted/50">
       <Container>
         <FadeIn>
           <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-end">
@@ -36,10 +37,18 @@ export function ServicesPreviewSection({
               headline={headline}
               description={description}
             />
-            <ButtonLink href="/services" variant="outline" className="shrink-0">
-              {labels.viewAllServices}
-            </ButtonLink>
+            <div className="flex flex-col items-stretch gap-3 sm:items-end">
+              <ButtonLink href="/contact" className="shrink-0">
+                {site.labels.getQuote}
+              </ButtonLink>
+              <ButtonLink href="/services" variant="outline" className="shrink-0">
+                {site.labels.viewAllServices}
+              </ButtonLink>
+            </div>
           </div>
+        </FadeIn>
+        <FadeIn delay={0.08} className="mt-6">
+          <TrustChips items={site.trustChips} />
         </FadeIn>
         <StaggerContainer className="mt-14 grid gap-6 sm:grid-cols-2 lg:gap-8">
           {services.map((service, index) => (
@@ -57,7 +66,7 @@ export function ServicesPreviewSection({
           ))}
         </StaggerContainer>
       </Container>
-    </section>
+    </SectionReveal>
   );
 }
 

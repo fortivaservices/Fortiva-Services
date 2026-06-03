@@ -1,11 +1,17 @@
+import Link from "next/link";
 import { Container } from "@/components/layout/container";
 import { Logo } from "@/components/layout/logo";
 import { PageHero } from "@/components/ui/section-heading";
 import { ContactForm } from "@/components/sections/contact-form";
+import { FaqSection } from "@/components/sections/faq-section";
 import { ReviewsSection } from "@/components/sections/reviews-section";
+import { JsonLd } from "@/components/seo/json-ld";
+import { TrustChips } from "@/components/ui/trust-chips";
 import { FadeIn, StaggerContainer, StaggerItem, SectionReveal } from "@/components/ui/motion";
-import { getAllServices, getAllSupportingServices, getSiteContent } from "@/lib/content";
-import { buildPageMetadata } from "@/lib/metadata";
+import { getAllServices, getAllSupportingServices, getFaqContent, getSiteContent } from "@/lib/content";
+import { buildFaqPageJsonLd, buildPageMetadata } from "@/lib/metadata";
+import { ZoneLinksStrip } from "@/components/ui/zone-links-strip";
+import { getSiteUrl } from "@/lib/utils";
 
 export const metadata = buildPageMetadata({
   title: "Contact & devis gratuit — déménagement, nettoyage, rénovation Genève",
@@ -27,9 +33,12 @@ export default function ContactPage() {
   const site = getSiteContent();
   const services = getAllServices();
   const supportingServices = getAllSupportingServices();
-
+  const contactFaq = getFaqContent("contact");
+  const siteUrl = getSiteUrl();
+  const faqJsonLd = buildFaqPageJsonLd(contactFaq.items, `${siteUrl}/contact`);
   return (
     <>
+      <JsonLd data={faqJsonLd} />
       <PageHero
         eyebrow={site.contactPage.hero.eyebrow}
         headline={site.contactPage.hero.headline}
@@ -44,6 +53,31 @@ export default function ContactPage() {
                 <h2 className="font-display text-2xl font-semibold text-content">
                   {site.labels.contactInformation}
                 </h2>
+              </FadeIn>
+              <FadeIn delay={0.05} className="mt-6">
+                <TrustChips items={site.trustChips} />
+              </FadeIn>
+              <FadeIn delay={0.1} className="mt-6 flex flex-wrap gap-4">
+                <a
+                  href={`tel:${site.contact.phoneTel}`}
+                  className="text-base font-semibold text-brand-blue hover:underline"
+                >
+                  {site.contact.phone}
+                </a>
+                <a
+                  href={site.contact.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-base font-medium text-content-muted hover:text-brand-blue hover:underline"
+                >
+                  WhatsApp
+                </a>
+                <Link
+                  href="/services"
+                  className="text-base font-medium text-content-muted hover:text-brand-blue hover:underline"
+                >
+                  Voir nos services
+                </Link>
               </FadeIn>
               <StaggerContainer className="mt-8 space-y-6" stagger={0.08}>
                 {contactFields.map((field) => (
@@ -108,6 +142,7 @@ export default function ContactPage() {
                 <p className="mt-2 text-content-muted">
                   {site.contactPage.form.description}
                 </p>
+                <TrustChips items={site.trustChips} className="mt-4" />
                 <div className="mt-8 rounded-2xl border border-surface-border bg-surface-elevated p-5 shadow-soft sm:p-8">
                   <ContactForm
                     services={services}
@@ -122,6 +157,8 @@ export default function ContactPage() {
         </Container>
       </SectionReveal>
 
+      <ZoneLinksStrip />
+      <FaqSection content={contactFaq} ctaLabel={site.labels.getQuote} />
       <ReviewsSection reviews={site.reviews} compact limit={4} offset={4} />
     </>
   );

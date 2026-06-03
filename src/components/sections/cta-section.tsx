@@ -2,7 +2,7 @@ import { Container } from "@/components/layout/container";
 import { ButtonLink } from "@/components/ui/button";
 import { BrandWatermark } from "@/components/ui/brand-watermark";
 import { DarkSection } from "@/components/ui/dark-section";
-import { FadeIn } from "@/components/ui/motion";
+import { FadeIn, SectionReveal } from "@/components/ui/motion";
 
 interface CtaSectionProps {
   headline: string;
@@ -20,7 +20,7 @@ export function CtaSection({
   href = "/contact",
 }: CtaSectionProps) {
   return (
-    <section className="section-padding !py-16 sm:!py-20 lg:!py-24">
+    <SectionReveal className="section-padding !py-16 sm:!py-20 lg:!py-24">
       <Container>
         <FadeIn>
           <DarkSection
@@ -59,6 +59,6 @@ export function CtaSection({
           </DarkSection>
         </FadeIn>
       </Container>
-    </section>
+    </SectionReveal>
   );
 }

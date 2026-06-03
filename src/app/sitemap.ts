@@ -1,10 +1,14 @@
 import type { MetadataRoute } from "next";
 import { getServiceSlugs } from "@/lib/content";
+import { getServiceGeneveLandingSlugs } from "@/lib/service-landings";
+import { getZoneSlugs } from "@/lib/zones";
 import { getSiteUrl } from "@/lib/utils";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = getSiteUrl();
   const serviceSlugs = getServiceSlugs();
+  const geneveLandingSlugs = getServiceGeneveLandingSlugs();
+  const zoneSlugs = getZoneSlugs();
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
@@ -58,5 +62,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...serviceRoutes];
+  const geneveLandingRoutes: MetadataRoute.Sitemap = geneveLandingSlugs.map(
+    (slug) => ({
+      url: `${siteUrl}/services/${slug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.85,
+    }),
+  );
+
+  const zoneRoutes: MetadataRoute.Sitemap = zoneSlugs.map((slug) => ({
+    url: `${siteUrl}/zones/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.75,
+  }));
+
+  return [...staticRoutes, ...serviceRoutes, ...geneveLandingRoutes, ...zoneRoutes];
 }

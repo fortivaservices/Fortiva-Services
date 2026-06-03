@@ -1,0 +1,67 @@
+{
+  "home": {
+    "eyebrow": "Questions fréquentes",
+    "headline": "Ce que nos clients nous demandent le plus souvent",
+    "description": "Des réponses claires sur nos prestations à Genève et dans la région lémanique. Pour un devis personnalisé, contactez-nous directement.",
+    "items": [
+      {
+        "question": "Combien coûte un déménagement à Genève ?",
+        "answer": "Le tarif dépend du volume à déménager, des étages, de l'accès (ascenseur, parking, autorisation de stationnement) et de la distance. Fortiva Services établit un devis gratuit après échange ou visite sur site, avec un prix détaillé et sans engagement. Nous vous indiquons une estimation claire avant toute réservation, adaptée à votre situation à Genève ou dans les communes voisines."
+      },
+      {
+        "question": "Combien de temps prend un nettoyage de fin de bail ?",
+        "answer": "Pour un appartement standard, comptez en général une demi-journée à une journée selon la surface, l'état des lieux et les pièces à traiter (cuisine, sanitaires, sols, vitres). Nous planifions l'intervention en amont pour respecter votre date de remise des clés. Un devis précis vous est communiqué avant validation."
+      },
+      {
+        "question": "Proposez-vous le transport de meubles et marchandises ?",
+        "answer": "Oui. Fortiva Services assure le transport de meubles, équipements et marchandises à Genève, dans le canton et vers la région lémanique. Livraisons ponctuelles ou régulières pour particuliers, commerces et PME : manutention, chargement sécurisé et créneaux horaires convenus à l'avance."
+      },
+      {
+        "question": "Intervenez-vous aussi pour les PME et commerces ?",
+        "answer": "Absolument. Nous accompagnons bureaux, commerces, syndics et régies : déménagements professionnels, nettoyage de locaux, transports et petits travaux de rénovation. Un interlocuteur unique suit votre dossier du devis à la livraison, avec une organisation adaptée à vos contraintes d'horaires et d'accès."
+      },
+      {
+        "question": "Quels types de travaux de rénovation proposez-vous ?",
+        "answer": "Nous réalisons des rénovations intérieures ciblées : peinture, rafraîchissement de murs et plafonds, préparation de surfaces et aménagements légers pour logements, bureaux et commerces. Chaque projet fait l'objet d'une visite et d'un devis structuré, avec des délais et un périmètre définis avant le début des travaux."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Avant d'envoyer votre demande",
+    "headline": "Questions utiles pour préparer votre devis",
+    "description": "Quelques précisions pour vous orienter. Notre équipe complète votre dossier après réception du formulaire.",
+    "items": [
+      {
+        "question": "Sous quel délai recevrai-je une réponse ?",
+        "answer": "Nous nous engageons à revenir vers vous sous 12 heures ouvrées par e-mail ou téléphone, avec les premières informations ou une proposition de visite pour affiner le devis."
+      },
+      {
+        "question": "Le devis est-il vraiment gratuit et sans engagement ?",
+        "answer": "Oui. L'estimation est gratuite et détaillée. Vous validez uniquement si la proposition vous convient — aucune obligation avant confirmation écrite de la prestation."
+      },
+      {
+        "question": "Quelles informations dois-je indiquer dans le formulaire ?",
+        "answer": "Précisez le type de prestation, la commune d'intervention (Genève, Carouge, Meyrin, etc.), vos délais et toute contrainte d'accès. Plus votre description est complète, plus notre réponse sera rapide et pertinente."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Informations pratiques",
+    "headline": "Questions générales sur nos services",
+    "description": "Déménagement, transport, nettoyage et rénovation à Genève — des réponses synthétiques avant de demander votre devis.",
+    "items": [
+      {
+        "question": "Couvrez-vous tout le canton de Genève ?",
+        "answer": "Oui. Nous intervenons à Genève-ville et dans les communes du canton — Carouge, Vernier, Meyrin, Lancy, Plan-les-Ouates, Nyon et alentours — ainsi que dans le Vaud limitrophe selon la nature de la mission."
+      },
+      {
+        "question": "Puis-je combiner plusieurs prestations (déménagement et nettoyage, par exemple) ?",
+        "answer": "Oui. Fortiva Services coordonne plusieurs métiers avec un seul interlocuteur : déménagement, fin de bail, transport ou petits travaux peuvent être planifiés dans la continuité de votre projet."
+      },
+      {
+        "question": "Comment obtenir un devis pour mon entreprise ou ma copropriété ?",
+        "answer": "Utilisez le formulaire de contact ou appelez-nous en précisant le contexte (bureaux, commerce, syndic). Nous organisons si besoin une visite sur site pour un chiffrage adapté à vos volumes et contraintes."
+      }
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "name": "Fortiva Services",
   "legalName": "Fortiva Services BOLANOS SALCEDO",
   "tagline": "Déménagement, transport, nettoyage et rénovation à Genève",
-  "description": "Fortiva Services — déménagement Genève, nettoyage Genève, rénovation Genève et transport marchandises Genève. Entreprise genevoise pour particuliers, PME, commerces et syndics. Devis gratuit, réponse sous 12 h.",
+  "description": "Fortiva Services — entreprise genevoise de déménagement, nettoyage, rénovation et transport de marchandises. Interventions à Genève, Carouge, Meyrin, Vernier, Lancy, Nyon et région lémanique. Devis gratuit, réponse sous 12 h.",
   "url": "https://fortivaservices.com",
   "footerTagline": "Entreprise de services basée à Genève, Fortiva Services accompagne particuliers et professionnels avec rigueur, réactivité et un interlocuteur unique — du devis à la livraison.",
   "serviceArea": {
@@ -15,6 +15,7 @@
     "email": "info@fortivaservices.com",
     "phone": "+41 78 268 96 00",
     "phoneTel": "+41782689600",
+    "whatsappUrl": "https://api.whatsapp.com/message/C3R7ETWB4SBTO1?autoload=1&app_absent=0",
     "address": "Rue de Montchoisy 34, 1207 Genève",
     "hours": "Lundi – vendredi, sur rendez-vous",
     "responseTime": "Réponse sous 12 heures ouvrées"
@@ -31,9 +32,14 @@
     { "label": "Contact", "href": "/contact" }
   ],
   "cta": {
-    "primary": "Demander un devis",
-    "secondary": "Nos services"
+    "primary": "Demander votre devis gratuit",
+    "secondary": "Découvrir nos prestations"
   },
+  "trustChips": [
+    "Devis gratuit",
+    "Sans engagement",
+    "Réponse sous 12 h"
+  ],
   "labels": {
     "learnMore": "En savoir plus",
     "viewAllServices": "Voir tous nos services",
@@ -41,7 +47,8 @@
     "serviceProcess": "Notre méthode",
     "otherServices": "Découvrez aussi nos autres services :",
     "complementaryServices": "Prestations complémentaires",
-    "requestQuote": "Demander un devis",
+    "requestQuote": "Obtenir une estimation rapide",
+    "getQuote": "Demander votre devis gratuit",
     "navigation": "Navigation",
     "contact": "Contact",
     "services": "Nos services",
@@ -52,6 +59,7 @@
     "hours": "Disponibilité",
     "responseTime": "Délai de réponse",
     "serviceArea": "Zone d'intervention",
+    "zones": "Communes",
     "teamPhotoPlaceholder": "Réalisations et équipes — visuels à venir"
   },
   "legal": {
@@ -134,8 +142,8 @@
       "eyebrow": "Entreprise de services · Genève",
       "headline": "Déménagement, nettoyage, rénovation et transport à Genève",
       "subheadline": "Fortiva Services intervient sur le terrain pour les particuliers, PME, commerces et syndics. Devis gratuit, équipes organisées et réponse sous 12 h ouvrées dans le canton de Genève et la région lémanique.",
-      "primaryCta": "Demander un devis gratuit",
-      "secondaryCta": "Nos prestations"
+      "primaryCta": "Demander votre devis gratuit",
+      "secondaryCta": "Découvrir nos prestations"
     },
     "serviceTags": ["Déménagement", "Transport", "Nettoyage", "Rénovation", "Genève & région"],
     "showcase": {
@@ -174,8 +182,14 @@
     "cta": {
       "headline": "Un projet à Genève ou dans la région ?",
       "description": "Décrivez-nous votre besoin — déménagement, transport, nettoyage ou travaux. Nous revenons vers vous avec un devis gratuit et un créneau d'intervention.",
-      "button": "Demander un devis",
-      "note": "Devis gratuit · Réponse sous 12 h ouvrées"
+      "button": "Demander votre devis gratuit",
+      "note": "Devis gratuit · Sans engagement · Réponse sous 12 h ouvrées"
+    },
+    "inlineCta": {
+      "headline": "Obtenir une estimation rapide pour votre projet",
+      "description": "Particuliers, PME, commerces ou syndics : décrivez votre besoin à Genève ou dans les communes voisines. Un conseiller Fortiva Services vous répond sous 12 h ouvrées.",
+      "primaryLabel": "Demander votre devis gratuit",
+      "secondaryLabel": "Parler à un conseiller"
     }
   },
   "about": {
@@ -262,8 +276,8 @@
       "subheadline": "Déménagement, transport, nettoyage ou rénovation — décrivez votre besoin et recevez un devis gratuit. Réponse garantie sous 12 heures ouvrées."
     },
     "form": {
-      "headline": "Demandez votre devis",
-      "description": "Complétez le formulaire ci-dessous. Notre équipe analyse votre demande et revient vers vous par e-mail ou téléphone avec une proposition adaptée.",
+      "headline": "Demandez votre devis gratuit",
+      "description": "Quelques informations suffisent pour lancer votre dossier. Notre équipe vous recontacte par e-mail ou téléphone avec une proposition claire — sans engagement.",
       "successMessage": "Merci pour votre message. Nous vous recontacterons sous 12 heures ouvrées.",
       "errorMessage": "Une erreur est survenue. Veuillez réessayer ou nous écrire directement à info@fortivaservices.com.",
       "nameLabel": "Nom complet",
@@ -274,7 +288,7 @@
       "servicePlaceholder": "Sélectionnez un service (optionnel)",
       "messageLabel": "Description du projet",
       "messagePlaceholder": "Décrivez votre besoin, la commune d'intervention (Genève, Carouge, Meyrin…), vos délais et toute contrainte d'accès…",
-      "submitLabel": "Envoyer ma demande",
+      "submitLabel": "Obtenir mon devis gratuit",
       "submittingLabel": "Envoi en cours…",
       "sendAnotherLabel": "Envoyer une autre demande",
       "privacyConsentLabel": "J'accepte que mes données personnelles soient traitées par Fortiva Services conformément à la ",

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/ui/section-heading";
 import { ServiceDetailContent } from "@/components/sections/service-detail-content";
+import { ServiceGeneveLandingPage } from "@/components/sections/service-geneve-landing";
 import { ServiceHeroImage } from "@/components/sections/service-hero-image";
 import { RelatedSupportingSection } from "@/components/sections/services-section";
 import { CtaSection } from "@/components/sections/cta-section";
@@ -11,12 +12,20 @@ import {
   getServiceSlugs,
   getSiteContent,
 } from "@/lib/content";
+import {
+  getServiceGeneveLandingBySlug,
+  getServiceGeneveLandingSlugs,
+} from "@/lib/service-landings";
 import { JsonLd } from "@/components/seo/json-ld";
 import {
+  buildFaqPageJsonLd,
   buildPageMetadata,
+  buildServiceGeneveLandingJsonLd,
+  buildServiceGeneveLandingMetadata,
   buildServiceJsonLd,
   buildServicePageMetadata,
 } from "@/lib/metadata";
+import { getSiteUrl } from "@/lib/utils";
 import type { Metadata } from "next";
 
 interface ServicePageProps {
@@ -24,13 +33,22 @@ interface ServicePageProps {
 }
 
 export async function generateStaticParams() {
-  return getServiceSlugs().map((slug) => ({ slug }));
+  return [
+    ...getServiceSlugs().map((slug) => ({ slug })),
+    ...getServiceGeneveLandingSlugs().map((slug) => ({ slug })),
+  ];
 }
 
 export async function generateMetadata({
   params,
 }: ServicePageProps): Promise<Metadata> {
   const { slug } = await params;
+  const landing = getServiceGeneveLandingBySlug(slug);
+
+  if (landing) {
+    return buildServiceGeneveLandingMetadata(landing);
+  }
+
   const service = getServiceBySlug(slug);
 
   if (!service) {
@@ -42,6 +60,23 @@ export async function generateMetadata({
 
 export default async function ServiceDetailPage({ params }: ServicePageProps) {
   const { slug } = await params;
+  const landing = getServiceGeneveLandingBySlug(slug);
+
+  if (landing) {
+    const siteUrl = getSiteUrl();
+    const pageUrl = `${siteUrl}/services/${landing.slug}`;
+    const serviceJsonLd = buildServiceGeneveLandingJsonLd(landing);
+    const faqJsonLd = buildFaqPageJsonLd(landing.faq.items, pageUrl);
+
+    return (
+      <>
+        <JsonLd data={serviceJsonLd} />
+        <JsonLd data={faqJsonLd} />
+        <ServiceGeneveLandingPage landing={landing} />
+      </>
+    );
+  }
+
   const service = getServiceBySlug(slug);
 
   if (!service) {

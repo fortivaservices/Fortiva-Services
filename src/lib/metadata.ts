@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { BRAND_ASSETS, getBrandLogoUrl, getBrandOgImageUrl } from "@/lib/brand";
 import { getAllServices, getSiteContent } from "@/lib/content";
 import { getSiteUrl } from "@/lib/utils";
+import type { FaqItem, ServiceGeneveLanding, ZonePage } from "@/types";
 
 interface PageMetadataOptions {
   title?: string;
@@ -68,10 +70,10 @@ export function buildPageMetadata({
       description: pageDescription,
       images: [
         {
-          url: "/images/og-image.svg",
-          width: 1200,
-          height: 630,
-          alt: `${site.name} — Déménagement, nettoyage, rénovation et transport à Genève`,
+          url: BRAND_ASSETS.ogImage.src,
+          width: BRAND_ASSETS.ogImage.width,
+          height: BRAND_ASSETS.ogImage.height,
+          alt: BRAND_ASSETS.ogImage.alt,
         },
       ],
     },
@@ -79,7 +81,7 @@ export function buildPageMetadata({
       card: "summary_large_image",
       title: socialTitle,
       description: pageDescription,
-      images: ["/images/og-image.svg"],
+      images: [BRAND_ASSETS.ogImage.src],
     },
     robots: noIndex
       ? { index: false, follow: false }
@@ -108,6 +110,10 @@ export function buildLocalBusinessJsonLd() {
   const siteUrl = getSiteUrl();
   const services = getAllServices();
 
+  const sameAs = [site.social.linkedin, site.social.facebook, site.social.instagram].filter(
+    (url): url is string => Boolean(url),
+  );
+
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
@@ -115,8 +121,8 @@ export function buildLocalBusinessJsonLd() {
     name: site.name,
     legalName: site.legalName,
     url: siteUrl,
-    logo: `${siteUrl}/images/logo.svg`,
-    image: `${siteUrl}/images/logo.svg`,
+    logo: getBrandLogoUrl(siteUrl),
+    image: getBrandOgImageUrl(siteUrl),
     description: site.description,
     email: site.contact.email,
     telephone: site.contact.phoneTel,
@@ -136,6 +142,11 @@ export function buildLocalBusinessJsonLd() {
     },
     areaServed: [
       { "@type": "City", name: "Genève" },
+      { "@type": "City", name: "Carouge" },
+      { "@type": "City", name: "Vernier" },
+      { "@type": "City", name: "Meyrin" },
+      { "@type": "City", name: "Lancy" },
+      { "@type": "City", name: "Nyon" },
       { "@type": "AdministrativeArea", name: "Canton de Genève" },
       { "@type": "AdministrativeArea", name: "Canton de Vaud" },
     ],
@@ -170,6 +181,7 @@ export function buildLocalBusinessJsonLd() {
       })),
     },
     knowsLanguage: ["fr"],
+    ...(sameAs.length > 0 ? { sameAs } : {}),
     contactPoint: {
       "@type": "ContactPoint",
       telephone: site.contact.phoneTel,
@@ -213,3 +225,95 @@ export function buildServiceJsonLd(service: {
 }
 
 export const buildOrganizationJsonLd = buildLocalBusinessJsonLd;
+
+export function buildServiceGeneveLandingMetadata(landing: ServiceGeneveLanding) {
+  return buildPageMetadata({
+    title: landing.meta.title,
+    description: landing.meta.description,
+    ogTitle: `${landing.meta.title} | Fortiva Services`,
+    path: `/services/${landing.slug}`,
+  });
+}
+
+export function buildServiceGeneveLandingJsonLd(landing: ServiceGeneveLanding) {
+  const site = getSiteContent();
+  const siteUrl = getSiteUrl();
+  const pageUrl = `${siteUrl}/services/${landing.slug}`;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: landing.title,
+    description: landing.meta.description,
+    areaServed: [
+      { "@type": "City", name: "Genève" },
+      { "@type": "AdministrativeArea", name: "Canton de Genève" },
+    ],
+    provider: {
+      "@type": "LocalBusiness",
+      "@id": `${siteUrl}/#organization`,
+      name: site.name,
+      legalName: site.legalName,
+      url: siteUrl,
+      telephone: site.contact.phoneTel,
+      email: site.contact.email,
+    },
+    url: pageUrl,
+  };
+}
+
+export function buildZonePageMetadata(zone: ZonePage) {
+  return buildPageMetadata({
+    title: zone.meta.title,
+    description: zone.meta.description,
+    ogTitle: `${zone.meta.title} | Fortiva Services`,
+    path: `/zones/${zone.slug}`,
+  });
+}
+
+export function buildZonePageJsonLd(zone: ZonePage, pageUrl: string) {
+  const site = getSiteContent();
+  const siteUrl = getSiteUrl();
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: zone.meta.title,
+    description: zone.meta.description,
+    url: pageUrl,
+    inLanguage: "fr-CH",
+    isPartOf: {
+      "@type": "WebSite",
+      name: site.name,
+      url: siteUrl,
+    },
+    about: {
+      "@type": "City",
+      name: zone.name,
+      containedInPlace: {
+        "@type": "AdministrativeArea",
+        name: zone.slug === "nyon" ? "Canton de Vaud" : "Canton de Genève",
+      },
+    },
+    provider: {
+      "@type": "LocalBusiness",
+      "@id": `${siteUrl}/#organization`,
+    },
+  };
+}
+
+export function buildFaqPageJsonLd(items: FaqItem[], pageUrl: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+    url: pageUrl,
+  };
+}

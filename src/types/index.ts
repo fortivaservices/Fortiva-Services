@@ -7,10 +7,25 @@ export interface ContactInfo {
   email: string;
   phone: string;
   phoneTel: string;
+  whatsappUrl: string;
   address: string;
   hours: string;
   responseTime: string;
 }
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface FaqContent {
+  eyebrow: string;
+  headline: string;
+  description: string;
+  items: FaqItem[];
+}
+
+export type FaqPageKey = "home" | "contact" | "services";
 
 export interface SiteLabels {
   learnMore: string;
@@ -20,6 +35,7 @@ export interface SiteLabels {
   otherServices: string;
   complementaryServices: string;
   requestQuote: string;
+  getQuote: string;
   navigation: string;
   contact: string;
   services: string;
@@ -30,6 +46,7 @@ export interface SiteLabels {
   hours: string;
   responseTime: string;
   serviceArea: string;
+  zones: string;
   teamPhotoPlaceholder: string;
 }
 
@@ -147,6 +164,7 @@ export interface SiteContent {
     primary: string;
     secondary: string;
   };
+  trustChips: string[];
   labels: SiteLabels;
   legal: SiteLegal;
   cookieConsent: {
@@ -188,6 +206,12 @@ export interface SiteContent {
       button: string;
       note: string;
     };
+    inlineCta: {
+      headline: string;
+      description: string;
+      primaryLabel: string;
+      secondaryLabel: string;
+    };
   };
   about: {
     hero: {
@@ -219,6 +243,89 @@ export interface ServiceProcessStep {
   step: string;
   title: string;
   description: string;
+}
+
+export interface ZoneServiceOffer {
+  title: string;
+  description: string;
+  href: string;
+}
+
+export interface ZonePage {
+  slug: string;
+  name: string;
+  meta: {
+    title: string;
+    description: string;
+  };
+  hero: {
+    eyebrow: string;
+    headline: string;
+    subheadline: string;
+  };
+  intro: string;
+  localHighlight: string;
+  reassurance: {
+    headline: string;
+    paragraphs: string[];
+  };
+  services: {
+    eyebrow: string;
+    headline: string;
+    items: ZoneServiceOffer[];
+  };
+  faq?: FaqContent;
+  cta: {
+    headline: string;
+    description: string;
+    button: string;
+  };
+  relatedPages: Array<{ label: string; href: string }>;
+}
+
+export interface ServiceGeneveBenefit {
+  title: string;
+  description: string;
+}
+
+export interface ServiceGeneveLanding {
+  slug: string;
+  relatedServiceSlug: string;
+  contactServiceParam: string;
+  title: string;
+  meta: {
+    title: string;
+    description: string;
+  };
+  hero: {
+    eyebrow: string;
+    headline: string;
+    subheadline: string;
+  };
+  intro: string;
+  localContext: string;
+  benefits: {
+    eyebrow: string;
+    headline: string;
+    items: ServiceGeneveBenefit[];
+  };
+  process: {
+    eyebrow: string;
+    headline: string;
+    steps: ServiceProcessStep[];
+  };
+  faq: {
+    eyebrow: string;
+    headline: string;
+    description: string;
+    items: FaqItem[];
+  };
+  cta: {
+    headline: string;
+    description: string;
+    button: string;
+  };
+  relatedPages: Array<{ label: string; href: string }>;
 }
 
 export interface Service {

@@ -1,6 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover } from "@/components/ui/motion";
+import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover, SectionReveal } from "@/components/ui/motion";
 import { cn } from "@/lib/utils";
 import type { ReviewsContent } from "@/types";
 
@@ -39,7 +39,7 @@ export function ReviewsSection({
   const items = reviews.items.slice(offset, end);
 
   return (
-    <section
+    <SectionReveal
       className={
         compact
           ? "section-padding !pt-0"
@@ -99,6 +99,6 @@ export function ReviewsSection({
           </FadeIn>
         )}
       </Container>
-    </section>
+    </SectionReveal>
   );
 }

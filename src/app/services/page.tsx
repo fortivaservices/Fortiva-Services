@@ -5,9 +5,13 @@ import {
 } from "@/components/sections/services-section";
 import { TrustSignalsSection } from "@/components/sections/trust-section";
 import { CtaSection } from "@/components/sections/cta-section";
+import { FaqSection } from "@/components/sections/faq-section";
 import { TrustBar } from "@/components/sections/trust-section";
-import { getAllServices, getSiteContent } from "@/lib/content";
-import { buildPageMetadata } from "@/lib/metadata";
+import { JsonLd } from "@/components/seo/json-ld";
+import { getAllServices, getFaqContent, getSiteContent } from "@/lib/content";
+import { buildFaqPageJsonLd, buildPageMetadata } from "@/lib/metadata";
+import { ZoneLinksStrip } from "@/components/ui/zone-links-strip";
+import { getSiteUrl } from "@/lib/utils";
 
 export const metadata = buildPageMetadata({
   title: "Services — déménagement, nettoyage, rénovation & transport Genève",
@@ -20,9 +24,13 @@ export default function ServicesPage() {
   const site = getSiteContent();
   const services = getAllServices();
   const { pillars, complementary, trust } = site.servicesPage;
+  const servicesFaq = getFaqContent("services");
+  const siteUrl = getSiteUrl();
+  const faqJsonLd = buildFaqPageJsonLd(servicesFaq.items, `${siteUrl}/services`);
 
   return (
     <>
+      <JsonLd data={faqJsonLd} />
       <PageHero
         eyebrow={site.servicesPage.hero.eyebrow}
         headline={site.servicesPage.hero.headline}
@@ -45,6 +53,8 @@ export default function ServicesPage() {
         headline={trust.headline}
         items={trust.items}
       />
+      <FaqSection content={servicesFaq} ctaLabel={site.labels.getQuote} />
+      <ZoneLinksStrip />
       <CtaSection
         headline={site.home.cta.headline}
         description={site.home.cta.description}

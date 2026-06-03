@@ -7,23 +7,32 @@ import { FeaturesSection } from "@/components/sections/features-section";
 import { ServicesPreviewSection } from "@/components/sections/services-section";
 import { ReviewsSection } from "@/components/sections/reviews-section";
 import { CtaSection } from "@/components/sections/cta-section";
-import { getFeaturedServices, getSiteContent } from "@/lib/content";
-import { buildPageMetadata } from "@/lib/metadata";
+import { InlineCtaBand } from "@/components/sections/inline-cta-band";
+import { FaqSection } from "@/components/sections/faq-section";
+import { JsonLd } from "@/components/seo/json-ld";
+import { getFeaturedServices, getFaqContent, getSiteContent } from "@/lib/content";
+import { buildFaqPageJsonLd, buildPageMetadata } from "@/lib/metadata";
+import { getSiteUrl } from "@/lib/utils";
 
 export const metadata = buildPageMetadata({
   title: "Déménagement, nettoyage, rénovation & transport à Genève",
   description:
-    "Fortiva Services — déménagement Genève, nettoyage Genève, rénovation Genève et transport marchandises Genève. Particuliers, PME et syndics. Devis gratuit, réponse sous 12 h ouvrées.",
-  ogTitle: "Fortiva Services — Déménagement, nettoyage, rénovation & transport à Genève",
+    "Fortiva Services — entreprise genevoise : déménagement, nettoyage fin de bail, rénovation et transport de marchandises à Genève, Carouge, Meyrin, Vernier, Lancy, Nyon et région lémanique. Devis gratuit, réponse sous 12 h ouvrées.",
+  ogTitle:
+    "Fortiva Services — Déménagement, nettoyage, rénovation & transport à Genève",
   path: "/",
 });
 
 export default function HomePage() {
   const site = getSiteContent();
   const featuredServices = getFeaturedServices();
+  const homeFaq = getFaqContent("home");
+  const siteUrl = getSiteUrl();
+  const faqJsonLd = buildFaqPageJsonLd(homeFaq.items, `${siteUrl}/`);
 
   return (
     <>
+      <JsonLd data={faqJsonLd} />
       <HeroSection
         siteName={site.name}
         eyebrow={site.home.hero.eyebrow}
@@ -32,12 +41,21 @@ export default function HomePage() {
         primaryCta={site.home.hero.primaryCta}
         secondaryCta={site.home.hero.secondaryCta}
         serviceTags={site.home.serviceTags}
+        contact={site.contact}
+        trustChips={site.trustChips}
       />
       <TrustBar items={site.trustBar} />
       <ServiceShowcaseSection
         eyebrow={site.home.showcase.eyebrow}
         headline={site.home.showcase.headline}
         description={site.home.showcase.description}
+      />
+      <InlineCtaBand
+        headline={site.home.inlineCta.headline}
+        description={site.home.inlineCta.description}
+        primaryLabel={site.home.inlineCta.primaryLabel}
+        secondaryLabel={site.home.inlineCta.secondaryLabel}
+        trustItems={site.trustChips}
       />
       <StatsSection stats={site.home.stats} />
       <ServiceAreaSection
@@ -56,6 +74,7 @@ export default function HomePage() {
         services={featuredServices}
       />
       <ReviewsSection reviews={site.reviews} />
+      <FaqSection content={homeFaq} ctaLabel={site.labels.getQuote} />
       <CtaSection
         headline={site.home.cta.headline}
         description={site.home.cta.description}

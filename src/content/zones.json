@@ -1,0 +1,410 @@
+[
+  {
+    "slug": "geneve",
+    "name": "Genève",
+    "meta": {
+      "title": "Services à Genève — déménagement, nettoyage, transport & rénovation",
+      "description": "Fortiva Services à Genève : déménagement, nettoyage fin de bail, transport de marchandises et rénovation intérieure. Devis gratuit, réponse sous 12 h ouvrées."
+    },
+    "hero": {
+      "eyebrow": "Zone d'intervention · Genève-ville",
+      "headline": "Vos prestations à Genève, pilotées par une équipe locale",
+      "subheadline": "Particuliers, PME, commerces et régies : Fortiva Services coordonne déménagement, nettoyage, transport et travaux avec un interlocuteur unique, du devis à la livraison."
+    },
+    "intro": "Genève-ville concentre des immeubles anciens, des tours récentes et des rues où chaque accès compte. Fortiva Services y intervient au quotidien pour des missions variées — déménagements d'appartements rue du Rhône, nettoyages de fin de bail en Eaux-Vives, livraisons en centre-ville ou rafraîchissements de bureaux aux Nations.",
+    "localHighlight": "Notre siège est situé rue de Montchoisy : nous connaissons les contraintes genevoises — autorisations de stationnement, horaires de copropriété, ascenseurs partagés — et nous les intégrons dès l'estimation de votre projet.",
+    "reassurance": {
+      "headline": "Pourquoi faire appel à Fortiva Services à Genève",
+      "paragraphs": [
+        "Un devis gratuit, structuré et sans engagement, avec réponse sous 12 heures ouvrées pour les demandes reçues en jour ouvré.",
+        "Des équipes organisées, un matériel adapté et une communication claire à chaque étape — vous savez qui intervient et quand.",
+        "La possibilité de regrouper plusieurs prestations (déménagement, fin de bail, transport) avec le même interlocuteur."
+      ]
+    },
+    "services": {
+      "eyebrow": "Prestations à Genève",
+      "headline": "Quatre métiers pour couvrir vos besoins sur place",
+      "items": [
+        {
+          "title": "Déménagement à Genève",
+          "description": "Appartements, bureaux et commerces : emballage, manutention, transport et installation selon vos accès et votre calendrier.",
+          "href": "/services/demenagement-geneve"
+        },
+        {
+          "title": "Nettoyage de fin de bail",
+          "description": "Remise en état avant restitution — cuisine, sanitaires, sols et pièces de vie traités avec méthode.",
+          "href": "/services/nettoyage-fin-de-bail-geneve"
+        },
+        {
+          "title": "Transport de marchandises",
+          "description": "Livraisons et enlèvements en centre-ville ou entre quartiers, avec créneaux confirmés à l'avance.",
+          "href": "/services/transport-marchandises-geneve"
+        },
+        {
+          "title": "Rénovation intérieure",
+          "description": "Peinture et rafraîchissement de logements ou locaux professionnels, avec périmètre défini au devis.",
+          "href": "/services/renovation-geneve"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions utiles",
+      "headline": "Intervenir à Genève : ce que nos clients demandent",
+      "description": "Quelques précisions avant votre demande de devis.",
+      "items": [
+        {
+          "question": "Intervenez-vous dans tous les quartiers de Genève ?",
+          "answer": "Oui, nous couvrons l'ensemble de Genève-ville et adaptons notre organisation aux spécificités de chaque adresse lors de la visite ou de l'échange préalable."
+        },
+        {
+          "question": "Puis-je demander plusieurs prestations en une seule fois ?",
+          "answer": "Oui. Déménagement, fin de bail, transport ou petits travaux peuvent être coordonnés avec un seul contact Fortiva Services."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Un projet à Genève ?",
+      "description": "Décrivez votre besoin et la commune d'intervention. Devis gratuit — réponse sous 12 h ouvrées.",
+      "button": "Demander votre devis gratuit"
+    },
+    "relatedPages": [
+      { "label": "Déménagement Genève", "href": "/services/demenagement-geneve" },
+      { "label": "Tous nos services", "href": "/services" },
+      { "label": "Contact", "href": "/contact" }
+    ]
+  },
+  {
+    "slug": "carouge",
+    "name": "Carouge",
+    "meta": {
+      "title": "Services à Carouge — déménagement, nettoyage & transport",
+      "description": "Fortiva Services à Carouge : déménagement, nettoyage fin de bail, transport et rénovation. Entreprise genevoise, devis gratuit, intervention planifiée."
+    },
+    "hero": {
+      "eyebrow": "Zone d'intervention · Carouge",
+      "headline": "Fortiva Services à Carouge, au cœur de la cité sarde",
+      "subheadline": "Rues étroites, immeubles en pierre et logements familiaux : nous adaptons déménagements, nettoyages et livraisons aux réalités du terrain carougeois."
+    },
+    "intro": "Carouge allie charme historique et densité résidentielle. Les déménagements y demandent souvent une anticipation fine du stationnement et des volumes. Fortiva Services accompagne particuliers et professionnels pour des prestations nettes, planifiées et expliquées en amont.",
+    "localHighlight": "Depuis Genève, nos équipes rejoignent Carouge rapidement. Nous tenons compte des contraintes d'accès typiques du centre-ville carougeois et des délais serrés liés aux baux ou aux ouvertures de commerce.",
+    "reassurance": {
+      "headline": "Notre engagement à Carouge",
+      "paragraphs": [
+        "Estimation gratuite après échange ou visite, avec un interlocuteur identifié.",
+        "Respect des horaires convenus et des consignes de copropriété communiquées.",
+        "Prestations complémentaires possibles : fin de bail après départ, transport ponctuel de mobilier."
+      ]
+    },
+    "services": {
+      "eyebrow": "Prestations à Carouge",
+      "headline": "Services disponibles dans la commune",
+      "items": [
+        {
+          "title": "Déménagement à Carouge",
+          "description": "Montée d'escaliers, rues piétonnes ou cours intérieures : nous dimensionnons équipe et matériel en conséquence.",
+          "href": "/services/demenagement-geneve"
+        },
+        {
+          "title": "Nettoyage de fin de bail",
+          "description": "Idéal avant remise des clés dans les logements carougeois, avec focus cuisine et sanitaires.",
+          "href": "/services/nettoyage-fin-de-bail-geneve"
+        },
+        {
+          "title": "Transport de marchandises",
+          "description": "Livraison de mobilier, stock ou équipement entre Carouge, Genève et communes voisines.",
+          "href": "/services/transport-marchandises-geneve"
+        },
+        {
+          "title": "Rénovation intérieure",
+          "description": "Rafraîchissement de murs et pièces avant relocation ou reprise d'activité commerciale.",
+          "href": "/services/renovation-geneve"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions utiles",
+      "headline": "Prestations à Carouge",
+      "description": "Réponses avant de nous contacter.",
+      "items": [
+        {
+          "question": "Combien de temps à l'avance réserver un déménagement à Carouge ?",
+          "answer": "Nous recommandons de nous écrire dès que votre date est connue, surtout en période chargée. Nous confirmons la faisabilité et le créneau après analyse de votre dossier."
+        },
+        {
+          "question": "Proposez-vous le nettoyage après un déménagement sortant ?",
+          "answer": "Oui, nous pouvons enchaîner déménagement et fin de bail avec la même organisation, selon votre calendrier de remise des clés."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Un projet à Carouge ?",
+      "description": "Précisez votre adresse, le type de prestation et vos délais. Nous revenons vers vous avec un devis gratuit.",
+      "button": "Demander votre devis gratuit"
+    },
+    "relatedPages": [
+      { "label": "Services à Genève-ville", "href": "/zones/geneve" },
+      { "label": "Contact", "href": "/contact" }
+    ]
+  },
+  {
+    "slug": "meyrin",
+    "name": "Meyrin",
+    "meta": {
+      "title": "Services à Meyrin — déménagement, nettoyage & livraisons",
+      "description": "Fortiva Services à Meyrin : déménagement résidentiel et pro, nettoyage fin de bail, transport et rénovation. Devis gratuit, équipes organisées."
+    },
+    "hero": {
+      "eyebrow": "Zone d'intervention · Meyrin",
+      "headline": "Fortiva Services à Meyrin, entre résidences et zones d'activité",
+      "subheadline": "Quartiers résidentiels, bureaux et commerces : nous intervenons pour des déménagements structurés, des nettoyages de fin de bail et des transports adaptés à vos volumes."
+    },
+    "intro": "Meyrin combine habitat dense et tissu économique actif. Les déménagements de familles, les transferts de bureaux et les livraisons pour commerces locaux nécessitent ponctualité et coordination. Fortiva Services planifie chaque mission avec un devis détaillé.",
+    "localHighlight": "Proximité avec l'aéroport et les axes routiers : nous intégrons vos contraintes horaires et d'accès parking lors de l'estimation, pour des interventions sans improvisation.",
+    "reassurance": {
+      "headline": "Travailler avec nous à Meyrin",
+      "paragraphs": [
+        "Devis gratuit et réponse rapide en jour ouvré.",
+        "Équipes habituées aux immeubles collectifs et aux locaux professionnels de la commune.",
+        "Possibilité de combiner transport, manutention et nettoyage selon votre projet."
+      ]
+    },
+    "services": {
+      "eyebrow": "Prestations à Meyrin",
+      "headline": "Nos services dans la commune",
+      "items": [
+        {
+          "title": "Déménagement à Meyrin",
+          "description": "Appartements et bureaux : protection du mobilier, chargement et installation dans vos nouveaux locaux.",
+          "href": "/services/demenagement-geneve"
+        },
+        {
+          "title": "Nettoyage de fin de bail",
+          "description": "Remise en état soignée pour appartements et studios avant état des lieux.",
+          "href": "/services/nettoyage-fin-de-bail-geneve"
+        },
+        {
+          "title": "Transport de marchandises",
+          "description": "Flux ponctuels ou récurrents pour entreprises et particuliers entre Meyrin et la région.",
+          "href": "/services/transport-marchandises-geneve"
+        },
+        {
+          "title": "Rénovation intérieure",
+          "description": "Peinture et remise à niveau de pièces avant entrée de locataire ou reprise d'activité.",
+          "href": "/services/renovation-geneve"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions utiles",
+      "headline": "Interventions à Meyrin",
+      "description": "Une précision fréquente pour les entreprises de la commune.",
+      "items": [
+        {
+          "question": "Intervenez-vous pour des déménagements de bureaux à Meyrin ?",
+          "answer": "Oui, nous organisons les transferts de postes de travail, archives et mobilier avec planification des créneaux pour limiter l'impact sur votre activité."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Besoin d'une équipe à Meyrin ?",
+      "description": "Contactez-nous avec le détail de votre projet. Estimation gratuite sous 12 h ouvrées.",
+      "button": "Obtenir une estimation rapide"
+    },
+    "relatedPages": [
+      { "label": "Services à Vernier", "href": "/zones/vernier" },
+      { "label": "Tous nos services", "href": "/services" },
+      { "label": "Contact", "href": "/contact" }
+    ]
+  },
+  {
+    "slug": "vernier",
+    "name": "Vernier",
+    "meta": {
+      "title": "Services à Vernier — déménagement & nettoyage professionnel",
+      "description": "Fortiva Services à Vernier : déménagement, fin de bail, transport de marchandises et rénovation. Devis gratuit, intervention dans le canton de Genève."
+    },
+    "hero": {
+      "eyebrow": "Zone d'intervention · Vernier",
+      "headline": "Fortiva Services à Vernier, pour particuliers et entreprises",
+      "subheadline": "De la Jonction vernoise aux zones résidentielles, nous répondons aux demandes de déménagement, nettoyage et transport avec méthode et transparence."
+    },
+    "intro": "Vernier est l'une des communes les plus peuplées du canton : les projets y sont fréquents et souvent planifiés à date fixe. Fortiva Services accompagne locataires, propriétaires et PME avec des prestations cadrées et un suivi direct.",
+    "localHighlight": "Nous intervenons dans l'ensemble de la commune, en tenant compte des accès, des ascenseurs et des créneaux autorisés par les régies — points clarifiés lors de votre demande de devis.",
+    "reassurance": {
+      "headline": "Ce que nous apportons à Vernier",
+      "paragraphs": [
+        "Un interlocuteur unique du devis à la fin de mission.",
+        "Des équipes équipées pour manutention, transport et nettoyage professionnel.",
+        "Une communication simple : horaires confirmés, ajustements anticipés si nécessaire."
+      ]
+    },
+    "services": {
+      "eyebrow": "Prestations à Vernier",
+      "headline": "Services proposés dans la commune",
+      "items": [
+        {
+          "title": "Déménagement à Vernier",
+          "description": "Résidentiel et professionnel, avec estimation des volumes et des contraintes d'accès vernoises.",
+          "href": "/services/demenagement-geneve"
+        },
+        {
+          "title": "Nettoyage de fin de bail",
+          "description": "Préparation du logement avant remise des clés, pièces humides et espaces de vie inclus.",
+          "href": "/services/nettoyage-fin-de-bail-geneve"
+        },
+        {
+          "title": "Transport de marchandises",
+          "description": "Enlèvement et livraison pour commerces et particuliers, créneaux définis à l'avance.",
+          "href": "/services/transport-marchandises-geneve"
+        },
+        {
+          "title": "Rénovation intérieure",
+          "description": "Travaux de peinture et rafraîchissement ciblés sur logements et locaux.",
+          "href": "/services/renovation-geneve"
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Votre projet à Vernier",
+      "description": "Décrivez-nous votre besoin — nous vous répondons avec un devis gratuit et un planning indicatif.",
+      "button": "Demander votre devis gratuit"
+    },
+    "relatedPages": [
+      { "label": "Services à Meyrin", "href": "/zones/meyrin" },
+      { "label": "Contact", "href": "/contact" }
+    ]
+  },
+  {
+    "slug": "lancy",
+    "name": "Lancy",
+    "meta": {
+      "title": "Services à Lancy — déménagement, nettoyage & rénovation",
+      "description": "Fortiva Services à Lancy (Petit-Lancy, Grand-Lancy) : déménagement, nettoyage fin de bail, transport et travaux intérieurs. Devis gratuit sous 12 h."
+    },
+    "hero": {
+      "eyebrow": "Zone d'intervention · Lancy",
+      "headline": "Fortiva Services à Lancy, du Petit-Lancy au Grand-Lancy",
+      "subheadline": "Commune résidentielle et dynamique : déménagements, fins de bail et livraisons planifiés avec le même niveau d'exigence qu'à Genève-ville."
+    },
+    "intro": "Lancy accueille de nombreux logements et commerces de proximité. Les départs de locataires, arrivées de familles et besoins ponctuels de transport s'y succèdent. Fortiva Services structure vos prestations pour respecter dates et contraintes d'immeuble.",
+    "localHighlight": "Petit-Lancy et Grand-Lancy présentent des profils d'accès différents : nous affinons notre devis en fonction de votre adresse précise et du volume à traiter.",
+    "reassurance": {
+      "headline": "Notre approche à Lancy",
+      "paragraphs": [
+        "Devis gratuit, détaillé, sans engagement.",
+        "Interventions possibles en soirée ou sur créneaux définis selon disponibilités et autorisations.",
+        "Coordination possible entre déménagement, nettoyage et petits travaux de rénovation."
+      ]
+    },
+    "services": {
+      "eyebrow": "Prestations à Lancy",
+      "headline": "Nos métiers dans la commune",
+      "items": [
+        {
+          "title": "Déménagement à Lancy",
+          "description": "Accompagnement complet pour appartements et maisons, du cartonnage à l'installation.",
+          "href": "/services/demenagement-geneve"
+        },
+        {
+          "title": "Nettoyage de fin de bail",
+          "description": "Nettoyage méthodique avant état des lieux ou remise au bailleur.",
+          "href": "/services/nettoyage-fin-de-bail-geneve"
+        },
+        {
+          "title": "Transport de marchandises",
+          "description": "Livraisons entre Lancy, Genève et communes limitrophes, manutention incluse selon devis.",
+          "href": "/services/transport-marchandises-geneve"
+        },
+        {
+          "title": "Rénovation intérieure",
+          "description": "Remise à niveau de surfaces et pièces avant relocation.",
+          "href": "/services/renovation-geneve"
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Un besoin à Lancy ?",
+      "description": "Formulaire ou téléphone : nous revenons vers vous sous 12 h ouvrées avec une proposition adaptée.",
+      "button": "Parler à un conseiller"
+    },
+    "relatedPages": [
+      { "label": "Services à Carouge", "href": "/zones/carouge" },
+      { "label": "Déménagement Genève", "href": "/services/demenagement-geneve" },
+      { "label": "Contact", "href": "/contact" }
+    ]
+  },
+  {
+    "slug": "nyon",
+    "name": "Nyon",
+    "meta": {
+      "title": "Services à Nyon — déménagement & prestations région lémanique",
+      "description": "Fortiva Services à Nyon et rives du Léman : déménagement, nettoyage, transport et rénovation. Base à Genève, interventions planifiées en Vaud limitrophe."
+    },
+    "hero": {
+      "eyebrow": "Zone d'intervention · Nyon",
+      "headline": "Fortiva Services à Nyon, au bord du Léman",
+      "subheadline": "Depuis notre base genevoise, nous organisons déménagements, nettoyages et transports pour particuliers et entreprises nyonnaises — avec planification claire et devis transparent."
+    },
+    "intro": "Nyon attire familles et entreprises en mouvement permanent. Les trajets entre le canton de Vaud et Genève font partie du quotidien régional. Fortiva Services prend en charge vos missions à Nyon lorsque le périmètre et le calendrier sont validés au devis.",
+    "localHighlight": "Nous intervenons sur Nyon et ses environs immédiats pour des projets cohérents avec notre organisation lémanique — déménagement intra-commune, fin de bail ou livraison depuis Genève.",
+    "reassurance": {
+      "headline": "Pourquoi nous contacter pour Nyon",
+      "paragraphs": [
+        "Une entreprise ancrée à Genève, habituée aux flux transfrontaliers et intercantonaux de la région.",
+        "Devis gratuit après compréhension de votre adresse, volumes et délais.",
+        "Même exigence de qualité que sur le reste du canton de Genève."
+      ]
+    },
+    "services": {
+      "eyebrow": "Prestations à Nyon",
+      "headline": "Services disponibles sur Nyon",
+      "items": [
+        {
+          "title": "Déménagement à Nyon",
+          "description": "Projets résidentiels ou professionnels, avec trajet et accès intégrés au chiffrage.",
+          "href": "/services/demenagement-geneve"
+        },
+        {
+          "title": "Nettoyage de fin de bail",
+          "description": "Remise en état avant restitution de votre logement nyonnais.",
+          "href": "/services/nettoyage-fin-de-bail-geneve"
+        },
+        {
+          "title": "Transport de marchandises",
+          "description": "Liaisons Nyon – Genève – communes voisines selon vos fenêtres horaires.",
+          "href": "/services/transport-marchandises-geneve"
+        },
+        {
+          "title": "Rénovation intérieure",
+          "description": "Peinture et rafraîchissement pour logements et petits locaux commerciaux.",
+          "href": "/services/renovation-geneve"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions utiles",
+      "headline": "Interventions à Nyon",
+      "description": "Informations pratiques depuis Genève.",
+      "items": [
+        {
+          "question": "Couvrez-vous Nyon depuis Genève ?",
+          "answer": "Oui, pour des missions définies au devis. Nous confirmons la faisabilité, le trajet et le créneau lors de votre demande — notamment pour déménagements et livraisons."
+        },
+        {
+          "question": "Les tarifs sont-ils les mêmes qu'à Genève ?",
+          "answer": "Le devis reflète volumes, accès et distance. Chaque projet nyonnais est chiffré individuellement, sans engagement avant votre validation."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Projet à Nyon ou sur la rivière ?",
+      "description": "Indiquez votre adresse et la nature de la prestation. Réponse sous 12 h ouvrées.",
+      "button": "Demander votre devis gratuit"
+    },
+    "relatedPages": [
+      { "label": "Services à Genève", "href": "/zones/geneve" },
+      { "label": "Tous nos services", "href": "/services" },
+      { "label": "Contact", "href": "/contact" }
+    ]
+  }
+]

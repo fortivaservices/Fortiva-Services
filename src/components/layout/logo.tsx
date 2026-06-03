@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { BRAND_ASSETS } from "@/lib/brand";
 import { cn } from "@/lib/utils";
 
 interface LogoProps {
@@ -7,13 +8,11 @@ interface LogoProps {
   layout?: "header" | "footer" | "hero" | "badge";
 }
 
-const LOGO_SRC = "/images/logo.svg";
-
 const layoutStyles = {
-  header: "h-[3.125rem] w-auto sm:h-[3rem] lg:h-[4.25rem]",
-  footer: "h-[4.5rem] w-auto sm:h-20",
-  hero: "h-14 w-auto sm:h-16",
-  badge: "h-7 w-7 rounded-md",
+  header: "h-[3.25rem] w-auto max-w-[3.25rem] sm:h-[3.5rem] sm:max-w-[3.5rem] lg:h-[4rem] lg:max-w-[4rem]",
+  footer: "h-[4.75rem] w-auto max-w-[4.75rem] sm:h-[5.25rem] sm:max-w-[5.25rem]",
+  hero: "h-[3.75rem] w-auto max-w-[3.75rem] sm:h-[4.25rem] sm:max-w-[4.25rem]",
+  badge: "h-9 w-9 max-w-9 rounded-md",
 } as const;
 
 export function Logo({ siteName, className, layout = "header" }: LogoProps) {
@@ -30,11 +29,21 @@ export function Logo({ siteName, className, layout = "header" }: LogoProps) {
         )}
       >
         <Image
-          src={LOGO_SRC}
+          src={BRAND_ASSETS.logo.src}
           alt={siteName}
-          width={320}
-          height={320}
+          width={BRAND_ASSETS.logo.width}
+          height={BRAND_ASSETS.logo.height}
           className={cn("block object-contain object-center", layoutStyles[layout])}
+          sizes={
+            layout === "badge"
+              ? "36px"
+              : layout === "header"
+                ? "(max-width: 1024px) 56px, 64px"
+                : layout === "hero"
+                  ? "(max-width: 640px) 60px, 68px"
+                  : "(max-width: 640px) 76px, 84px"
+          }
+          quality={95}
           priority={layout === "header" || layout === "hero"}
         />
       </div>

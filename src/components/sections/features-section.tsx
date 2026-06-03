@@ -1,6 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover } from "@/components/ui/motion";
+import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover, SectionReveal } from "@/components/ui/motion";
 
 interface FeaturesSectionProps {
   eyebrow: string;
@@ -14,7 +14,7 @@ export function FeaturesSection({
   items,
 }: FeaturesSectionProps) {
   return (
-    <section className="section-padding">
+    <SectionReveal className="section-padding">
       <Container>
         <FadeIn>
           <SectionHeading eyebrow={eyebrow} headline={headline} />
@@ -41,6 +41,6 @@ export function FeaturesSection({
           ))}
         </StaggerContainer>
       </Container>
-    </section>
+    </SectionReveal>
   );
 }

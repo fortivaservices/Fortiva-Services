@@ -2,9 +2,12 @@ import { ButtonLink } from "@/components/ui/button";
 import { BrandWatermark } from "@/components/ui/brand-watermark";
 import { Container } from "@/components/layout/container";
 import { Logo } from "@/components/layout/logo";
+import { QuickContactBlock } from "@/components/sections/quick-contact-block";
+import { TrustChips } from "@/components/ui/trust-chips";
 import { HeroReveal } from "@/components/ui/motion";
 import { HeroParallax } from "@/components/ui/hero-parallax";
 import { getHeroImage } from "@/lib/service-images";
+import type { ContactInfo } from "@/types";
 import Image from "next/image";
 
 interface HeroSectionProps {
@@ -15,6 +18,8 @@ interface HeroSectionProps {
   primaryCta: string;
   secondaryCta: string;
   serviceTags: string[];
+  contact: ContactInfo;
+  trustChips: string[];
 }
 
 export function HeroSection({
@@ -25,6 +30,8 @@ export function HeroSection({
   primaryCta,
   secondaryCta,
   serviceTags,
+  contact,
+  trustChips,
 }: HeroSectionProps) {
   const heroImage = getHeroImage();
 
@@ -65,7 +72,8 @@ export function HeroSection({
               </p>
             </HeroReveal>
             <HeroReveal delay={0.44}>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <TrustChips items={trustChips} className="mt-6" />
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <ButtonLink href="/contact" size="lg" className="w-full sm:w-auto">
                   {primaryCta}
                 </ButtonLink>
@@ -79,7 +87,10 @@ export function HeroSection({
                 </ButtonLink>
               </div>
             </HeroReveal>
-            <HeroReveal delay={0.56}>
+            <HeroReveal delay={0.52}>
+              <QuickContactBlock contact={contact} />
+            </HeroReveal>
+            <HeroReveal delay={0.6}>
               <div className="mt-8 flex flex-wrap gap-2">
                 {serviceTags.map((tag) => (
                   <span

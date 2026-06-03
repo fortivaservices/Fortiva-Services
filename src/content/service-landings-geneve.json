@@ -1,0 +1,398 @@
+[
+  {
+    "slug": "demenagement-geneve",
+    "relatedServiceSlug": "demenagement",
+    "contactServiceParam": "demenagement",
+    "title": "Déménagement à Genève",
+    "meta": {
+      "title": "Déménagement à Genève — particuliers, PME & syndics",
+      "description": "Déménagement professionnel à Genève et dans le canton : emballage, manutention, transport et installation. Devis gratuit, équipes organisées, réponse sous 12 h. Fortiva Services."
+    },
+    "hero": {
+      "eyebrow": "Déménagement · Genève & canton",
+      "headline": "Votre déménagement à Genève, orchestré de A à Z",
+      "subheadline": "Appartements, bureaux et commerces : Fortiva Services planifie, protège et transporte vos biens avec méthode — de la visite de repérage à la remise des clés dans vos nouveaux locaux."
+    },
+    "intro": "Déménager à Genève impose souvent des contraintes précises : accès étroits, ascenseurs partagés, autorisations de stationnement, horaires de copropriété. Fortiva Services structure chaque mission autour d'un interlocuteur unique, d'un devis détaillé et d'équipes habituées au terrain genevois.",
+    "localContext": "Nous intervenons à Genève-ville et dans les communes du canton — Carouge, Vernier, Meyrin, Lancy, Plan-les-Ouates, Nyon — ainsi que vers le Vaud limitrophe lorsque votre projet l'exige.",
+    "benefits": {
+      "eyebrow": "Pourquoi nous confier votre déménagement",
+      "headline": "Une organisation claire, pensée pour le terrain genevois",
+      "items": [
+        {
+          "title": "Devis gratuit après évaluation réelle",
+          "description": "Visite sur site ou échange approfondi pour chiffrer volumes, accès et options (emballage, démontage, protection). Vous recevez une proposition structurée, sans surprise."
+        },
+        {
+          "title": "Protection soignée de vos biens",
+          "description": "Couvertures, housses et emballages adaptés au mobilier, aux équipements de bureau et aux objets fragiles. Chaque pièce est traitée selon sa sensibilité."
+        },
+        {
+          "title": "Équipes formées à la manutention",
+          "description": "Chargement, transport et déchargement réalisés avec le matériel adéquat. Nous anticipons les contraintes d'accès typiques des immeubles genevois."
+        },
+        {
+          "title": "Particuliers comme professionnels",
+          "description": "Déménagements résidentiels, transferts de bureaux, commerces ou archives : un même niveau d'exigence, adapté à l'échelle et au calendrier de votre projet."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Notre méthode",
+      "headline": "Quatre étapes pour un déménagement maîtrisé",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Repérage & devis",
+          "description": "Analyse du volume, des accès et du calendrier. Nous vous remettons un devis gratuit et un planning indicatif."
+        },
+        {
+          "step": "02",
+          "title": "Préparation",
+          "description": "Validation de la date, des ressources et du matériel d'emballage. Vous savez qui intervient et à quel horaire."
+        },
+        {
+          "step": "03",
+          "title": "Déménagement",
+          "description": "Emballage si prévu, chargement sécurisé, transport et livraison dans vos nouveaux locaux."
+        },
+        {
+          "step": "04",
+          "title": "Installation",
+          "description": "Remise en place du mobilier et des équipements selon vos consignes, pour une reprise d'activité ou d'habitation fluide."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "headline": "Déménagement à Genève : ce qu'il faut savoir",
+      "description": "Des réponses concrètes avant de demander votre estimation.",
+      "items": [
+        {
+          "question": "Combien coûte un déménagement à Genève ?",
+          "answer": "Le prix dépend du volume, des étages, de la distance et des prestations choisies (emballage, démontage, protection). Fortiva Services établit un devis gratuit après échange ou visite — vous obtenez un montant détaillé avant tout engagement."
+        },
+        {
+          "question": "Intervenez-vous pour un déménagement de bureau ?",
+          "answer": "Oui. Nous organisons les transferts de bureaux et commerces à Genève : mobilier, postes de travail, archives et matériel informatique, avec planification des créneaux pour limiter l'impact sur votre activité."
+        },
+        {
+          "question": "Gérez-vous les autorisations de stationnement ?",
+          "answer": "Nous vous guidons sur les démarches liées au stationnement et à l'accès au bâtiment. Lors de la visite, nous identifions les points sensibles pour adapter le dispositif de chargement."
+        },
+        {
+          "question": "Proposez-vous l'emballage et le démontage ?",
+          "answer": "Oui, en option intégrée à votre devis : protection des meubles, démontage-remontage et emballage des objets fragiles, selon le niveau de service souhaité."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Planifiez votre déménagement à Genève",
+      "description": "Décrivez votre projet — date souhaitée, volume, communes de départ et d'arrivée. Nous vous répondons avec un devis gratuit sous 12 h ouvrées.",
+      "button": "Demander votre devis gratuit"
+    },
+    "relatedPages": [
+      { "label": "Fiche déménagement complète", "href": "/services/demenagement" },
+      { "label": "Nettoyage fin de bail Genève", "href": "/services/nettoyage-fin-de-bail-geneve" },
+      { "label": "Tous nos services", "href": "/services" },
+      { "label": "Contact & devis", "href": "/contact" }
+    ]
+  },
+  {
+    "slug": "nettoyage-fin-de-bail-geneve",
+    "relatedServiceSlug": "nettoyage",
+    "contactServiceParam": "nettoyage",
+    "title": "Nettoyage fin de bail à Genève",
+    "meta": {
+      "title": "Nettoyage fin de bail à Genève — remise en état soignée",
+      "description": "Nettoyage de fin de bail à Genève : cuisine, sanitaires, sols et vitres pour une remise des clés sereine. Devis gratuit, intervention rapide. Fortiva Services."
+    },
+    "hero": {
+      "eyebrow": "Nettoyage · Fin de bail · Genève",
+      "headline": "Nettoyage de fin de bail à Genève, dans les règles de l'art",
+      "subheadline": "Remise en état complète de votre logement ou local avant restitution : pièces de vie, cuisine, sanitaires et finitions — pour une état des lieux plus serein."
+    },
+    "intro": "À Genève, les délais de fin de bail sont souvent serrés et les attentes élevées. Fortiva Services réalise un nettoyage méthodique, pièce par pièce, avec des produits professionnels et une équipe habituée aux exigences des régies et propriétaires.",
+    "localContext": "Interventions à Genève, Carouge, Meyrin, Vernier, Lancy, Plan-les-Ouates et communes voisines — en coordination avec votre date de remise des clés.",
+    "benefits": {
+      "eyebrow": "Notre approche",
+      "headline": "Un résultat visible, pensé pour la remise des clés",
+      "items": [
+        {
+          "title": "Cuisine et sanitaires traités en profondeur",
+          "description": "Dégraissage, désinfection des surfaces et entretien des équipements visibles pour un rendu net et professionnel."
+        },
+        {
+          "title": "Sols, murs et vitres",
+          "description": "Lessivage adapté aux revêtements, dépoussiérage des plinthes et nettoyage des menuiseries vitrées lorsque requis."
+        },
+        {
+          "title": "Planning aligné sur votre échéance",
+          "description": "Nous calons l'intervention sur votre date de sortie, avec une équipe dimensionnée à la surface et à l'état initial des lieux."
+        },
+        {
+          "title": "Devis transparent avant intervention",
+          "description": "Estimation gratuite selon la surface, le nombre de pièces et le niveau de remise en état attendu — sans engagement."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Déroulement",
+      "headline": "Comment se passe un nettoyage de fin de bail",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Brief & estimation",
+          "description": "Échange sur la surface, l'état des lieux et la date de remise des clés. Devis gratuit communiqué rapidement."
+        },
+        {
+          "step": "02",
+          "title": "Organisation",
+          "description": "Confirmation du créneau, de l'équipe et du matériel professionnel nécessaire."
+        },
+        {
+          "step": "03",
+          "title": "Intervention",
+          "description": "Nettoyage structuré par zones : pièces humides en priorité, puis séjour, chambres et circulations."
+        },
+        {
+          "step": "04",
+          "title": "Contrôle final",
+          "description": "Vérification des points sensibles avant votre état des lieux ou la remise des clés."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "headline": "Fin de bail à Genève : vos questions",
+      "description": "Informations utiles avant de réserver votre créneau.",
+      "items": [
+        {
+          "question": "Combien de temps prend un nettoyage de fin de bail ?",
+          "answer": "Pour un appartement standard, comptez une demi-journée à une journée selon la surface et l'état initial. Nous confirmons la durée estimée dans votre devis."
+        },
+        {
+          "question": "Le nettoyage est-il adapté aux exigences d'une régie ?",
+          "answer": "Nous appliquons une méthode rigoureuse alignée sur les attentes courantes des régies genevoises : pièces humides, cuisine, sanitaires et espaces de circulation traités avec soin."
+        },
+        {
+          "question": "Puis-je combiner fin de bail et déménagement ?",
+          "answer": "Oui. Fortiva Services peut coordonner déménagement et nettoyage de fin de bail avec un seul interlocuteur, pour enchaîner les prestations sans perte de temps."
+        },
+        {
+          "question": "Intervenez-vous aussi pour des bureaux ou commerces ?",
+          "answer": "Oui, pour la remise en état de locaux professionnels à Genève, selon surface et périmètre définis au devis."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Réservez votre nettoyage de fin de bail",
+      "description": "Indiquez la commune, la surface et votre date de sortie. Réponse sous 12 h ouvrées avec un devis gratuit.",
+      "button": "Demander votre devis gratuit"
+    },
+    "relatedPages": [
+      { "label": "Fiche nettoyage complète", "href": "/services/nettoyage" },
+      { "label": "Déménagement à Genève", "href": "/services/demenagement-geneve" },
+      { "label": "Tous nos services", "href": "/services" },
+      { "label": "Contact & devis", "href": "/contact" }
+    ]
+  },
+  {
+    "slug": "transport-marchandises-geneve",
+    "relatedServiceSlug": "transport-marchandises",
+    "contactServiceParam": "transport-marchandises",
+    "title": "Transport de marchandises à Genève",
+    "meta": {
+      "title": "Transport de marchandises à Genève — livraisons fiables",
+      "description": "Transport de meubles et marchandises à Genève : livraisons ponctuelles ou régulières pour PME, commerces et particuliers. Manutention incluse. Devis gratuit — Fortiva Services."
+    },
+    "hero": {
+      "eyebrow": "Transport · Genève & région lémanique",
+      "headline": "Transport de marchandises à Genève, ponctuel et fiable",
+      "subheadline": "Meubles, palettes, équipements ou charges volumineuses : nous organisons la collecte, la manutention et la livraison selon vos créneaux et contraintes d'accès."
+    },
+    "intro": "Que vous soyez commerçant, artisan, PME ou particulier, le transport à Genève demande ponctualité et coordination. Fortiva Services dimensionne véhicule et équipe en fonction de vos marchandises, avec un suivi clair du point de départ à la livraison.",
+    "localContext": "Livraisons et enlèvements à Genève, dans le canton et vers la région lémanique — Carouge, Meyrin, Vernier, Lancy, Nyon et Vaud limitrophe selon mission.",
+    "benefits": {
+      "eyebrow": "Points forts",
+      "headline": "Une logistique adaptée à vos flux",
+      "items": [
+        {
+          "title": "Meubles, colis et palettes",
+          "description": "Prise en charge de charges variées, du colis unique à la livraison plus volumineuse, avec protection adaptée."
+        },
+        {
+          "title": "Créneaux convenus à l'avance",
+          "description": "Planification alignée sur vos horaires d'ouverture, de réception ou de fermeture de chantier."
+        },
+        {
+          "title": "Manutention par nos équipes",
+          "description": "Chargement et déchargement inclus selon devis — vous évitez de multiplier les interlocuteurs."
+        },
+        {
+          "title": "Communication directe",
+          "description": "Un contact unique pour confirmer les horaires, les accès et les éventuels ajustements de dernière minute."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Organisation",
+      "headline": "Du brief à la livraison",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Analyse de la mission",
+          "description": "Nature des marchandises, volumes, adresses et contraintes d'accès à Genève ou dans le canton."
+        },
+        {
+          "step": "02",
+          "title": "Proposition & créneau",
+          "description": "Devis gratuit avec date et plage horaire confirmées, véhicule et effectif adaptés."
+        },
+        {
+          "step": "03",
+          "title": "Collecte & transport",
+          "description": "Chargement sécurisé, trajet optimisé et respect des consignes de livraison."
+        },
+        {
+          "step": "04",
+          "title": "Livraison & validation",
+          "description": "Remise au destinataire, déchargement et confirmation de bonne réception."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "headline": "Transport à Genève : réponses utiles",
+      "description": "Avant de planifier votre livraison ou enlèvement.",
+      "items": [
+        {
+          "question": "Proposez-vous le transport de meubles et marchandises ?",
+          "answer": "Oui. Nous transportons meubles, équipements, cartons et marchandises pour particuliers et professionnels, avec manutention selon les besoins définis au devis."
+        },
+        {
+          "question": "Peut-on organiser des livraisons régulières ?",
+          "answer": "Pour les PME et commerces, nous pouvons structurer des flux récurrents sur Genève et la région. Contactez-nous pour définir une organisation adaptée."
+        },
+        {
+          "question": "Intervenez-vous en urgence ?",
+          "answer": "Selon disponibilités, nous étudions les demandes urgentes à Genève. Précisez votre délai lors du contact pour une réponse réaliste."
+        },
+        {
+          "question": "Le transport est-il limité à Genève-ville ?",
+          "answer": "Non. Nous couvrons le canton de Genève et les communes limitrophes, ainsi que certaines missions vers le Vaud limitrophe."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Organisez votre transport à Genève",
+      "description": "Précisez ce que vous devez déplacer, les adresses et la date souhaitée. Devis gratuit — réponse sous 12 h ouvrées.",
+      "button": "Obtenir une estimation rapide"
+    },
+    "relatedPages": [
+      { "label": "Fiche transport complète", "href": "/services/transport-marchandises" },
+      { "label": "Déménagement à Genève", "href": "/services/demenagement-geneve" },
+      { "label": "Tous nos services", "href": "/services" },
+      { "label": "Contact & devis", "href": "/contact" }
+    ]
+  },
+  {
+    "slug": "renovation-geneve",
+    "relatedServiceSlug": "renovation",
+    "contactServiceParam": "renovation",
+    "title": "Rénovation à Genève",
+    "meta": {
+      "title": "Rénovation à Genève — peinture & rafraîchissement intérieur",
+      "description": "Rénovation intérieure à Genève : peinture, préparation des supports et rafraîchissement de logements, bureaux et commerces. Devis détaillé — Fortiva Services."
+    },
+    "hero": {
+      "eyebrow": "Rénovation · Genève & canton",
+      "headline": "Rénovation intérieure à Genève, soignée et cadrée",
+      "subheadline": "Peinture, rafraîchissement de murs et plafonds, préparation des surfaces : des travaux ciblés pour remettre vos espaces au niveau attendu, sans dispersion."
+    },
+    "intro": "Rénover à Genève — avant une location, après un départ de locataire ou pour moderniser vos bureaux — demande un planning clair et des finitions propres. Fortiva Services intervient sur des chantiers de peinture et de rafraîchissement intérieur, avec un périmètre défini dès le devis.",
+    "localContext": "Travaux à Genève-ville et dans le canton : Carouge, Lancy, Meyrin, Vernier, Plan-les-Ouates, Nyon et environs, pour logements, commerces et bureaux.",
+    "benefits": {
+      "eyebrow": "Notre savoir-faire",
+      "headline": "Des finitions nettes, un chantier tenu",
+      "items": [
+        {
+          "title": "Peinture intérieure",
+          "description": "Murs et plafonds, préparation des supports, choix des finitions en accord avec votre projet et les contraintes des lieux."
+        },
+        {
+          "title": "Rafraîchissement ciblé",
+          "description": "Remise à niveau avant location, après dégât des eaux léger ou entre deux activités commerciales — périmètre ajusté à l'usage."
+        },
+        {
+          "title": "Respect des délais convenus",
+          "description": "Planning validé en amont pour limiter l'immobilisation de vos locaux ou pièces concernées."
+        },
+        {
+          "title": "Devis détaillé",
+          "description": "Visite si nécessaire, surfaces et prestations listées clairement avant le début des travaux."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Étapes",
+      "headline": "Votre projet de rénovation, étape par étape",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Visite & cadrage",
+          "description": "Compréhension des pièces, des supports et du niveau de finition souhaité à Genève."
+        },
+        {
+          "step": "02",
+          "title": "Devis & planning",
+          "description": "Proposition chiffrée avec dates d'intervention et durée estimée du chantier."
+        },
+        {
+          "step": "03",
+          "title": "Préparation & travaux",
+          "description": "Protection des zones, préparation des surfaces et application des finitions."
+        },
+        {
+          "step": "04",
+          "title": "Réception",
+          "description": "Reprise des détails et remise d'un espace prêt à l'usage ou à la location."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "headline": "Rénovation à Genève : vos questions",
+      "description": "Avant de lancer vos travaux de rafraîchissement.",
+      "items": [
+        {
+          "question": "Quels types de travaux de rénovation proposez-vous ?",
+          "answer": "Principalement peinture intérieure, préparation des murs et plafonds, rafraîchissement de pièces et petits aménagements de finition. Le périmètre exact est défini au devis après visite."
+        },
+        {
+          "question": "Intervenez-vous pour des bureaux et commerces ?",
+          "answer": "Oui. Nous adaptons planning et finitions aux horaires d'activité et à la surface de vos locaux professionnels à Genève."
+        },
+        {
+          "question": "Faut-il vider entièrement les pièces ?",
+          "answer": "Selon le chantier, une partie du mobilier peut rester en place avec protection adaptée. Nous précisons les conditions lors de la visite ou de l'échange préalable."
+        },
+        {
+          "question": "Proposez-vous un devis gratuit ?",
+          "answer": "Oui. Estimation gratuite et détaillée après compréhension de votre projet — réponse sous 12 h ouvrées pour les demandes par formulaire ou e-mail."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Lancez votre rénovation à Genève",
+      "description": "Décrivez les pièces concernées, le calendrier souhaité et la commune d'intervention. Nous vous proposons un devis structuré.",
+      "button": "Demander votre devis gratuit"
+    },
+    "relatedPages": [
+      { "label": "Fiche rénovation complète", "href": "/services/renovation" },
+      { "label": "Nettoyage fin de bail Genève", "href": "/services/nettoyage-fin-de-bail-geneve" },
+      { "label": "Tous nos services", "href": "/services" },
+      { "label": "Contact & devis", "href": "/contact" }
+    ]
+  }
+]

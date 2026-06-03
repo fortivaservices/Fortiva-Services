@@ -1,7 +1,10 @@
 import siteContent from "@/content/site.json";
 import servicesContent from "@/content/services.json";
 import supportingServicesContent from "@/content/supporting-services.json";
-import type { Service, SiteContent, SupportingService } from "@/types";
+import faqContent from "@/content/faq.json";
+import type { FaqContent, FaqPageKey, Service, SiteContent, SupportingService } from "@/types";
+
+const faqByPage = faqContent as Record<FaqPageKey, FaqContent>;
 
 export function getSiteContent(): SiteContent {
   return siteContent as SiteContent;
@@ -35,4 +38,8 @@ export function getSupportingServicesByParent(
   return getAllSupportingServices().filter(
     (service) => service.parentSlug === parentSlug,
   );
+}
+
+export function getFaqContent(page: FaqPageKey): FaqContent {
+  return faqByPage[page];
 }

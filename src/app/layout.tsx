@@ -5,6 +5,9 @@ import { Header } from "@/components/layout/header";
 import { CookieConsent } from "@/components/layout/cookie-consent";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllServices, getSiteContent } from "@/lib/content";
+import { getZoneLinks } from "@/lib/zones";
+import { MobileCtaBar } from "@/components/layout/mobile-cta-bar";
+import { BRAND_ASSETS } from "@/lib/brand";
 import { buildOrganizationJsonLd, buildPageMetadata } from "@/lib/metadata";
 import "./globals.css";
 
@@ -24,8 +27,11 @@ const dmSerif = DM_Serif_Display({
 export const metadata: Metadata = {
   ...buildPageMetadata(),
   icons: {
-    icon: "/favicon.svg",
-    apple: "/images/logo.svg",
+    icon: [
+      { url: BRAND_ASSETS.favicon, type: "image/png", sizes: "32x32" },
+      { url: BRAND_ASSETS.favicon, type: "image/png", sizes: "192x192" },
+    ],
+    apple: { url: BRAND_ASSETS.logo.src, type: "image/png", sizes: "180x180" },
   },
 };
 
@@ -47,7 +53,7 @@ export default function RootLayout({
 
   return (
     <html lang="fr" className={`${inter.variable} ${dmSerif.variable}`}>
-      <body className="flex min-h-screen flex-col">
+      <body className="flex min-h-screen flex-col pb-[4.25rem] md:pb-0">
         <JsonLd data={organizationJsonLd} />
         <Header
           siteName={site.name}
@@ -60,11 +66,13 @@ export default function RootLayout({
           footerTagline={site.footerTagline}
           navigation={site.navigation}
           serviceLinks={serviceLinks}
+          zoneLinks={getZoneLinks()}
           contact={site.contact}
           serviceArea={site.serviceArea}
           labels={site.labels}
           legal={site.legal}
         />
+        <MobileCtaBar contact={site.contact} devisLabel="Devis" />
         <CookieConsent
           message={site.cookieConsent.message}
           acceptLabel={site.cookieConsent.acceptLabel}

@@ -8,6 +8,7 @@ import {
   Select,
   Textarea,
 } from "@/components/ui/form-fields";
+import { FormTrustNote } from "@/components/ui/form-trust-note";
 import type { ContactFormFieldErrors } from "@/lib/contact-form";
 import type { ContactFormContent, Service, SupportingService } from "@/types";
 
@@ -16,6 +17,7 @@ interface ContactFormProps {
   supportingServices?: SupportingService[];
   form: ContactFormContent;
   privacyPolicyUrl: string;
+  privacyPolicyLabel?: string;
 }
 
 export function ContactForm({
@@ -23,6 +25,7 @@ export function ContactForm({
   supportingServices = [],
   form,
   privacyPolicyUrl,
+  privacyPolicyLabel,
 }: ContactFormProps) {
   const [status, setStatus] = useState<
     "idle" | "submitting" | "success" | "error"
@@ -103,7 +106,12 @@ export function ContactForm({
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="space-y-6">
+    <form
+      onSubmit={handleSubmit}
+      noValidate
+      className="space-y-6"
+      autoComplete="on"
+    >
       <div className="grid gap-6 sm:grid-cols-2">
         <FormField
           label={form.nameLabel}
@@ -217,7 +225,7 @@ export function ContactForm({
         </p>
       )}
 
-      <div className="rounded-xl border border-surface-border bg-surface-muted/40 p-4">
+      <div className="form-privacy-panel rounded-xl p-4">
         <label className="flex items-start gap-3 text-sm leading-relaxed text-content">
           <input
             type="checkbox"
@@ -225,7 +233,7 @@ export function ContactForm({
             value="on"
             required
             aria-invalid={!!fieldErrors.privacyConsent}
-            className="mt-1 h-4 w-4 shrink-0 rounded border-surface-border text-brand-blue focus:ring-brand-blue"
+            className="mt-1 h-4 w-4 shrink-0 rounded border-surface-border text-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/25"
           />
           <span>
             {form.privacyConsentLabel}
@@ -247,9 +255,23 @@ export function ContactForm({
         )}
       </div>
 
-      <Button type="submit" size="lg" disabled={status === "submitting"} className="w-full sm:w-auto">
-        {status === "submitting" ? form.submittingLabel : form.submitLabel}
-      </Button>
+      <div className="space-y-4">
+        <Button
+          type="submit"
+          size="lg"
+          disabled={status === "submitting"}
+          aria-busy={status === "submitting"}
+          className="w-full sm:w-auto"
+        >
+          {status === "submitting" ? form.submittingLabel : form.submitLabel}
+        </Button>
+        <FormTrustNote
+          trustNote={form.trustNote}
+          privacyMicrocopy={form.privacyMicrocopy}
+          privacyPolicyUrl={privacyPolicyUrl}
+          privacyPolicyLabel={privacyPolicyLabel}
+        />
+      </div>
     </form>
   );
 }

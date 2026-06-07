@@ -2,7 +2,13 @@ import { type ButtonHTMLAttributes, forwardRef } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
-type ButtonVariant = "primary" | "secondary" | "ghost" | "outline";
+type ButtonVariant =
+  | "primary"
+  | "secondary"
+  | "ghost"
+  | "outline"
+  | "outline-inverse"
+  | "ghost-inverse";
 type ButtonSize = "sm" | "md" | "lg";
 
 interface ButtonBaseProps {
@@ -24,12 +30,13 @@ interface ButtonAsLink extends ButtonBaseProps {
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-brand-blue text-content-inverse hover:bg-[var(--color-brand-blue-hover)] shadow-soft",
-  secondary:
-    "bg-brand-accent text-brand-primary hover:brightness-[1.03] shadow-soft",
+    "bg-brand-blue text-content-inverse hover:bg-[var(--color-brand-blue-hover)] shadow-soft ring-1 ring-brand-blue/15",
+  secondary: "btn-accent hover:-translate-y-0.5",
   ghost: "text-content hover:bg-surface-muted",
   outline:
     "border border-surface-border bg-surface-elevated text-content hover:border-brand-blue hover:text-brand-blue",
+  "outline-inverse": "btn-outline-inverse hover:-translate-y-0.5",
+  "ghost-inverse": "btn-ghost-inverse",
 };
 
 const sizeStyles: Record<ButtonSize, string> = {
@@ -39,7 +46,7 @@ const sizeStyles: Record<ButtonSize, string> = {
 };
 
 const baseStyles =
-  "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-300 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent disabled:pointer-events-none disabled:opacity-50 active:scale-[0.98] hover:-translate-y-0.5";
+  "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-55 disabled:shadow-none disabled:hover:translate-y-0 active:scale-[0.98] hover:-translate-y-0.5";
 
 export const Button = forwardRef<HTMLButtonElement, ButtonAsButton>(
   function Button(

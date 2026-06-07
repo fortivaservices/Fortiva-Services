@@ -4,7 +4,7 @@ import { Logo } from "@/components/layout/logo";
 import { PageHero } from "@/components/ui/section-heading";
 import { ContactForm } from "@/components/sections/contact-form";
 import { FaqSection } from "@/components/sections/faq-section";
-import { ReviewsSection } from "@/components/sections/reviews-section";
+import { TrustCommitmentSection } from "@/components/sections/trust-commitment-section";
 import { JsonLd } from "@/components/seo/json-ld";
 import { TrustChips } from "@/components/ui/trust-chips";
 import { FadeIn, StaggerContainer, StaggerItem, SectionReveal } from "@/components/ui/motion";
@@ -143,12 +143,16 @@ export default function ContactPage() {
                   {site.contactPage.form.description}
                 </p>
                 <TrustChips items={site.trustChips} className="mt-4" />
-                <div className="mt-8 rounded-2xl border border-surface-border bg-surface-elevated p-5 shadow-soft sm:p-8">
+                <p className="mt-3 text-sm font-medium text-content-muted">
+                  {site.cta.microcopy}
+                </p>
+                <div className="contact-form-panel mt-8 rounded-2xl p-5 sm:p-8">
                   <ContactForm
                     services={services}
                     supportingServices={supportingServices}
                     form={site.contactPage.form}
                     privacyPolicyUrl={site.legal.privacyPolicyUrl}
+                    privacyPolicyLabel={site.legal.privacyPolicyLabel}
                   />
                 </div>
               </FadeIn>
@@ -157,9 +161,29 @@ export default function ContactPage() {
         </Container>
       </SectionReveal>
 
+      <SectionReveal className="section-padding-tight border-t border-surface-border bg-surface">
+        <Container size="narrow">
+          <FadeIn>
+            <h2 className="font-display text-2xl font-semibold text-brand-primary sm:text-3xl">
+              {site.contactPage.whatHappensNext.headline}
+            </h2>
+            <ol className="mt-6 space-y-4">
+              {site.contactPage.whatHappensNext.steps.map((step, index) => (
+                <li key={step.slice(0, 40)} className="flex gap-4 text-base leading-relaxed text-content-muted">
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-accent/15 text-sm font-bold text-brand-accent">
+                    {index + 1}
+                  </span>
+                  {step}
+                </li>
+              ))}
+            </ol>
+          </FadeIn>
+        </Container>
+      </SectionReveal>
+
+      <TrustCommitmentSection content={site.trustCommitment} variant="contact" />
       <ZoneLinksStrip />
       <FaqSection content={contactFaq} ctaLabel={site.labels.getQuote} />
-      <ReviewsSection reviews={site.reviews} compact limit={4} offset={4} />
     </>
   );
 }

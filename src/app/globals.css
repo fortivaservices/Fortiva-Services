@@ -14,21 +14,29 @@
 
 :root {
 
-  --color-brand-primary: #0c2340;
+  /* Logo-derived palette — FS monogram blue + Fortiva divider gold */
 
-  --color-brand-secondary: #122d4f;
+  --color-brand-primary: #002d9c;
 
-  --color-brand-blue: #0a2d8a;
+  --color-brand-secondary: #0038b8;
 
-  --color-brand-blue-hover: #082266;
+  --color-brand-blue: #002d9c;
 
-  --color-brand-accent: #a8874a;
+  --color-brand-blue-hover: #002677;
 
-  --color-brand-accent-light: #c4a86a;
+  --color-brand-accent: #b8964f;
 
-  --color-brand-accent-soft: rgba(184, 148, 79, 0.1);
+  --color-brand-accent-light: #c5a059;
 
-  --color-brand-blue-soft: rgba(0, 38, 153, 0.07);
+  --color-brand-accent-soft: rgba(184, 150, 79, 0.1);
+
+  --color-brand-accent-hover: #a8863f;
+
+  --color-brand-blue-soft: rgba(0, 45, 156, 0.07);
+
+  --color-header-bg: var(--color-brand-primary);
+
+  --color-header-border: rgba(255, 255, 255, 0.12);
 
   --color-brand-muted: #5c677d;
 
@@ -44,7 +52,7 @@
 
 
 
-  --color-content: #071428;
+  --color-content: #001a4d;
 
   --color-content-muted: #3d4f63;
 
@@ -108,7 +116,7 @@
 
   .section-padding {
 
-    @apply px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-28;
+    @apply px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24;
 
   }
 
@@ -116,7 +124,7 @@
 
   .section-padding-tight {
 
-    @apply px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20;
+    @apply px-4 py-12 sm:px-6 sm:py-14 lg:px-8 lg:py-16;
 
   }
 
@@ -164,13 +172,11 @@
 
       165deg,
 
-      #152f52 0%,
+      var(--color-brand-secondary) 0%,
 
-      #0c2340 38%,
+      var(--color-brand-primary) 42%,
 
-      #0e2748 72%,
-
-      #0a1e3a 100%
+      color-mix(in srgb, var(--color-brand-primary) 82%, var(--color-brand-blue)) 100%
 
     );
 
@@ -222,7 +228,7 @@
 
     height: 32rem;
 
-    background: rgba(0, 38, 153, 0.1);
+    background: rgba(0, 45, 156, 0.1);
 
   }
 
@@ -285,6 +291,100 @@
 
 
 
+  .site-header {
+
+    background: linear-gradient(
+
+      180deg,
+
+      var(--color-brand-secondary) 0%,
+
+      var(--color-brand-primary) 42%,
+
+      var(--color-brand-primary) 100%
+
+    );
+
+    box-shadow: 0 4px 28px -8px rgba(4, 12, 28, 0.55);
+
+  }
+
+
+
+  .site-header-utility {
+
+    border-bottom: 1px solid var(--color-header-border);
+
+  }
+
+
+
+  .site-header-main {
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+
+  }
+
+
+
+  .btn-accent {
+
+    @apply bg-brand-accent font-semibold text-brand-primary;
+
+    box-shadow:
+
+      inset 0 1px 0 rgba(255, 255, 255, 0.18),
+
+      0 2px 12px -3px rgba(7, 20, 40, 0.32),
+
+      0 0 0 1px color-mix(in srgb, var(--color-brand-accent-light) 42%, transparent);
+
+  }
+
+
+
+  .btn-accent:hover {
+
+    background-color: var(--color-brand-accent-hover);
+
+  }
+
+
+
+  .btn-outline-inverse {
+
+    @apply border-2 border-white/55 bg-white/10 font-semibold text-content-inverse backdrop-blur-sm;
+
+    box-shadow: 0 2px 10px -3px rgba(7, 20, 40, 0.28);
+
+  }
+
+
+
+  .btn-outline-inverse:hover {
+
+    @apply border-white/75 bg-white/20;
+
+  }
+
+
+
+  .btn-ghost-inverse {
+
+    @apply font-medium text-content-inverse-muted;
+
+  }
+
+
+
+  .btn-ghost-inverse:hover {
+
+    @apply bg-white/10 text-content-inverse;
+
+  }
+
+
+
   .hover-lift {
 
     @apply transition-all duration-300 ease-out;
@@ -298,6 +398,150 @@
     transform: translateY(-4px);
 
     box-shadow: 0 24px 56px -22px rgba(7, 20, 40, 0.22);
+
+  }
+
+
+
+  .official-site-cue {
+
+    font-size: 0.8125rem;
+
+    font-weight: 500;
+
+    letter-spacing: 0.02em;
+
+    color: var(--color-content-inverse-subtle);
+
+  }
+
+
+
+  .official-site-domain {
+
+    font-size: 0.8125rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.01em;
+
+    color: var(--color-content-inverse-muted);
+
+  }
+
+
+
+  .contact-form-panel {
+
+    border: 1px solid var(--color-surface-border);
+
+    background: var(--color-surface-elevated);
+
+    box-shadow:
+
+      0 1px 2px rgba(4, 12, 28, 0.04),
+
+      0 8px 32px -12px rgba(4, 12, 28, 0.1);
+
+  }
+
+
+
+  .form-input {
+
+    border: 1px solid var(--color-surface-border);
+
+    background: var(--color-surface-elevated);
+
+    box-shadow: inset 0 1px 2px rgba(4, 12, 28, 0.04);
+
+    transition:
+
+      border-color 0.2s ease,
+
+      box-shadow 0.2s ease,
+
+      background-color 0.2s ease;
+
+  }
+
+
+
+  .form-input:hover:not(:disabled):not(:focus) {
+
+    border-color: color-mix(in srgb, var(--color-brand-blue) 22%, var(--color-surface-border));
+
+  }
+
+
+
+  .form-input:focus {
+
+    border-color: var(--color-brand-blue);
+
+    background: #ffffff;
+
+    box-shadow:
+
+      inset 0 1px 2px rgba(4, 12, 28, 0.03),
+
+      0 0 0 3px var(--color-brand-blue-soft);
+
+    outline: none;
+
+  }
+
+
+
+  .form-input[aria-invalid="true"] {
+
+    border-color: #dc2626;
+
+    box-shadow:
+
+      inset 0 1px 2px rgba(220, 38, 38, 0.06),
+
+      0 0 0 3px rgba(220, 38, 38, 0.1);
+
+  }
+
+
+
+  .form-privacy-panel {
+
+    border: 1px solid var(--color-surface-border);
+
+    background: color-mix(in srgb, var(--color-surface-muted) 55%, var(--color-surface-elevated));
+
+  }
+
+
+
+  .form-trust-note {
+
+    font-size: 0.8125rem;
+
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    color: var(--color-content-muted);
+
+  }
+
+
+
+  .btn-accent:active {
+
+    transform: translateY(0) scale(0.98);
+
+  }
+
+
+
+  .btn-outline-inverse:active {
+
+    transform: translateY(0) scale(0.98);
 
   }
 

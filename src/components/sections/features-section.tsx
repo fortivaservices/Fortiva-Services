@@ -1,6 +1,6 @@
 import { Container } from "@/components/layout/container";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { StaggerContainer, StaggerItem, FadeIn, ScaleOnHover, SectionReveal } from "@/components/ui/motion";
+import { StaggerContainer, StaggerItem, FadeIn, SectionReveal } from "@/components/ui/motion";
 
 interface FeaturesSectionProps {
   eyebrow: string;
@@ -14,29 +14,28 @@ export function FeaturesSection({
   items,
 }: FeaturesSectionProps) {
   return (
-    <SectionReveal className="section-padding">
-      <Container>
+    <SectionReveal className="section-padding border-y border-surface-border bg-surface-elevated">
+      <Container size="narrow">
         <FadeIn>
           <SectionHeading eyebrow={eyebrow} headline={headline} />
         </FadeIn>
-        <StaggerContainer className="mt-14 grid gap-6 md:grid-cols-3 lg:gap-8">
+        <StaggerContainer className="mt-12 space-y-8">
           {items.map((item, index) => (
             <StaggerItem
               key={item.title}
-              className="relative rounded-2xl border border-surface-border bg-surface-elevated p-8 shadow-soft"
+              className="flex gap-5 border-l-2 border-brand-accent/35 pl-6 sm:gap-6 sm:pl-8"
             >
-              <ScaleOnHover>
-                <div className="pillar-accent mb-5" />
-                <span className="font-display text-4xl font-semibold text-brand-blue/15">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <h3 className="mt-4 font-display text-xl font-semibold text-brand-primary">
+              <span className="font-display text-2xl font-bold text-brand-blue/30 sm:text-3xl">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <div>
+                <h3 className="font-display text-xl font-semibold text-brand-primary">
                   {item.title}
                 </h3>
-                <p className="mt-3 text-base leading-relaxed text-content-muted">
+                <p className="mt-2 text-base leading-relaxed text-content-muted">
                   {item.description}
                 </p>
-              </ScaleOnHover>
+              </div>
             </StaggerItem>
           ))}
         </StaggerContainer>

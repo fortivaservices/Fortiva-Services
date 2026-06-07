@@ -7,10 +7,8 @@ export const Input = forwardRef<HTMLInputElement, InputHTMLAttributes<HTMLInputE
       <input
         ref={ref}
         className={cn(
-          "w-full rounded-lg border border-surface-border bg-surface-elevated px-4 py-3 text-content",
+          "form-input w-full rounded-lg px-4 py-3 text-content",
           "placeholder:text-content-muted/60",
-          "transition-colors duration-200",
-          "focus:border-brand-accent focus:outline-none focus:ring-2 focus:ring-brand-accent/20",
           "disabled:cursor-not-allowed disabled:opacity-50",
           className,
         )}
@@ -28,10 +26,8 @@ export const Textarea = forwardRef<
     <textarea
       ref={ref}
       className={cn(
-        "w-full resize-y rounded-lg border border-surface-border bg-surface-elevated px-4 py-3 text-content",
+        "form-input w-full resize-y rounded-lg px-4 py-3 text-content",
         "placeholder:text-content-muted/60",
-        "transition-colors duration-200",
-        "focus:border-brand-accent focus:outline-none focus:ring-2 focus:ring-brand-accent/20",
         "disabled:cursor-not-allowed disabled:opacity-50",
         "min-h-[140px]",
         className,
@@ -97,9 +93,7 @@ export const Select = forwardRef<HTMLSelectElement, SelectProps>(
       <select
         ref={ref}
         className={cn(
-          "w-full rounded-lg border border-surface-border bg-surface-elevated px-4 py-3 text-content",
-          "transition-colors duration-200",
-          "focus:border-brand-accent focus:outline-none focus:ring-2 focus:ring-brand-accent/20",
+          "form-input w-full rounded-lg px-4 py-3 text-content",
           "disabled:cursor-not-allowed disabled:opacity-50",
           className,
         )}

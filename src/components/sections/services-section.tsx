@@ -17,6 +17,7 @@ interface ServicesPreviewSectionProps {
   headline: string;
   description: string;
   services: Service[];
+  variant?: "home" | "full";
 }
 
 export function ServicesPreviewSection({
@@ -24,11 +25,17 @@ export function ServicesPreviewSection({
   headline,
   description,
   services,
+  variant = "full",
 }: ServicesPreviewSectionProps) {
   const site = getSiteContent();
+  const isHome = variant === "home";
 
   return (
-    <SectionReveal className="section-padding bg-surface-muted/50">
+    <SectionReveal
+      className={
+        isHome ? "section-padding bg-surface-elevated" : "section-padding bg-surface-muted/50"
+      }
+    >
       <Container>
         <FadeIn>
           <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-end">
@@ -37,20 +44,23 @@ export function ServicesPreviewSection({
               headline={headline}
               description={description}
             />
-            <div className="flex flex-col items-stretch gap-3 sm:items-end">
-              <ButtonLink href="/contact" className="shrink-0">
-                {site.labels.getQuote}
-              </ButtonLink>
-              <ButtonLink href="/services" variant="outline" className="shrink-0">
-                {site.labels.viewAllServices}
-              </ButtonLink>
-            </div>
+            <ButtonLink
+              href="/services"
+              variant={isHome ? "outline" : "primary"}
+              className="shrink-0"
+            >
+              {site.labels.viewAllServices}
+            </ButtonLink>
           </div>
         </FadeIn>
-        <FadeIn delay={0.08} className="mt-6">
-          <TrustChips items={site.trustChips} />
-        </FadeIn>
-        <StaggerContainer className="mt-14 grid gap-6 sm:grid-cols-2 lg:gap-8">
+        {!isHome && (
+          <FadeIn delay={0.08} className="mt-6">
+            <TrustChips items={site.trustChips} />
+          </FadeIn>
+        )}
+        <StaggerContainer
+          className={isHome ? "mt-12 grid gap-6 sm:grid-cols-2 lg:gap-8" : "mt-14 grid gap-6 sm:grid-cols-2 lg:gap-8"}
+        >
           {services.map((service, index) => (
             <StaggerItem key={service.slug} className="h-full">
               <ScaleOnHover className="h-full">
@@ -137,7 +147,7 @@ export function SupportingServicesSection({
             description={description}
           />
         </FadeIn>
-        <StaggerContainer className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+        <StaggerContainer className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-6">
           {supportingServices.map((service) => {
             const parent = getServiceBySlug(service.parentSlug);
             return (

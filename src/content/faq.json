@@ -18,11 +18,11 @@
       },
       {
         "question": "Intervenez-vous aussi pour les PME et commerces ?",
-        "answer": "Absolument. Nous accompagnons bureaux, commerces, syndics et régies : déménagements professionnels, nettoyage de locaux, transports et petits travaux de rénovation. Un interlocuteur unique suit votre dossier du devis à la livraison, avec une organisation adaptée à vos contraintes d'horaires et d'accès."
+        "answer": "Absolument. Nous accompagnons bureaux, commerces, syndics et régies : déménagements professionnels, nettoyage de locaux, transports et travaux de rénovation. Un interlocuteur unique suit votre dossier du devis à la livraison, avec une organisation adaptée à vos contraintes d'horaires et d'accès."
       },
       {
         "question": "Quels types de travaux de rénovation proposez-vous ?",
-        "answer": "Nous réalisons des rénovations intérieures ciblées : peinture, rafraîchissement de murs et plafonds, préparation de surfaces et aménagements légers pour logements, bureaux et commerces. Chaque projet fait l'objet d'une visite et d'un devis structuré, avec des délais et un périmètre définis avant le début des travaux."
+        "answer": "Nous réalisons des travaux de rénovation intérieure et extérieure : peinture, murs et plafonds, finitions, remise en état et réparations ciblées pour logements, bureaux et commerces. Chaque projet fait l'objet d'une visite et d'un devis structuré, avec des délais et un périmètre définis avant le début des travaux."
       }
     ]
   },
@@ -42,13 +42,17 @@
       {
         "question": "Quelles informations dois-je indiquer dans le formulaire ?",
         "answer": "Précisez le type de prestation, la commune d'intervention (Genève, Carouge, Meyrin, etc.), vos délais et toute contrainte d'accès. Plus votre description est complète, plus notre réponse sera rapide et pertinente."
+      },
+      {
+        "question": "Que se passe-t-il après l'envoi du formulaire ?",
+        "answer": "Nous vous répondons sous 12 heures ouvrées par e-mail ou téléphone. Si besoin, nous proposons une visite pour affiner le devis. Vous recevez ensuite une estimation gratuite et détaillée, sans obligation."
       }
     ]
   },
   "services": {
     "eyebrow": "Informations pratiques",
     "headline": "Questions générales sur nos services",
-    "description": "Déménagement, transport, nettoyage et rénovation à Genève — des réponses synthétiques avant de demander votre devis.",
+    "description": "Déménagement, transport, nettoyage et rénovation à Genève — des réponses synthétiques. Consultez aussi notre centre d'aide complet pour plus de détails.",
     "items": [
       {
         "question": "Couvrez-vous tout le canton de Genève ?",
@@ -56,7 +60,7 @@
       },
       {
         "question": "Puis-je combiner plusieurs prestations (déménagement et nettoyage, par exemple) ?",
-        "answer": "Oui. Fortiva Services coordonne plusieurs métiers avec un seul interlocuteur : déménagement, fin de bail, transport ou petits travaux peuvent être planifiés dans la continuité de votre projet."
+        "answer": "Oui. Fortiva Services coordonne plusieurs métiers avec un seul interlocuteur : déménagement, fin de bail, transport ou travaux de rénovation peuvent être planifiés dans la continuité de votre projet."
       },
       {
         "question": "Comment obtenir un devis pour mon entreprise ou ma copropriété ?",

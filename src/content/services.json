@@ -96,21 +96,21 @@
   {
     "slug": "nettoyage",
     "title": "Nettoyage",
-    "shortDescription": "Nettoyage professionnel de locaux à Genève et dans la région, avec des résultats visibles et durables.",
+    "shortDescription": "Nettoyage professionnel à Genève : fin de bail, après travaux, résidentiel, commercial et remise en état.",
     "icon": "sparkle",
     "featured": true,
     "order": 3,
     "hero": {
       "eyebrow": "Service",
       "headline": "Nettoyage",
-      "subheadline": "Des prestations de nettoyage rigoureuses pour des espaces propres, sains et accueillants."
+      "subheadline": "Fin de bail, après travaux, fin de chantier, résidentiel et commercial — des prestations rigoureuses pour des espaces impeccables."
     },
-    "overview": "Fortiva Services propose des prestations de nettoyage pour bureaux, commerces, locaux professionnels et espaces après travaux à Genève et dans le canton. Nous adaptons la fréquence, les méthodes et les produits à la nature de vos surfaces et à vos exigences.",
+    "overview": "Fortiva Services propose un nettoyage professionnel complet à Genève et dans le canton : fin de bail, nettoyage après travaux et de fin de chantier, entretien résidentiel et commercial, vitres, parties communes et remise en état locative. Nous adaptons méthodes, produits et planning à la nature de vos surfaces et à vos échéances.",
     "benefits": [
-      "Nettoyage régulier ou ponctuel selon vos besoins",
-      "Intervention en bureaux, commerces et locaux professionnels",
-      "Nettoyage après déménagement, travaux ou rénovation",
-      "Équipes équipées de matériel professionnel adapté"
+      "Fin de bail, après travaux et fin de chantier",
+      "Nettoyage résidentiel, commercial et de bureaux",
+      "Vitres, parties communes et remise en état locative",
+      "Entretien ponctuel ou régulier avec matériel professionnel"
     ],
     "process": [
       {
@@ -143,20 +143,20 @@
   {
     "slug": "renovation",
     "title": "Rénovation",
-    "shortDescription": "Rénovation intérieure à Genève et dans la région, menée avec rigueur du devis à la livraison.",
+    "shortDescription": "Travaux de rénovation à Genève : intérieur, extérieur, peinture, finitions et remise en état.",
     "icon": "tools",
     "featured": true,
     "order": 4,
     "hero": {
       "eyebrow": "Service",
       "headline": "Rénovation",
-      "subheadline": "Rénovation et aménagement de vos espaces intérieurs, avec un suivi clair à chaque étape du projet."
+      "subheadline": "Travaux de rénovation intérieure et extérieure, avec un suivi clair à chaque étape du projet."
     },
-    "overview": "Fortiva Services réalise des travaux de rénovation intérieure pour particuliers et professionnels à Genève et dans la région : rafraîchissement, remise en état, aménagement et finitions. Nous coordonnons les interventions pour livrer un résultat soigné, dans les délais convenus.",
+    "overview": "Fortiva Services réalise des travaux de rénovation pour particuliers et professionnels à Genève et dans la région : rénovation intérieure et extérieure, rafraîchissement de maison et appartement, murs et plafonds, peinture, finitions, remise en état et réparations ciblées. Nous coordonnons chaque chantier pour livrer un résultat soigné, dans les délais convenus.",
     "benefits": [
-      "Rénovation de bureaux, commerces et logements",
-      "Travaux de peinture, finitions et aménagements intérieurs",
-      "Coordination des étapes pour limiter les interruptions",
+      "Rénovation intérieure et extérieure pour logements et locaux pro",
+      "Peinture, murs, plafonds, finitions et remise en état",
+      "Ravalement et entretien de façades selon faisabilité",
       "Devis détaillé et suivi transparent du chantier"
     ],
     "process": [

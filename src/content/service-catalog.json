@@ -1,0 +1,125 @@
+[
+  {
+    "slug": "demenagement",
+    "geneveLandingSlug": "demenagement-geneve",
+    "title": "Déménagement",
+    "icon": "truck",
+    "summary": "Déménagements résidentiels et professionnels à Genève — de l'emballage à l'installation, avec équipes organisées et devis structuré.",
+    "subservices": [
+      { "title": "Déménagement particuliers", "description": "Appartements et maisons : protection, chargement, transport et remise en place dans vos nouveaux locaux." },
+      { "title": "Déménagement bureaux & entreprises", "description": "Transfert de postes de travail, archives et mobilier professionnel avec planification des créneaux." },
+      { "title": "Emballage & protection", "description": "Cartons, housses et protection du mobilier, des objets fragiles et des équipements sensibles." },
+      { "title": "Démontage & remontage", "description": "Démontage sécurisé et remontage du mobilier, armoires et équipements selon vos instructions." },
+      { "title": "Transport de meubles", "description": "Déplacement ponctuel de meubles volumineux entre deux adresses à Genève et dans le canton." },
+      { "title": "Débarras lié au déménagement", "description": "Vidage de cave, grenier ou pièce avant départ, en coordination avec votre calendrier de sortie." },
+      { "title": "Manutention lourde", "description": "Charges volumineuses et équipements lourds pris en charge avec le matériel adapté." }
+    ],
+    "inclusions": [
+      "Visite ou échange préalable pour chiffrage précis",
+      "Devis gratuit détaillé, sans engagement",
+      "Équipes et véhicules dimensionnés au volume",
+      "Protection du mobilier et des accès",
+      "Coordination des horaires avec copropriété ou régie",
+      "Interlocuteur unique jusqu'à la fin de mission"
+    ],
+    "useCases": [
+      { "title": "Particuliers & familles", "description": "Déménagement d'appartement ou de maison, avec options d'emballage et de démontage selon vos besoins." },
+      { "title": "Bureaux & PME", "description": "Transfert de locaux professionnels en limitant l'interruption d'activité." },
+      { "title": "Commerces & syndics", "description": "Organisation adaptée aux contraintes d'accès, de stationnement et de planning imposés." }
+    ],
+    "clientTypes": ["Particuliers", "Familles", "PME", "Commerces", "Syndics & régies"]
+  },
+  {
+    "slug": "nettoyage",
+    "geneveLandingSlug": "nettoyage-fin-de-bail-geneve",
+    "title": "Nettoyage",
+    "icon": "sparkle",
+    "summary": "Nettoyage professionnel à Genève : fin de bail, après travaux, fin de chantier, résidentiel et commercial — méthode rigoureuse, résultat visible et périmètre clairement défini.",
+    "subservices": [
+      { "title": "Nettoyage fin de bail", "description": "Remise en état complète avant restitution : cuisine, sanitaires, sols et pièces de vie." },
+      { "title": "Nettoyage après travaux", "description": "Élimination des poussières et résidus de chantier pour des locaux prêts à l'usage." },
+      { "title": "Nettoyage de fin de chantier", "description": "Finition après rénovation ou travaux, surfaces et sols traités en profondeur." },
+      { "title": "Nettoyage résidentiel", "description": "Intervention ponctuelle ou périodique pour appartements et maisons à Genève." },
+      { "title": "Nettoyage commercial & bureaux", "description": "Entretien de locaux professionnels selon fréquence et périmètre définis au devis." },
+      { "title": "Nettoyage de vitres", "description": "Vitres intérieures et surfaces vitrées, selon accès et hauteur du local." },
+      { "title": "Parties communes", "description": "Hall, cages d'escalier et espaces partagés pour copropriétés et régies." },
+      { "title": "Remise en état locative", "description": "Préparation du logement avant relocation ou état des lieux." },
+      { "title": "Entretien ponctuel", "description": "Intervention ciblée sur demande, pour un besoin précis ou une échéance définie." }
+    ],
+    "inclusions": [
+      "Diagnostic de surface et du niveau de prestation attendu",
+      "Produits et matériel professionnels adaptés",
+      "Équipes formées aux exigences de fin de bail",
+      "Planning aligné sur votre date de remise des clés",
+      "Contrôle des pièces sensibles avant livraison",
+      "Devis gratuit et périmètre clairement défini"
+    ],
+    "useCases": [
+      { "title": "Locataires en fin de bail", "description": "Remise en état soignée avant état des lieux et restitution des clés." },
+      { "title": "Propriétaires & régies", "description": "Préparation du logement entre deux locations ou après départ." },
+      { "title": "Entreprises & commerces", "description": "Entretien régulier ou ponctuel de locaux professionnels." }
+    ],
+    "clientTypes": ["Particuliers", "Propriétaires", "Régies", "PME", "Commerces"]
+  },
+  {
+    "slug": "renovation",
+    "geneveLandingSlug": "renovation-geneve",
+    "title": "Travaux de rénovation",
+    "icon": "tools",
+    "summary": "Travaux de rénovation à Genève : intérieur et extérieur, peinture, finitions et remise en état pour logements, bureaux et commerces.",
+    "subservices": [
+      { "title": "Rénovation intérieure", "description": "Travaux de rénovation en intérieur : pièces de vie, bureaux et locaux professionnels." },
+      { "title": "Rénovation extérieure & façades", "description": "Ravalement ciblé, entretien de façades et travaux extérieurs selon faisabilité." },
+      { "title": "Rafraîchissement maison & appartement", "description": "Remise à niveau esthétique avant location, reprise ou modernisation du logement." },
+      { "title": "Murs et plafonds", "description": "Préparation des supports, rebouchage et traitement des surfaces avant finition." },
+      { "title": "Peinture intérieure et extérieure", "description": "Application des finitions sur murs, plafonds et éléments extérieurs accessibles." },
+      { "title": "Finitions & retouches", "description": "Derniers détails, harmonisation des surfaces et reprises avant livraison." },
+      { "title": "Remise en état locative", "description": "Travaux de remise en état entre deux locataires ou avant mise en location." },
+      { "title": "Réparations ciblées", "description": "Interventions de réparation dans le cadre d'un projet de rénovation structuré." }
+    ],
+    "inclusions": [
+      "Visite et cadrage du périmètre de travaux",
+      "Devis détaillé avec planning indicatif",
+      "Protection des zones non concernées",
+      "Préparation des surfaces avant application",
+      "Chantier tenu et finitions soignées",
+      "Suivi jusqu'à la réception des travaux"
+    ],
+    "useCases": [
+      { "title": "Propriétaires bailleurs", "description": "Remise en état entre deux locataires ou avant mise en location." },
+      { "title": "Particuliers", "description": "Rafraîchissement de maison ou appartement, peinture et travaux de rénovation cadrés au devis." },
+      { "title": "Commerces & bureaux", "description": "Travaux planifiés pour limiter la fermeture ou l'interruption d'activité." }
+    ],
+    "clientTypes": ["Particuliers", "Propriétaires", "PME", "Commerces", "Syndics"]
+  },
+  {
+    "slug": "transport-marchandises",
+    "geneveLandingSlug": "transport-marchandises-geneve",
+    "title": "Transport de marchandises",
+    "icon": "cargo",
+    "summary": "Transport et livraison à Genève : marchandises, meubles et équipements pour particuliers, PME et commerces.",
+    "subservices": [
+      { "title": "Transport de marchandises", "description": "Colis, palettes et charges variées entre deux points définis au devis." },
+      { "title": "Enlèvement de meubles", "description": "Collecte et acheminement de mobilier volumineux ou encombrant." },
+      { "title": "Livraison ponctuelle", "description": "Créneau confirmé à l'avance pour livraison ou enlèvement sur site." },
+      { "title": "Transport particuliers", "description": "Déplacements de meubles, cartons ou équipements pour usage domestique." },
+      { "title": "Transport PME & commerces", "description": "Flux professionnels ponctuels ou récurrents selon vos besoins logistiques." },
+      { "title": "Manutention légère", "description": "Chargement et déchargement pris en charge par nos équipes sur place." },
+      { "title": "Débarras & évacuation", "description": "Enlèvement de matériel, encombrants et contenu de locaux à vider." }
+    ],
+    "inclusions": [
+      "Analyse du volume et des points de départ / arrivée",
+      "Véhicule et effectif adaptés à la charge",
+      "Créneaux horaires convenus à l'avance",
+      "Manutention incluse selon devis",
+      "Communication directe avec un interlocuteur unique",
+      "Devis gratuit avant toute mission"
+    ],
+    "useCases": [
+      { "title": "Particuliers", "description": "Livraison de meubles, déménagement partiel ou enlèvement ponctuel." },
+      { "title": "Commerces & artisans", "description": "Approvisionnement, livraison client ou transfert de stock." },
+      { "title": "PME & bureaux", "description": "Transport d'équipements, archives ou matériel entre sites." }
+    ],
+    "clientTypes": ["Particuliers", "PME", "Commerces", "Artisans", "Syndics"]
+  }
+]

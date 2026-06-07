@@ -1,6 +1,16 @@
 /**
- * Central brand asset paths — replace files here once for site-wide updates.
+ * Central brand assets and logo-derived colors.
+ * Blue and gold are sampled from the official Fortiva Services logo (FS monogram + divider line).
  */
+export const BRAND_COLORS = {
+  blue: "#002D9C",
+  blueDark: "#002677",
+  blueLight: "#0038B8",
+  gold: "#B8964F",
+  goldLight: "#C5A059",
+  goldDark: "#A8863F",
+} as const;
+
 export const BRAND_ASSETS = {
   logo: {
     src: "/images/logo.png",

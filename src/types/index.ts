@@ -27,11 +27,40 @@ export interface FaqContent {
 
 export type FaqPageKey = "home" | "contact" | "services";
 
+export interface FaqCategory {
+  id: string;
+  title: string;
+  description?: string;
+  items: FaqItem[];
+}
+
+export interface FaqPageContent {
+  hero: {
+    eyebrow: string;
+    headline: string;
+    subheadline: string;
+  };
+  intro: string;
+  trustChips: string[];
+  categories: FaqCategory[];
+  midCta: {
+    headline: string;
+    description: string;
+    button: string;
+    note: string;
+  };
+}
+
 export interface SiteLabels {
   learnMore: string;
   viewAllServices: string;
   serviceBenefits: string;
   serviceProcess: string;
+  whatWeHandle: string;
+  subservices: string;
+  inclusions: string;
+  useCases: string;
+  clientTypes: string;
   otherServices: string;
   complementaryServices: string;
   requestQuote: string;
@@ -70,6 +99,13 @@ export interface ContactFormContent {
   privacyConsentLinkLabel: string;
   privacyConsentSuffix: string;
   privacyConsentError: string;
+  trustNote?: string;
+  privacyMicrocopy?: string;
+}
+
+export interface OfficialSite {
+  label: string;
+  domain: string;
 }
 
 export interface SiteLegal {
@@ -91,6 +127,16 @@ export interface ServiceArea {
   summary: string;
   clientTypes: string[];
   coverage: string;
+  communes?: Array<{ label: string; href: string }>;
+}
+
+export interface PageCtaBlock {
+  headline: string;
+  description: string;
+  button: string;
+  note?: string;
+  secondaryLabel?: string;
+  secondaryHref?: string;
 }
 
 export interface ReviewItem {
@@ -111,6 +157,26 @@ export interface ReviewsContent {
 export interface TrustSignal {
   title: string;
   description: string;
+}
+
+export interface MethodStep {
+  step: string;
+  title: string;
+  description: string;
+}
+
+export interface MethodContent {
+  eyebrow: string;
+  headline: string;
+  description: string;
+  steps: MethodStep[];
+}
+
+export interface TrustCommitmentContent {
+  eyebrow: string;
+  headline: string;
+  description: string;
+  items: TrustSignal[];
 }
 
 export interface ServicesPageContent {
@@ -134,6 +200,11 @@ export interface ServicesPageContent {
     headline: string;
     items: TrustSignal[];
   };
+  catalog: {
+    eyebrow: string;
+    headline: string;
+    description: string;
+  };
 }
 
 export interface SupportingService {
@@ -151,6 +222,7 @@ export interface SiteContent {
   tagline: string;
   description: string;
   url: string;
+  officialSite: OfficialSite;
   footerTagline: string;
   serviceArea: ServiceArea;
   contact: ContactInfo;
@@ -163,6 +235,21 @@ export interface SiteContent {
   cta: {
     primary: string;
     secondary: string;
+    nav: string;
+    microcopy: string;
+  };
+  pageCtas: {
+    services: PageCtaBlock;
+    faq: PageCtaBlock;
+    about: PageCtaBlock;
+  };
+  zonesPage: {
+    hero: {
+      eyebrow: string;
+      headline: string;
+      subheadline: string;
+    };
+    intro: string;
   };
   trustChips: string[];
   labels: SiteLabels;
@@ -174,6 +261,8 @@ export interface SiteContent {
     customizeLabel: string;
   };
   reviews: ReviewsContent;
+  method: MethodContent;
+  trustCommitment: TrustCommitmentContent;
   trustBar: Array<{ label: string; detail: string }>;
   home: {
     hero: {
@@ -199,6 +288,17 @@ export interface SiteContent {
       headline: string;
       description: string;
     };
+    serviceBreadth: {
+      eyebrow: string;
+      headline: string;
+      description: string;
+    };
+    expertise: {
+      eyebrow: string;
+      headline: string;
+      description: string;
+      audiences: Array<{ title: string; description: string; highlights: string[] }>;
+    };
     serviceTags: string[];
     cta: {
       headline: string;
@@ -219,9 +319,17 @@ export interface SiteContent {
       headline: string;
       subheadline: string;
     };
+    identity: {
+      headline: string;
+      items: Array<{ title: string; description: string }>;
+    };
     story: {
       headline: string;
       paragraphs: string[];
+    };
+    differentiators: {
+      headline: string;
+      items: Array<{ title: string; description: string }>;
     };
     values: {
       headline: string;
@@ -234,6 +342,10 @@ export interface SiteContent {
       eyebrow: string;
       headline: string;
       subheadline: string;
+    };
+    whatHappensNext: {
+      headline: string;
+      steps: string[];
     };
     form: ContactFormContent;
   };
@@ -281,6 +393,28 @@ export interface ZonePage {
     button: string;
   };
   relatedPages: Array<{ label: string; href: string }>;
+}
+
+export interface CatalogSubservice {
+  title: string;
+  description: string;
+}
+
+export interface CatalogUseCase {
+  title: string;
+  description: string;
+}
+
+export interface ServiceCatalogPillar {
+  slug: string;
+  geneveLandingSlug: string;
+  title: string;
+  icon: string;
+  summary: string;
+  subservices: CatalogSubservice[];
+  inclusions: string[];
+  useCases: CatalogUseCase[];
+  clientTypes: string[];
 }
 
 export interface ServiceGeneveBenefit {

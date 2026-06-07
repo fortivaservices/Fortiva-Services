@@ -1,0 +1,235 @@
+{
+  "hero": {
+    "eyebrow": "Centre d'aide",
+    "headline": "Questions fréquentes",
+    "subheadline": "Tout ce qu'il faut savoir sur nos prestations à Genève et dans le canton — réponses claires, utiles et sans jargon."
+  },
+  "intro": "Fortiva Services répond aux questions les plus fréquentes sur le déménagement, le nettoyage, la rénovation et le transport. Chaque réponse reflète notre façon de travailler sur le terrain genevois : devis transparent, planning confirmé et un interlocuteur unique.",
+  "trustChips": [
+    "Devis gratuit",
+    "Sans engagement",
+    "Réponse sous 12 h"
+  ],
+  "midCta": {
+    "headline": "Votre situation n'est pas listée ?",
+    "description": "Décrivez votre projet — volume, accès, délais, commune — et recevez une réponse personnalisée avec un devis gratuit sous 12 heures ouvrées.",
+    "button": "Obtenir mon devis gratuit",
+    "note": "Particuliers · PME · Commerces · Régies"
+  },
+  "categories": [
+    {
+      "id": "demenagement",
+      "title": "Déménagement",
+      "description": "Tarifs, organisation, emballage et déménagements professionnels à Genève.",
+      "items": [
+        {
+          "question": "Combien coûte un déménagement à Genève ?",
+          "answer": "Le tarif dépend du volume, des étages, de l'accès et de la distance. Fortiva Services établit un devis gratuit après échange ou visite — montant détaillé avant tout engagement."
+        },
+        {
+          "question": "Comment se déroule l'estimation et le devis ?",
+          "answer": "Nous échangeons sur votre projet (adresses, date, volume estimé), puis organisons une visite si nécessaire pour évaluer les accès et les contraintes. Le devis précise les prestations incluses, les options, le planning indicatif et le tarif — gratuit et sans obligation."
+        },
+        {
+          "question": "Comment préparer mon logement avant le déménagement ?",
+          "answer": "Identifiez ce qui part, ce qui est donné ou évacué, et regroupez les objets fragiles. Si vous optez pour l'emballage Fortiva, nous précisons ce qui sera pris en charge. Pensez aussi aux autorisations de stationnement et aux horaires de copropriété : nous vous guidons lors de la visite."
+        },
+        {
+          "question": "Proposez-vous l'emballage et la protection du mobilier ?",
+          "answer": "Oui. Cartons, housses, couvertures et protection des objets fragiles peuvent être intégrés au devis selon le niveau de service souhaité. Chaque élément sensible (électronique, verrerie, œuvres) est traité avec la méthode adaptée."
+        },
+        {
+          "question": "Intervenez-vous pour un déménagement de bureau ou de commerce ?",
+          "answer": "Oui. Nous organisons les transferts de bureaux, commerces et locaux professionnels : mobilier, postes de travail, archives et équipements. Les créneaux sont planifiés pour limiter l'interruption de votre activité à Genève ou dans le canton."
+        },
+        {
+          "question": "Gérez-vous les autorisations de stationnement et les accès difficiles ?",
+          "answer": "Nous vous accompagnons sur les démarches liées au stationnement et identifions les points sensibles lors de la visite : escaliers étroits, ascenseurs partagés, cours intérieures. Le dispositif de chargement est adapté en conséquence."
+        },
+        {
+          "question": "Fournissez-vous le matériel de manutention ?",
+          "answer": "Oui. Nos équipes interviennent avec le matériel adapté au volume et à la nature des biens : diables, sangles, protections et véhicule dimensionné. Tout est prévu dans l'organisation validée avant le jour J."
+        }
+      ]
+    },
+    {
+      "id": "nettoyage",
+      "title": "Nettoyage",
+      "description": "Fin de bail, après travaux, nettoyage commercial et remise en état à Genève.",
+      "items": [
+        {
+          "question": "Combien de temps prend un nettoyage de fin de bail ?",
+          "answer": "Pour un appartement standard, comptez en général une demi-journée à une journée selon la surface, l'état des lieux et les pièces à traiter (cuisine, sanitaires, sols, vitres). Nous confirmons la durée estimée dans votre devis et calons l'intervention sur votre date de remise des clés."
+        },
+        {
+          "question": "Qu'est-ce qui est inclus dans un nettoyage de fin de bail ?",
+          "answer": "Le périmètre couvre en priorité les pièces humides (cuisine, sanitaires), les sols, les surfaces de vie et les finitions visibles. Le niveau de prestation est défini au devis selon l'état initial et les exigences de votre régie ou propriétaire."
+        },
+        {
+          "question": "Quelle est la différence entre fin de bail et nettoyage après travaux ?",
+          "answer": "Le fin de bail vise la remise en état avant restitution du logement. Le nettoyage après travaux ou de fin de chantier élimine poussières, résidus et traces de rénovation pour des locaux prêts à l'usage ou à la location. Les méthodes et le temps d'intervention diffèrent : nous précisons le bon format au devis."
+        },
+        {
+          "question": "Proposez-vous le nettoyage de vitres et des parties communes ?",
+          "answer": "Oui. Nettoyage de vitres intérieures et surfaces vitrées accessibles, ainsi qu'entretien de halls, cages d'escalier et espaces partagés pour copropriétés et régies — selon accès, hauteur et périmètre convenus."
+        },
+        {
+          "question": "Intervenez-vous pour des bureaux, commerces et locaux professionnels ?",
+          "answer": "Oui. Nettoyage commercial, entretien de bureaux et interventions ponctuelles ou régulières. Nous adaptons horaires, fréquence et périmètre à vos contraintes d'activité à Genève et dans le canton."
+        },
+        {
+          "question": "Utilisez-vous du matériel et des produits professionnels ?",
+          "answer": "Oui. Nos équipes sont équipées de matériel adapté aux surfaces traitées et utilisent des produits professionnels. Le diagnostic initial permet de choisir la méthode la plus efficace pour chaque type de revêtement."
+        },
+        {
+          "question": "Puis-je combiner fin de bail et déménagement ?",
+          "answer": "Oui. Fortiva Services coordonne déménagement et nettoyage de fin de bail avec un seul interlocuteur, pour enchaîner les prestations sans perte de temps ni multiplication des contacts."
+        }
+      ]
+    },
+    {
+      "id": "renovation",
+      "title": "Rénovation",
+      "description": "Travaux intérieurs et extérieurs, peinture, finitions et remise en état.",
+      "items": [
+        {
+          "question": "Quels types de travaux de rénovation proposez-vous ?",
+          "answer": "Fortiva Services réalise des travaux de rénovation intérieure et extérieure : peinture, murs et plafonds, rafraîchissement de maison et appartement, remise en état locative, finitions, réparations ciblées et entretien de façades selon le projet défini au devis."
+        },
+        {
+          "question": "Intervenez-vous sur l'intérieur et l'extérieur ?",
+          "answer": "Oui. Rénovation intérieure (pièces de vie, bureaux, commerces) et travaux extérieurs ciblés (façades, ravalement) selon faisabilité, accès et périmètre validés lors de la visite et du devis."
+        },
+        {
+          "question": "Proposez-vous de la peinture, des finitions et de la remise en état locative ?",
+          "answer": "Oui. Préparation des supports, peinture intérieure et extérieure accessible, finitions, retouches et remise en état entre deux locataires ou avant mise en location — avec un périmètre et un calendrier définis avant le début des travaux."
+        },
+        {
+          "question": "Faut-il vider entièrement les pièces avant les travaux ?",
+          "answer": "Selon le chantier, une partie du mobilier peut rester en place avec protection adaptée. Nous précisons les conditions lors de la visite : surfaces concernées, accès, durée d'immobilisation des pièces."
+        },
+        {
+          "question": "Comment se déroule un projet de rénovation avec Fortiva ?",
+          "answer": "Visite et cadrage du périmètre, devis détaillé avec planning indicatif, protection des zones non concernées, exécution des travaux avec suivi régulier, puis réception et finitions avant remise des espaces."
+        },
+        {
+          "question": "Intervenez-vous pour des bureaux, commerces et régies ?",
+          "answer": "Oui. Nous adaptons planning, finitions et organisation aux horaires d'activité, aux surfaces professionnelles et aux contraintes de copropriété. Un interlocuteur unique suit le dossier du devis à la livraison."
+        },
+        {
+          "question": "Les travaux de rénovation sont-ils chiffrés au forfait ou au détail ?",
+          "answer": "Le devis détaille les prestations prévues : surfaces, préparation, application, finitions et délais. Vous validez un montant structuré avant le début du chantier — gratuit et sans engagement."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "description": "Livraisons, enlèvements et transport de marchandises à Genève.",
+      "items": [
+        {
+          "question": "Proposez-vous le transport de meubles et marchandises ?",
+          "answer": "Oui. Nous transportons meubles, équipements, cartons et marchandises à Genève et dans le canton, avec manutention et créneaux horaires convenus à l'avance. Le véhicule et l'effectif sont dimensionnés selon le devis."
+        },
+        {
+          "question": "Peut-on organiser des livraisons régulières pour une PME ou un commerce ?",
+          "answer": "Oui. Nous pouvons structurer des flux récurrents sur Genève et la région lémanique. Contactez-nous pour définir une organisation adaptée à vos volumes et horaires d'activité."
+        },
+        {
+          "question": "La manutention est-elle incluse ?",
+          "answer": "Chargement et déchargement par nos équipes sont inclus selon le périmètre défini au devis. Vous évitez de multiplier les interlocuteurs pour une même mission."
+        },
+        {
+          "question": "Intervenez-vous en urgence ou sur court délai ?",
+          "answer": "Selon disponibilités, nous étudions les demandes urgentes. Précisez votre délai et les adresses lors du contact pour une réponse réaliste et rapide."
+        },
+        {
+          "question": "Le transport est-il limité à Genève-ville ?",
+          "answer": "Non. Nous couvrons le canton de Genève, les communes limitrophes et certaines missions vers le Vaud limitrophe selon la nature et la distance du transport."
+        }
+      ]
+    },
+    {
+      "id": "entreprise",
+      "title": "Entreprise & contact",
+      "description": "Qui nous sommes, comment nous joindre et ce qui se passe après votre demande.",
+      "items": [
+        {
+          "question": "Que fait Fortiva Services exactement ?",
+          "answer": "Fortiva Services organise à Genève le déménagement, le nettoyage professionnel, le transport de marchandises et les travaux de rénovation. Nous intervenons pour particuliers, PME, commerces et régies, avec un devis clair et un interlocuteur unique."
+        },
+        {
+          "question": "Comment vous contacter le plus simplement ?",
+          "answer": "Formulaire sur /contact, e-mail info@fortivaservices.com ou téléphone +41 78 268 96 00. WhatsApp disponible depuis le site. Siège : Rue de Montchoisy 34, 1207 Genève."
+        },
+        {
+          "question": "Que se passe-t-il après l'envoi de ma demande ?",
+          "answer": "Réponse sous 12 h ouvrées. Nous précisons le périmètre et proposons une visite si utile. Vous recevez ensuite un devis gratuit — vous validez uniquement si la proposition vous convient."
+        },
+        {
+          "question": "Fortiva Services intervient-il uniquement à Genève-ville ?",
+          "answer": "Non. Nous couvrons Genève-ville et l'ensemble du canton — Carouge, Vernier, Meyrin, Lancy, Nyon, Plan-les-Ouates — ainsi que le Vaud limitrophe selon la mission."
+        },
+        {
+          "question": "Puis-je combiner appel et formulaire ?",
+          "answer": "Oui. Un échange téléphonique permet de cadrer rapidement ; le formulaire ou l'e-mail complètent le dossier pour un devis structuré."
+        }
+      ]
+    },
+    {
+      "id": "devis",
+      "title": "Devis, délais & zones",
+      "description": "Tarifs, zones d'intervention, délais et organisation de vos projets.",
+      "items": [
+        {
+          "question": "Le devis est-il gratuit et sans engagement ?",
+          "answer": "Oui. Chaque estimation est gratuite et détaillée. Vous validez uniquement si la proposition vous convient — aucune obligation avant confirmation écrite de la prestation."
+        },
+        {
+          "question": "Sous quel délai recevrai-je une réponse ?",
+          "answer": "Nous nous engageons à revenir vers vous sous 12 heures ouvrées par e-mail ou téléphone, avec les premières informations ou une proposition de visite pour affiner le devis."
+        },
+        {
+          "question": "Quels sont vos délais d'intervention habituels ?",
+          "answer": "Les délais varient selon la prestation, la saison et les disponibilités. Lors du devis, nous vous proposons un créneau réaliste. Pour les urgences (fin de bail, livraison), précisez votre échéance dès le premier contact."
+        },
+        {
+          "question": "Couvrez-vous Genève et le canton ? Et le Vaud limitrophe ?",
+          "answer": "Oui. Nous intervenons à Genève-ville, Carouge, Vernier, Meyrin, Lancy, Plan-les-Ouates, Nyon et l'ensemble du canton. Certaines missions s'étendent au Vaud limitrophe (région lémanique) selon la nature du projet."
+        },
+        {
+          "question": "Quelle est la différence entre une intervention à Genève et dans le Vaud limitrophe ?",
+          "answer": "L'organisation reste la même : un interlocuteur unique, devis détaillé et planning confirmé. Le tarif peut intégrer la distance et les contraintes d'accès propres à chaque commune — tout est précisé avant validation."
+        },
+        {
+          "question": "Puis-je combiner plusieurs prestations en un seul projet ?",
+          "answer": "Oui. Déménagement, fin de bail, transport et travaux de rénovation peuvent être coordonnés avec un seul contact Fortiva Services, pour une planification fluide et cohérente."
+        },
+        {
+          "question": "Intervenez-vous pour les particuliers, PME, commerces et régies ?",
+          "answer": "Absolument. Nous adaptons organisation, horaires, volumes et périmètre aux contraintes de chaque profil : logement, local professionnel, commerce ou copropriété."
+        },
+        {
+          "question": "Comment se passe le suivi une fois le devis accepté ?",
+          "answer": "Un interlocuteur unique confirme la date, l'équipe, le matériel et les accès. Vous êtes informé en amont de chaque étape clé — du chargement à la livraison, de l'intervention nettoyage à la réception des travaux."
+        },
+        {
+          "question": "Quelles informations dois-je fournir pour un devis précis ?",
+          "answer": "Type de prestation, commune d'intervention, surface ou volume estimé, date souhaitée, contraintes d'accès (étage, ascenseur, parking) et tout détail utile (état des lieux, pièces concernées). Plus votre description est complète, plus notre réponse est rapide et pertinente."
+        },
+        {
+          "question": "Comment demander un devis concrètement ?",
+          "answer": "Via le formulaire de contact sur ce site, par e-mail à info@fortivaservices.com ou par téléphone au +41 78 268 96 00. Décrivez votre besoin, la commune et vos délais — nous revenons vers vous sous 12 heures ouvrées."
+        },
+        {
+          "question": "Puis-je vous appeler avant d'envoyer le formulaire ?",
+          "answer": "Oui. Un premier échange téléphonique permet souvent de cadrer rapidement votre projet. Nous compléterons ensuite par e-mail ou visite si un devis détaillé est nécessaire."
+        },
+        {
+          "question": "Où se situe Fortiva Services ?",
+          "answer": "Notre siège est au Rue de Montchoisy 34, 1207 Genève. Nous intervenons dans tout le canton de Genève et les communes limitrophes du Vaud selon la mission."
+        }
+      ]
+    }
+  ]
+}

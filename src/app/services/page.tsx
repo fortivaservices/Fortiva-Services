@@ -1,15 +1,12 @@
 import { PageHero } from "@/components/ui/section-heading";
-import {
-  PillarServicesSection,
-  SupportingServicesSection,
-} from "@/components/sections/services-section";
-import { TrustSignalsSection } from "@/components/sections/trust-section";
+import { PageCtaActions } from "@/components/ui/page-cta-actions";
 import { CtaSection } from "@/components/sections/cta-section";
-import { FaqSection } from "@/components/sections/faq-section";
+import { FaqTeaserSection } from "@/components/sections/faq-teaser-section";
 import { TrustBar } from "@/components/sections/trust-section";
 import { JsonLd } from "@/components/seo/json-ld";
-import { getAllServices, getFaqContent, getSiteContent } from "@/lib/content";
+import { getFaqContent, getSiteContent } from "@/lib/content";
 import { buildFaqPageJsonLd, buildPageMetadata } from "@/lib/metadata";
+import { ServiceCatalogHub } from "@/components/sections/service-catalog-hub";
 import { ZoneLinksStrip } from "@/components/ui/zone-links-strip";
 import { getSiteUrl } from "@/lib/utils";
 
@@ -22,8 +19,8 @@ export const metadata = buildPageMetadata({
 
 export default function ServicesPage() {
   const site = getSiteContent();
-  const services = getAllServices();
-  const { pillars, complementary, trust } = site.servicesPage;
+  const { catalog } = site.servicesPage;
+  const pageCta = site.pageCtas.services;
   const servicesFaq = getFaqContent("services");
   const siteUrl = getSiteUrl();
   const faqJsonLd = buildFaqPageJsonLd(servicesFaq.items, `${siteUrl}/services`);
@@ -35,31 +32,29 @@ export default function ServicesPage() {
         eyebrow={site.servicesPage.hero.eyebrow}
         headline={site.servicesPage.hero.headline}
         subheadline={site.servicesPage.hero.subheadline}
-      />
+      >
+        <PageCtaActions
+          primaryLabel={site.cta.primary}
+          secondaryHref="/about"
+          secondaryLabel="Notre entreprise"
+          microcopy={site.cta.microcopy}
+        />
+      </PageHero>
       <TrustBar items={site.trustBar} />
-      <PillarServicesSection
-        eyebrow={pillars.eyebrow}
-        headline={pillars.headline}
-        description={pillars.description}
-        services={services}
+      <ServiceCatalogHub
+        eyebrow={catalog.eyebrow}
+        headline={catalog.headline}
+        description={catalog.description}
       />
-      <SupportingServicesSection
-        eyebrow={complementary.eyebrow}
-        headline={complementary.headline}
-        description={complementary.description}
-      />
-      <TrustSignalsSection
-        eyebrow={trust.eyebrow}
-        headline={trust.headline}
-        items={trust.items}
-      />
-      <FaqSection content={servicesFaq} ctaLabel={site.labels.getQuote} />
+      <FaqTeaserSection />
       <ZoneLinksStrip />
       <CtaSection
-        headline={site.home.cta.headline}
-        description={site.home.cta.description}
-        button={site.home.cta.button}
-        note={site.home.cta.note}
+        headline={pageCta.headline}
+        description={pageCta.description}
+        button={pageCta.button}
+        note={pageCta.note}
+        secondaryLabel={pageCta.secondaryLabel}
+        secondaryHref={pageCta.secondaryHref}
       />
     </>
   );

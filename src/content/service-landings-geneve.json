@@ -104,15 +104,15 @@
     "contactServiceParam": "nettoyage",
     "title": "Nettoyage fin de bail à Genève",
     "meta": {
-      "title": "Nettoyage fin de bail à Genève — remise en état soignée",
-      "description": "Nettoyage de fin de bail à Genève : cuisine, sanitaires, sols et vitres pour une remise des clés sereine. Devis gratuit, intervention rapide. Fortiva Services."
+      "title": "Nettoyage à Genève — fin de bail, après travaux & commercial",
+      "description": "Nettoyage professionnel à Genève : fin de bail, après travaux, fin de chantier, résidentiel et commercial. Devis gratuit, intervention rapide. Fortiva Services."
     },
     "hero": {
       "eyebrow": "Nettoyage · Fin de bail · Genève",
       "headline": "Nettoyage de fin de bail à Genève, dans les règles de l'art",
       "subheadline": "Remise en état complète de votre logement ou local avant restitution : pièces de vie, cuisine, sanitaires et finitions — pour une état des lieux plus serein."
     },
-    "intro": "À Genève, les délais de fin de bail sont souvent serrés et les attentes élevées. Fortiva Services réalise un nettoyage méthodique, pièce par pièce, avec des produits professionnels et une équipe habituée aux exigences des régies et propriétaires.",
+    "intro": "À Genève, les délais de fin de bail sont souvent serrés et les attentes élevées. Fortiva Services réalise un nettoyage méthodique — fin de bail, après travaux, fin de chantier, résidentiel ou commercial — avec des produits professionnels et une équipe habituée aux exigences des régies et propriétaires.",
     "localContext": "Interventions à Genève, Carouge, Meyrin, Vernier, Lancy, Plan-les-Ouates et communes voisines — en coordination avec votre date de remise des clés.",
     "benefits": {
       "eyebrow": "Notre approche",
@@ -192,6 +192,7 @@
     },
     "relatedPages": [
       { "label": "Fiche nettoyage complète", "href": "/services/nettoyage" },
+      { "label": "Questions fréquentes", "href": "/faq" },
       { "label": "Déménagement à Genève", "href": "/services/demenagement-geneve" },
       { "label": "Tous nos services", "href": "/services" },
       { "label": "Contact & devis", "href": "/contact" }
@@ -302,27 +303,27 @@
     "contactServiceParam": "renovation",
     "title": "Rénovation à Genève",
     "meta": {
-      "title": "Rénovation à Genève — peinture & rafraîchissement intérieur",
-      "description": "Rénovation intérieure à Genève : peinture, préparation des supports et rafraîchissement de logements, bureaux et commerces. Devis détaillé — Fortiva Services."
+      "title": "Travaux de rénovation à Genève — intérieur, extérieur & finitions",
+      "description": "Travaux de rénovation à Genève : intérieur, extérieur, peinture, murs, plafonds et remise en état pour logements, bureaux et commerces. Devis détaillé — Fortiva Services."
     },
     "hero": {
       "eyebrow": "Rénovation · Genève & canton",
-      "headline": "Rénovation intérieure à Genève, soignée et cadrée",
-      "subheadline": "Peinture, rafraîchissement de murs et plafonds, préparation des surfaces : des travaux ciblés pour remettre vos espaces au niveau attendu, sans dispersion."
+      "headline": "Travaux de rénovation à Genève, soignés et cadrés",
+      "subheadline": "Rénovation intérieure et extérieure, peinture, murs et plafonds, finitions et remise en état — un périmètre défini dès le devis, un chantier tenu jusqu'à la livraison."
     },
-    "intro": "Rénover à Genève — avant une location, après un départ de locataire ou pour moderniser vos bureaux — demande un planning clair et des finitions propres. Fortiva Services intervient sur des chantiers de peinture et de rafraîchissement intérieur, avec un périmètre défini dès le devis.",
+    "intro": "Rénover à Genève — avant une location, après un départ de locataire ou pour moderniser vos bureaux — demande un planning clair et des finitions propres. Fortiva Services réalise des travaux de rénovation intérieure et extérieure, avec un périmètre et un calendrier définis dès le devis.",
     "localContext": "Travaux à Genève-ville et dans le canton : Carouge, Lancy, Meyrin, Vernier, Plan-les-Ouates, Nyon et environs, pour logements, commerces et bureaux.",
     "benefits": {
       "eyebrow": "Notre savoir-faire",
       "headline": "Des finitions nettes, un chantier tenu",
       "items": [
         {
-          "title": "Peinture intérieure",
-          "description": "Murs et plafonds, préparation des supports, choix des finitions en accord avec votre projet et les contraintes des lieux."
+          "title": "Rénovation intérieure",
+          "description": "Murs, plafonds, peinture et finitions pour logements, bureaux et commerces — préparation des supports et application soignée."
         },
         {
-          "title": "Rafraîchissement ciblé",
-          "description": "Remise à niveau avant location, après dégât des eaux léger ou entre deux activités commerciales — périmètre ajusté à l'usage."
+          "title": "Rénovation extérieure & façades",
+          "description": "Ravalement ciblé et entretien de façades selon faisabilité, accès et périmètre validés au devis."
         },
         {
           "title": "Respect des délais convenus",
@@ -367,7 +368,7 @@
       "items": [
         {
           "question": "Quels types de travaux de rénovation proposez-vous ?",
-          "answer": "Principalement peinture intérieure, préparation des murs et plafonds, rafraîchissement de pièces et petits aménagements de finition. Le périmètre exact est défini au devis après visite."
+          "answer": "Rénovation intérieure et extérieure, peinture, murs et plafonds, finitions, remise en état locative et réparations ciblées. Le périmètre exact est défini au devis après visite."
         },
         {
           "question": "Intervenez-vous pour des bureaux et commerces ?",
@@ -390,6 +391,7 @@
     },
     "relatedPages": [
       { "label": "Fiche rénovation complète", "href": "/services/renovation" },
+      { "label": "Questions fréquentes", "href": "/faq" },
       { "label": "Nettoyage fin de bail Genève", "href": "/services/nettoyage-fin-de-bail-geneve" },
       { "label": "Tous nos services", "href": "/services" },
       { "label": "Contact & devis", "href": "/contact" }

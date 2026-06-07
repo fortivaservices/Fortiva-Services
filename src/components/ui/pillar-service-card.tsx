@@ -3,6 +3,7 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { LogoBadge } from "@/components/layout/logo";
 import { ServiceIcon } from "@/components/ui/service-icon";
+import { getCatalogPillarBySlug } from "@/lib/service-catalog";
 import { getServiceImage } from "@/lib/service-images";
 import { getSiteContent } from "@/lib/content";
 
@@ -25,11 +26,17 @@ export function PillarServiceCard({
 }: PillarServiceCardProps) {
   const number = String(index + 1).padStart(2, "0");
   const image = getServiceImage(slug);
-  const { name: siteName } = getSiteContent();
+  const { name: siteName, labels } = getSiteContent();
+  const catalog = getCatalogPillarBySlug(slug);
+  const subservicesPreview = catalog?.subservices.slice(0, 3) ?? [];
+
+  const href = catalog?.geneveLandingSlug
+    ? `/services/${catalog.geneveLandingSlug}`
+    : `/services/${slug}`;
 
   return (
     <Link
-      href={`/services/${slug}`}
+      href={href}
       className={cn(
         "hover-lift group relative flex h-full flex-col overflow-hidden rounded-2xl border border-surface-border bg-surface-elevated",
         "shadow-soft transition-all duration-300 hover:border-brand-blue/25 hover:shadow-premium",
@@ -70,11 +77,24 @@ export function PillarServiceCard({
         <h3 className="font-display text-xl font-semibold text-brand-primary transition-colors group-hover:text-brand-blue sm:text-2xl">
           {title}
         </h3>
-        <p className="mt-3 flex-1 text-base leading-relaxed text-content-muted">
+        <p className="mt-3 text-base leading-relaxed text-content-muted">
           {description}
         </p>
+        {subservicesPreview.length > 0 && (
+          <ul className="mt-4 flex-1 space-y-1.5 border-t border-surface-border pt-4">
+            <li className="text-[10px] font-semibold uppercase tracking-[0.12em] text-brand-accent">
+              {labels.subservices}
+            </li>
+            {subservicesPreview.map((sub) => (
+              <li key={sub.title} className="flex items-center gap-2 text-sm text-content-muted">
+                <span className="h-1 w-1 shrink-0 rounded-full bg-brand-blue" aria-hidden />
+                {sub.title}
+              </li>
+            ))}
+          </ul>
+        )}
         <span className="mt-5 inline-flex items-center gap-2 text-base font-semibold text-brand-blue">
-          Voir la prestation
+          Voir à Genève
           <svg
             className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
             fill="none"

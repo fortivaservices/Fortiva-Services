@@ -2,32 +2,36 @@ import Link from "next/link";
 import { Container } from "@/components/layout/container";
 import { ButtonLink } from "@/components/ui/button";
 import { SectionReveal, FadeIn, StaggerContainer, StaggerItem } from "@/components/ui/motion";
-import { getZoneLinks } from "@/lib/zones";
 import type { ServiceArea } from "@/types";
-
-const AREA_SERVICE_LINKS = [
-  { label: "Déménagement Genève", href: "/services/demenagement-geneve" },
-  { label: "Nettoyage fin de bail", href: "/services/nettoyage-fin-de-bail-geneve" },
-  { label: "Transport marchandises", href: "/services/transport-marchandises-geneve" },
-  { label: "Rénovation Genève", href: "/services/renovation-geneve" },
-] as const;
 
 interface ServiceAreaSectionProps {
   serviceArea: ServiceArea;
   label: string;
+  compact?: boolean;
 }
 
 export function ServiceAreaSection({
   serviceArea,
   label,
+  compact = false,
 }: ServiceAreaSectionProps) {
-  const zoneLinks = getZoneLinks();
-
   return (
-    <SectionReveal className="border-y border-surface-border bg-surface-elevated/80">
+    <SectionReveal
+      className={
+        compact
+          ? "section-padding-tight bg-surface"
+          : "border-y border-surface-border bg-surface-elevated/80"
+      }
+    >
       <Container>
         <FadeIn>
-          <div className="flex flex-col gap-10 py-14 lg:flex-row lg:items-start lg:justify-between lg:py-16">
+          <div
+            className={
+              compact
+                ? "flex flex-col items-start gap-8 rounded-2xl border border-surface-border bg-surface-elevated p-8 lg:flex-row lg:items-center lg:justify-between lg:p-10"
+                : "flex flex-col gap-10 py-14 lg:flex-row lg:items-start lg:justify-between lg:py-16"
+            }
+          >
             <div className="max-w-2xl">
               <p className="text-sm font-semibold uppercase tracking-[0.16em] text-brand-accent">
                 {label}
@@ -38,43 +42,45 @@ export function ServiceAreaSection({
               <p className="mt-3 text-base leading-relaxed text-content-muted">
                 {serviceArea.coverage}
               </p>
-              <nav className="mt-6 flex flex-wrap gap-x-4 gap-y-2 text-sm" aria-label="Services par zone">
-                {AREA_SERVICE_LINKS.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className="font-medium text-brand-blue transition-colors hover:text-brand-primary hover:underline"
-                  >
-                    {link.label}
-                  </Link>
-                ))}
-              </nav>
-              <div className="mt-8">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-content-muted">
-                  Communes desservies
-                </p>
-                <nav
-                  className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm"
-                  aria-label="Pages par commune"
-                >
-                  {zoneLinks.map((link) => (
+              {serviceArea.communes && serviceArea.communes.length > 0 && (
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {serviceArea.communes.map((commune) => (
                     <Link
-                      key={link.href}
-                      href={link.href}
-                      className="font-medium text-brand-blue transition-colors hover:text-brand-primary hover:underline"
+                      key={commune.href}
+                      href={commune.href}
+                      className="rounded-full border border-surface-border bg-surface px-3 py-1 text-sm font-medium text-brand-blue transition-colors hover:border-brand-blue/30 hover:bg-[var(--color-brand-blue-soft)]"
                     >
-                      {link.label}
+                      {commune.label}
                     </Link>
                   ))}
-                </nav>
-              </div>
-              <div className="mt-6">
-                <ButtonLink href="/contact" variant="outline" size="sm">
-                  Demander un devis à Genève
-                </ButtonLink>
+                </div>
+              )}
+              <div className="mt-6 flex flex-wrap items-center gap-4">
+                {compact ? (
+                  <>
+                    <ButtonLink href="/contact" size="sm">
+                      Devis pour ma commune
+                    </ButtonLink>
+                    <ButtonLink href="/zones" variant="outline" size="sm">
+                      Toutes les zones
+                    </ButtonLink>
+                  </>
+                ) : (
+                  <>
+                    <ButtonLink href="/zones" variant="outline" size="sm">
+                      Zones d&apos;intervention
+                    </ButtonLink>
+                    <ButtonLink href="/contact" size="sm">
+                      Obtenir un devis
+                    </ButtonLink>
+                  </>
+                )}
               </div>
             </div>
-            <StaggerContainer className="flex flex-wrap gap-2.5 lg:max-w-md lg:justify-end" stagger={0.06}>
+            <StaggerContainer
+              className="flex flex-wrap gap-2.5 lg:max-w-md lg:justify-end"
+              stagger={0.06}
+            >
               {serviceArea.clientTypes.map((type) => (
                 <StaggerItem key={type}>
                   <span className="inline-block rounded-full border border-surface-border bg-surface px-4 py-2 text-sm font-medium text-content">

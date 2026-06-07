@@ -4,12 +4,24 @@
   "tagline": "Déménagement, transport, nettoyage et rénovation à Genève",
   "description": "Fortiva Services — entreprise genevoise de déménagement, nettoyage, rénovation et transport de marchandises. Interventions à Genève, Carouge, Meyrin, Vernier, Lancy, Nyon et région lémanique. Devis gratuit, réponse sous 12 h.",
   "url": "https://fortivaservices.com",
+  "officialSite": {
+    "label": "Site officiel",
+    "domain": "fortivaservices.com"
+  },
   "footerTagline": "Entreprise de services basée à Genève, Fortiva Services accompagne particuliers et professionnels avec rigueur, réactivité et un interlocuteur unique — du devis à la livraison.",
   "serviceArea": {
     "base": "Genève",
-    "summary": "Nous intervenons à Genève, dans l'ensemble du canton — Carouge, Vernier, Meyrin, Lancy, Plan-les-Ouates — et dans les communes limitrophes du canton de Vaud.",
+    "summary": "Fortiva Services est basé à Genève et intervient dans tout le canton — ville, communes et Vaud limitrophe — pour déménagement, nettoyage, transport et rénovation.",
     "clientTypes": ["Particuliers", "PME", "Commerces", "Syndics & régies"],
-    "coverage": "Canton de Genève · Région lémanique · Vaud limitrophe"
+    "coverage": "Canton de Genève · Région lémanique · Vaud limitrophe",
+    "communes": [
+      { "label": "Genève", "href": "/zones/geneve" },
+      { "label": "Carouge", "href": "/zones/carouge" },
+      { "label": "Vernier", "href": "/zones/vernier" },
+      { "label": "Meyrin", "href": "/zones/meyrin" },
+      { "label": "Lancy", "href": "/zones/lancy" },
+      { "label": "Nyon", "href": "/zones/nyon" }
+    ]
   },
   "contact": {
     "email": "info@fortivaservices.com",
@@ -28,12 +40,50 @@
   "navigation": [
     { "label": "Accueil", "href": "/" },
     { "label": "Services", "href": "/services" },
-    { "label": "À propos", "href": "/about" },
+    { "label": "Zones", "href": "/zones" },
+    { "label": "Entreprise", "href": "/about" },
+    { "label": "FAQ", "href": "/faq" },
     { "label": "Contact", "href": "/contact" }
   ],
   "cta": {
-    "primary": "Demander votre devis gratuit",
-    "secondary": "Découvrir nos prestations"
+    "primary": "Obtenir mon devis gratuit",
+    "nav": "Obtenir un devis",
+    "secondary": "Voir nos prestations",
+    "microcopy": "Réponse sous 12 h ouvrées · Genève & canton · Sans engagement"
+  },
+  "pageCtas": {
+    "services": {
+      "headline": "Quelle prestation correspond à votre projet ?",
+      "description": "Décrivez votre besoin à Genève ou dans votre commune — nous vous répondons avec un devis gratuit et un planning indicatif.",
+      "button": "Demander un devis pour mon projet",
+      "note": "Devis gratuit · Sans engagement · Réponse sous 12 h ouvrées",
+      "secondaryLabel": "Consulter la FAQ",
+      "secondaryHref": "/faq"
+    },
+    "faq": {
+      "headline": "Prêt à lancer votre projet à Genève ?",
+      "description": "Décrivez votre besoin en quelques lignes — commune, délais, type de prestation. Nous revenons vers vous sous 12 heures ouvrées.",
+      "button": "Contacter Fortiva Services",
+      "note": "Formulaire, e-mail ou téléphone · Devis gratuit",
+      "secondaryLabel": "Voir nos prestations",
+      "secondaryHref": "/services"
+    },
+    "about": {
+      "headline": "Parlons de votre projet à Genève",
+      "description": "Déménagement, nettoyage, transport ou rénovation — décrivez votre situation et recevez un devis structuré sous 12 h ouvrées.",
+      "button": "Demander un devis gratuit",
+      "note": "Entreprise basée à Genève · Rue de Montchoisy 34, 1207",
+      "secondaryLabel": "Nos prestations",
+      "secondaryHref": "/services"
+    }
+  },
+  "zonesPage": {
+    "hero": {
+      "eyebrow": "Zones d'intervention",
+      "headline": "Nous intervenons à Genève et dans le canton",
+      "subheadline": "Déménagement, nettoyage, transport et rénovation — une organisation locale, des équipes sur le terrain, un interlocuteur unique."
+    },
+    "intro": "Fortiva Services est ancré à Genève. Nous couvrons la ville, les communes du canton et la région lémanique limitrophe. Sélectionnez votre zone pour découvrir nos prestations locales."
   },
   "trustChips": [
     "Devis gratuit",
@@ -45,10 +95,15 @@
     "viewAllServices": "Voir tous nos services",
     "serviceBenefits": "Points forts",
     "serviceProcess": "Notre méthode",
+    "whatWeHandle": "Ce que nous prenons en charge",
+    "subservices": "Prestations détaillées",
+    "inclusions": "Inclus dans notre organisation",
+    "useCases": "Situations types",
+    "clientTypes": "Types de clients",
     "otherServices": "Découvrez aussi nos autres services :",
     "complementaryServices": "Prestations complémentaires",
     "requestQuote": "Obtenir une estimation rapide",
-    "getQuote": "Demander votre devis gratuit",
+    "getQuote": "Obtenir mon devis gratuit",
     "navigation": "Navigation",
     "contact": "Contact",
     "services": "Nos services",
@@ -82,58 +137,63 @@
     "customizeLabel": "En savoir plus"
   },
   "reviews": {
-    "eyebrow": "Témoignages",
-    "headline": "La confiance de nos clients",
-    "description": "Retours de particuliers et de professionnels accompagnés par Fortiva Services à Genève et dans la région lémanique.",
-    "footerNote": "Vous avez fait appel à Fortiva Services ? Votre retour nous aide à maintenir un niveau d'exigence constant.",
+    "eyebrow": "",
+    "headline": "",
+    "description": "",
+    "items": []
+  },
+  "method": {
+    "eyebrow": "Notre méthode",
+    "headline": "Comment nous accompagnons votre projet",
+    "description": "Une organisation simple et lisible, du premier échange à la remise des lieux — pour particuliers, professionnels et régies à Genève.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Premier contact",
+        "description": "Vous nous décrivez votre besoin par formulaire, e-mail ou téléphone. Nous identifions la prestation, la commune et vos délais."
+      },
+      {
+        "step": "02",
+        "title": "Analyse du besoin",
+        "description": "Nous échangeons sur le volume, les accès et les contraintes. Une visite est organisée si nécessaire pour un chiffrage précis."
+      },
+      {
+        "step": "03",
+        "title": "Planification",
+        "description": "Vous recevez un devis gratuit et détaillé. À validation, nous confirmons la date, l'équipe et le matériel prévus."
+      },
+      {
+        "step": "04",
+        "title": "Intervention",
+        "description": "Nos équipes interviennent selon le planning convenu — déménagement, nettoyage, transport ou travaux — avec un interlocuteur unique."
+      },
+      {
+        "step": "05",
+        "title": "Suivi & validation",
+        "description": "Nous assurons le suivi jusqu'à la remise des clés, la livraison ou la réception des travaux. Vous savez où en est votre dossier."
+      }
+    ]
+  },
+  "trustCommitment": {
+    "eyebrow": "Notre engagement",
+    "headline": "Une relation transparente, sans zone d'ombre",
+    "description": "Fortiva Services, entreprise basée à Genève — pas de promesses floues, pas d'intermédiaire. Des informations concrètes à chaque étape.",
     "items": [
       {
-        "quote": "Équipe sérieuse, ponctuelle et très soigneuse. Le déménagement s'est déroulé sans stress et avec une excellente organisation du début à la fin. Nous avons particulièrement apprécié leur efficacité et leur respect des lieux.",
-        "author": "Maria R.",
-        "location": "Genève",
-        "service": "Déménagement"
+        "title": "Réponse sous 12 h ouvrées",
+        "description": "Chaque demande reçoit un retour par e-mail ou téléphone en jour ouvré, avec les premières informations ou une proposition de visite."
       },
       {
-        "quote": "Nous avons fait appel à Fortiva Services pour un transport de marchandises urgent, et tout a été pris en charge avec professionnalisme. Délais respectés, communication claire et service fiable.",
-        "author": "Karim A.",
-        "location": "Lausanne",
-        "service": "Transport de marchandises"
+        "title": "Devis gratuit et détaillé",
+        "description": "Estimation structurée avant tout engagement. Vous validez uniquement si la proposition vous convient."
       },
       {
-        "quote": "Nettoyage impeccable et très bon contact du début à la fin. L'appartement a été rendu dans un état irréprochable. Service rapide, soigné et rassurant.",
-        "author": "Sophie M.",
-        "location": "Carouge",
-        "service": "Nettoyage"
+        "title": "Zone d'intervention définie",
+        "description": "Genève-ville, canton de Genève et Vaud limitrophe. Communes et périmètre précisés dans chaque devis."
       },
       {
-        "quote": "Travaux de rénovation réalisés avec sérieux et précision. L'équipe a su proposer des solutions pratiques, respecter les délais et maintenir un chantier propre. Très bonne expérience.",
-        "author": "Nicolas D.",
-        "location": "Nyon",
-        "service": "Rénovation"
-      },
-      {
-        "quote": "Nous avions besoin d'un débarras rapide avant remise des clés, et tout a été géré efficacement. Intervention ponctuelle, équipe respectueuse et travail très propre.",
-        "author": "Claire T.",
-        "location": "Vernier",
-        "service": "Débarras"
-      },
-      {
-        "quote": "Excellente prestation pour un nettoyage de fin de bail. Tout a été pris en charge avec beaucoup de soin, et nous avons apprécié la qualité du résultat ainsi que la réactivité de l'équipe.",
-        "author": "Julien P.",
-        "location": "Genève",
-        "service": "Nettoyage de fin de bail"
-      },
-      {
-        "quote": "Très satisfaits du service de montage et démontage. Le travail a été fait proprement, avec méthode et sans perte de temps. Une équipe fiable que nous recommandons sans hésiter.",
-        "author": "Laura B.",
-        "location": "Meyrin",
-        "service": "Montage & démontage"
-      },
-      {
-        "quote": "Pour une intervention de manutention et transport ponctuel, Fortiva Services a été à la hauteur de nos attentes. Service professionnel, personnel courtois et exécution efficace.",
-        "author": "Daniel S.",
-        "location": "Vaud",
-        "service": "Manutention / Transport ponctuel"
+        "title": "Un interlocuteur unique",
+        "description": "Du premier contact à la fin de mission, une même personne suit votre dossier et coordonne les équipes."
       }
     ]
   },
@@ -142,8 +202,8 @@
       "eyebrow": "Entreprise de services · Genève",
       "headline": "Déménagement, nettoyage, rénovation et transport à Genève",
       "subheadline": "Fortiva Services intervient sur le terrain pour les particuliers, PME, commerces et syndics. Devis gratuit, équipes organisées et réponse sous 12 h ouvrées dans le canton de Genève et la région lémanique.",
-      "primaryCta": "Demander votre devis gratuit",
-      "secondaryCta": "Découvrir nos prestations"
+      "primaryCta": "Obtenir mon devis gratuit",
+      "secondaryCta": "Voir nos prestations"
     },
     "serviceTags": ["Déménagement", "Transport", "Nettoyage", "Rénovation", "Genève & région"],
     "showcase": {
@@ -151,9 +211,51 @@
       "headline": "Des équipes sur le terrain, quatre métiers maîtrisés",
       "description": "Déménagement, transport de marchandises, nettoyage et rénovation — des prestations concrètes, planifiées et exécutées par Fortiva Services à Genève et dans la région."
     },
+    "serviceBreadth": {
+      "eyebrow": "Notre champ d'action",
+      "headline": "Une offre structurée, bien au-delà des quatre pôles principaux",
+      "description": "Déménagement particuliers, fin de bail, transport de meubles, peinture, débarras, manutention… Fortiva Services couvre l'essentiel des besoins terrain à Genève, avec une organisation claire et un devis adapté à chaque mission."
+    },
+    "expertise": {
+      "eyebrow": "Pour qui travaillons-nous",
+      "headline": "Particuliers, professionnels et régies : un même standard de service",
+      "description": "Que vous quittiez un appartement, transfériez un bureau ou prépariez un local à la location, nous adaptons nos équipes, notre matériel et notre planning à votre contexte.",
+      "audiences": [
+        {
+          "title": "Particuliers & familles",
+          "description": "Déménagements, fins de bail, transports ponctuels et travaux de rénovation pour votre logement à Genève et dans le canton.",
+          "highlights": [
+            "Déménagement avec emballage et protection",
+            "Nettoyage de fin de bail avant remise des clés",
+            "Transport de meubles et enlèvement ponctuel",
+            "Rafraîchissement et peinture intérieure"
+          ]
+        },
+        {
+          "title": "PME, commerces & artisans",
+          "description": "Transferts de locaux, livraisons, entretien et remise en état adaptés à vos horaires et volumes.",
+          "highlights": [
+            "Déménagement de bureaux et commerces",
+            "Transport de marchandises et livraisons",
+            "Nettoyage de locaux professionnels",
+            "Travaux de rénovation et remise en état"
+          ]
+        },
+        {
+          "title": "Syndics, régies & propriétaires",
+          "description": "Coordination de prestations entre deux locataires ou pour la remise en état d'un bien.",
+          "highlights": [
+            "Fin de bail et remise en état locative",
+            "Parties communes et espaces partagés",
+            "Débarras et évacuation de locaux",
+            "Suivi clair avec un interlocuteur unique"
+          ]
+        }
+      ]
+    },
     "stats": [
       { "value": "4", "label": "Pôles d'expertise" },
-      { "value": "Genève", "label": "Ancrage cantonal" },
+      { "value": "32+", "label": "Prestations référencées" },
       { "value": "12 h", "label": "Réponse ouvrée garantie" }
     ],
     "features": {
@@ -175,9 +277,9 @@
       ]
     },
     "servicesPreview": {
-      "eyebrow": "Nos pôles d'activité",
-      "headline": "Quatre expertises, une même exigence de qualité",
-      "description": "Déménagement, transport de marchandises, nettoyage et rénovation — complétés par des prestations associées pour répondre à l'ensemble de vos besoins sur la région lémanique."
+      "eyebrow": "Nos expertises",
+      "headline": "Quatre métiers pour vos projets à Genève",
+      "description": "Une entreprise locale structurée autour du déménagement, du nettoyage, du transport et de la rénovation — avec le détail de chaque prestation sur notre page Services."
     },
     "cta": {
       "headline": "Un projet à Genève ou dans la région ?",
@@ -194,16 +296,58 @@
   },
   "about": {
     "hero": {
-      "eyebrow": "À propos de Fortiva Services",
-      "headline": "Une entreprise de services ancrée à Genève",
-      "subheadline": "Fortiva Services structure déménagement, transport, nettoyage et rénovation autour d'une même exigence : des prestations fiables, lisibles et adaptées aux réalités du terrain genevois."
+      "eyebrow": "Entreprise · Genève",
+      "headline": "Fortiva Services — services terrain à Genève",
+      "subheadline": "Une entreprise locale qui organise déménagement, transport, nettoyage et rénovation avec méthode, transparence et un interlocuteur unique."
+    },
+    "identity": {
+      "headline": "Qui sommes-nous ?",
+      "items": [
+        {
+          "title": "Une entreprise de services genevoise",
+          "description": "Fortiva Services est basée à Genève (Rue de Montchoisy 34, 1207). Nous intervenons sur le terrain pour des missions concrètes — pas de sous-traitance opaque, pas de discours marketing."
+        },
+        {
+          "title": "Quatre métiers, une organisation",
+          "description": "Déménagement, transport de marchandises, nettoyage professionnel et travaux de rénovation sont structurés autour des mêmes standards : devis clair, planning confirmé, suivi jusqu'à la livraison."
+        },
+        {
+          "title": "Particuliers et professionnels",
+          "description": "Appartements, bureaux, commerces, syndics et régies : nous adaptons équipes, matériel et horaires au contexte de chaque mission dans le canton de Genève."
+        },
+        {
+          "title": "Ancrage local",
+          "description": "Genève-ville, communes du canton — Carouge, Vernier, Meyrin, Lancy, Nyon — et Vaud limitrophe. Une présence locale pour des contraintes locales (accès, copropriétés, stationnement)."
+        }
+      ]
     },
     "story": {
-      "headline": "Notre approche",
+      "headline": "Pourquoi Fortiva Services existe",
       "paragraphs": [
-        "Fortiva Services est née d'un constat simple : à Genève et dans la région lémanique, particuliers et entreprises ont besoin d'un prestataire capable de coordonner des missions concrètes — déménager, transporter, nettoyer, rénover — avec le même niveau de sérieux, quelle que soit l'échelle du projet.",
-        "Nous avons organisé nos équipes et notre matériel pour intervenir dans des contextes variés : appartements, bureaux, commerces, copropriétés et livraisons régionales. Chaque mission fait l'objet d'une préparation en amont, d'un devis structuré et d'un suivi jusqu'à la remise des clés ou la fin de chantier.",
-        "Notre ambition est claire : rester une référence locale pour des prestations soignées, accessibles et pilotées par un interlocuteur unique — du premier échange à la livraison finale."
+        "À Genève, déménager, nettoyer un logement en fin de bail, transporter du matériel ou rénover un local demande souvent de coordonner plusieurs contraintes : délais, accès, régies, volumes. Fortiva Services a été structuré pour répondre à ce besoin avec une offre lisible et un suivi direct.",
+        "Notre modèle repose sur la préparation en amont : comprendre le besoin, chiffrer honnêtement, planifier l'intervention et rester disponible jusqu'à la remise des lieux. Pas de promesses excessives — des prestations cadrées et exécutées avec rigueur.",
+        "Nous visons une relation de confiance durable avec nos clients locaux : particuliers qui quittent un appartement, PME qui transfèrent un bureau, commerces qui doivent livrer ou rénover, régies qui préparent un bien entre deux locataires."
+      ]
+    },
+    "differentiators": {
+      "headline": "Ce qui nous distingue",
+      "items": [
+        {
+          "title": "Un seul interlocuteur",
+          "description": "Du devis à la fin de mission, vous échangez avec la même équipe Fortiva — pas de renvoi entre services ni de perte d'information."
+        },
+        {
+          "title": "Devis avant engagement",
+          "description": "Chaque mission fait l'objet d'une estimation gratuite et détaillée. Vous savez ce qui est inclus avant de valider."
+        },
+        {
+          "title": "Terrain genevois",
+          "description": "Équipes habituées aux immeubles, cours intérieures, autorisations de stationnement et contraintes de copropriété du canton."
+        },
+        {
+          "title": "Prestations coordonnables",
+          "description": "Déménagement, fin de bail, transport et travaux peuvent s'enchaîner dans un même dossier, avec un planning cohérent."
+        }
       ]
     },
     "values": {
@@ -211,15 +355,15 @@
       "items": [
         {
           "title": "Rigueur",
-          "description": "Chaque mission — qu'elle dure une demi-journée ou plusieurs semaines — est préparée, chiffrée et suivie avec la même attention."
+          "description": "Chaque mission — qu'elle dure une demi-journée ou plusieurs jours — est préparée, chiffrée et suivie avec la même attention."
         },
         {
-          "title": "Qualité de service",
-          "description": "Matériel adapté, méthodes éprouvées et équipes habituées aux exigences des bâtiments genevois et des clients professionnels."
+          "title": "Clarté",
+          "description": "Descriptions de prestations transparentes, délais annoncés à l'avance et communication directe à chaque étape."
         },
         {
           "title": "Relation directe",
-          "description": "Un contact humain, des réponses claires et un suivi continu — sans intermédiaire ni zone d'ombre sur le déroulé de la prestation."
+          "description": "Un contact humain, des réponses concrètes et un suivi continu — sans intermédiaire ni zone d'ombre."
         }
       ]
     }
@@ -238,8 +382,13 @@
     },
     "pillars": {
       "eyebrow": "Pôles d'activité",
-      "headline": "Quatre expertises au cœur de notre métier",
-      "description": "Des équipes dédiées, des processus structurés et un interlocuteur unique pour piloter vos projets avec clarté et rigueur."
+      "headline": "Quatre expertises, une offre complète",
+      "description": "Chaque pôle regroupe des prestations détaillées — découvrez ci-dessous l'étendue de ce que Fortiva Services prend en charge à Genève et dans la région."
+    },
+    "catalog": {
+      "eyebrow": "Répertoire des prestations",
+      "headline": "Tout ce que Fortiva Services peut organiser pour vous",
+      "description": "Une vue complète par métier : prestations détaillées, périmètre d'intervention et liens vers nos pages Genève. Demandez un devis pour toute mission listée ci-dessous."
     },
     "complementary": {
       "eyebrow": "Prestations complémentaires",
@@ -275,6 +424,15 @@
       "headline": "Parlons de votre projet à Genève",
       "subheadline": "Déménagement, transport, nettoyage ou rénovation — décrivez votre besoin et recevez un devis gratuit. Réponse garantie sous 12 heures ouvrées."
     },
+    "whatHappensNext": {
+      "headline": "Que se passe-t-il après votre demande ?",
+      "steps": [
+        "Nous accusons réception de votre message sous 12 heures ouvrées (e-mail ou téléphone).",
+        "Nous précisons le périmètre, les accès et le calendrier — une visite peut être proposée si nécessaire.",
+        "Vous recevez un devis gratuit et détaillé, sans obligation.",
+        "À validation, nous confirmons la date d'intervention et votre interlocuteur unique."
+      ]
+    },
     "form": {
       "headline": "Demandez votre devis gratuit",
       "description": "Quelques informations suffisent pour lancer votre dossier. Notre équipe vous recontacte par e-mail ou téléphone avec une proposition claire — sans engagement.",
@@ -294,7 +452,9 @@
       "privacyConsentLabel": "J'accepte que mes données personnelles soient traitées par Fortiva Services conformément à la ",
       "privacyConsentLinkLabel": "politique de confidentialité",
       "privacyConsentSuffix": ", exclusivement pour le traitement de ma demande de contact ou de devis.",
-      "privacyConsentError": "Veuillez accepter la politique de confidentialité pour envoyer votre message."
+      "privacyConsentError": "Veuillez accepter la politique de confidentialité pour envoyer votre message.",
+      "trustNote": "Transmission sécurisée · Données utilisées uniquement pour traiter votre demande",
+      "privacyMicrocopy": "Vos informations restent confidentielles. Aucun spam, aucune revente à des tiers."
     }
   }
 }

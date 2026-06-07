@@ -5,7 +5,6 @@ import { TrustChips } from "@/components/ui/trust-chips";
 import { ButtonLink } from "@/components/ui/button";
 import { FaqSection } from "@/components/sections/faq-section";
 import { CtaSection } from "@/components/sections/cta-section";
-import { InlineCtaBand } from "@/components/sections/inline-cta-band";
 import {
   FadeIn,
   SectionReveal,
@@ -107,15 +106,6 @@ export function ZonePageView({ zone }: ZonePageViewProps) {
           </FadeIn>
         </Container>
       </SectionReveal>
-
-      <InlineCtaBand
-        headline={zone.cta.headline}
-        description={zone.cta.description}
-        primaryLabel={zone.cta.button}
-        secondaryLabel="Parler à un conseiller"
-        trustItems={site.trustChips}
-        contactHref={contactHref}
-      />
 
       {zone.faq && zone.faq.items.length > 0 && (
         <FaqSection

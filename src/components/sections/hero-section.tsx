@@ -1,5 +1,4 @@
 import { ButtonLink } from "@/components/ui/button";
-import { BrandWatermark } from "@/components/ui/brand-watermark";
 import { Container } from "@/components/layout/container";
 import { Logo } from "@/components/layout/logo";
 import { QuickContactBlock } from "@/components/sections/quick-contact-block";
@@ -36,9 +35,8 @@ export function HeroSection({
   const heroImage = getHeroImage();
 
   return (
-    <section className="relative overflow-hidden pt-20 sm:pt-24">
+    <section className="relative overflow-hidden pt-[5.5rem] sm:pt-[7.25rem]">
       <div className="premium-mesh absolute inset-0 -z-10" aria-hidden />
-      <BrandWatermark className="-right-8 top-24 sm:-right-4 sm:top-20" size="lg" />
       <HeroParallax
         src={heroImage.url}
         className="absolute inset-y-0 right-0 hidden w-[42%] lg:block"
@@ -86,6 +84,9 @@ export function HeroSection({
                   {secondaryCta}
                 </ButtonLink>
               </div>
+              <p className="mt-3 text-sm font-medium text-content-muted">
+                Réponse sous 12 h ouvrées · Genève &amp; canton · Devis sans engagement
+              </p>
             </HeroReveal>
             <HeroReveal delay={0.52}>
               <QuickContactBlock contact={contact} />

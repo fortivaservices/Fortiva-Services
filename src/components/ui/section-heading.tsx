@@ -78,7 +78,7 @@ export function PageHero({
   showLogo = false,
 }: PageHeroProps) {
   return (
-    <section className="dark-section relative border-b border-white/10 pt-20 sm:pt-24">
+    <section className="dark-section relative border-b border-white/10 pt-[5.5rem] sm:pt-[7.25rem]">
       <div className="section-padding relative !pt-10 sm:!pt-12">
         <Container size="narrow">
           {showLogo && siteName && (

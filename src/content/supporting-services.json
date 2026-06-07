@@ -1,19 +1,27 @@
 [
   {
-    "slug": "debarras",
-    "title": "Débarras",
-    "shortDescription": "Vidage et débarras de caves, greniers, bureaux et locaux commerciaux à Genève et dans la région.",
-    "icon": "box",
+    "slug": "demenagement-particuliers",
+    "title": "Déménagement particuliers",
+    "shortDescription": "Déménagement d'appartement ou de maison à Genève : emballage, transport et installation selon vos accès.",
+    "icon": "truck",
     "parentSlug": "demenagement",
     "order": 1
   },
   {
-    "slug": "manutention",
-    "title": "Manutention",
-    "shortDescription": "Manutention professionnelle pour charges lourdes, équipements et mobilier — en toute sécurité.",
-    "icon": "lift",
+    "slug": "demenagement-bureaux",
+    "title": "Déménagement bureaux",
+    "shortDescription": "Transfert de bureaux et locaux professionnels avec planification des créneaux et protection du mobilier.",
+    "icon": "truck",
     "parentSlug": "demenagement",
     "order": 2
+  },
+  {
+    "slug": "emballage-protection",
+    "title": "Emballage & protection",
+    "shortDescription": "Cartons, housses et protection du mobilier, objets fragiles et équipements avant transport.",
+    "icon": "box",
+    "parentSlug": "demenagement",
+    "order": 3
   },
   {
     "slug": "montage-demontage",
@@ -21,23 +29,63 @@
     "shortDescription": "Montage et démontage de mobilier, armoires et équipements avant ou après déménagement.",
     "icon": "tools",
     "parentSlug": "demenagement",
-    "order": 3
+    "order": 4
+  },
+  {
+    "slug": "transport-meubles",
+    "title": "Transport de meubles",
+    "shortDescription": "Déplacement ponctuel de meubles volumineux entre deux adresses à Genève et dans le canton.",
+    "icon": "truck",
+    "parentSlug": "demenagement",
+    "order": 5
+  },
+  {
+    "slug": "debarras",
+    "title": "Débarras",
+    "shortDescription": "Vidage et débarras de caves, greniers, bureaux et locaux — en lien avec déménagement ou sortie de bail.",
+    "icon": "box",
+    "parentSlug": "demenagement",
+    "order": 6
+  },
+  {
+    "slug": "manutention",
+    "title": "Manutention",
+    "shortDescription": "Manutention professionnelle pour charges lourdes, équipements et mobilier en toute sécurité.",
+    "icon": "lift",
+    "parentSlug": "demenagement",
+    "order": 7
+  },
+  {
+    "slug": "transport-marchandises-general",
+    "title": "Transport de marchandises",
+    "shortDescription": "Transport de colis, palettes et charges variées pour particuliers et entreprises.",
+    "icon": "cargo",
+    "parentSlug": "transport-marchandises",
+    "order": 8
   },
   {
     "slug": "transport-ponctuel",
-    "title": "Transport ponctuel",
+    "title": "Livraison ponctuelle",
     "shortDescription": "Livraisons et transports ponctuels pour particuliers et entreprises, selon vos créneaux.",
     "icon": "cargo",
     "parentSlug": "transport-marchandises",
-    "order": 4
+    "order": 9
+  },
+  {
+    "slug": "enlevement-meubles",
+    "title": "Enlèvement de meubles",
+    "shortDescription": "Collecte et acheminement de meubles et encombrants vers leur destination.",
+    "icon": "truck",
+    "parentSlug": "transport-marchandises",
+    "order": 10
   },
   {
     "slug": "evacuation",
     "title": "Évacuation & enlèvement",
-    "shortDescription": "Enlèvement et évacuation de matériel, encombrants et déchets encombrants en toute conformité.",
+    "shortDescription": "Enlèvement et évacuation de matériel, encombrants et contenu de locaux à vider.",
     "icon": "truck",
     "parentSlug": "transport-marchandises",
-    "order": 5
+    "order": 11
   },
   {
     "slug": "nettoyage-fin-bail",
@@ -45,6 +93,142 @@
     "shortDescription": "Remise en état complète de logements et bureaux en fin de bail, selon les exigences requises.",
     "icon": "sparkle",
     "parentSlug": "nettoyage",
-    "order": 6
+    "order": 12
+  },
+  {
+    "slug": "nettoyage-apres-travaux",
+    "title": "Nettoyage après travaux",
+    "shortDescription": "Nettoyage post-chantier : poussières, résidus et surfaces prêtes à l'usage.",
+    "icon": "sparkle",
+    "parentSlug": "nettoyage",
+    "order": 13
+  },
+  {
+    "slug": "nettoyage-fin-chantier",
+    "title": "Nettoyage de fin de chantier",
+    "shortDescription": "Finition après rénovation ou travaux, sols et surfaces traités en profondeur.",
+    "icon": "sparkle",
+    "parentSlug": "nettoyage",
+    "order": 14
+  },
+  {
+    "slug": "nettoyage-residentiel",
+    "title": "Nettoyage résidentiel",
+    "shortDescription": "Intervention ponctuelle ou périodique pour appartements et maisons à Genève.",
+    "icon": "sparkle",
+    "parentSlug": "nettoyage",
+    "order": 15
+  },
+  {
+    "slug": "nettoyage-commercial",
+    "title": "Nettoyage commercial & bureaux",
+    "shortDescription": "Entretien de bureaux, commerces et locaux professionnels, régulier ou ponctuel.",
+    "icon": "sparkle",
+    "parentSlug": "nettoyage",
+    "order": 16
+  },
+  {
+    "slug": "nettoyage-vitres",
+    "title": "Nettoyage de vitres",
+    "shortDescription": "Vitres intérieures et surfaces vitrées, selon accès et hauteur du local.",
+    "icon": "sparkle",
+    "parentSlug": "nettoyage",
+    "order": 17
+  },
+  {
+    "slug": "parties-communes",
+    "title": "Parties communes",
+    "shortDescription": "Hall, cages d'escalier et espaces partagés pour copropriétés et régies.",
+    "icon": "sparkle",
+    "parentSlug": "nettoyage",
+    "order": 18
+  },
+  {
+    "slug": "remise-en-etat-locative-nettoyage",
+    "title": "Remise en état locative",
+    "shortDescription": "Préparation complète du logement avant relocation ou état des lieux.",
+    "icon": "sparkle",
+    "parentSlug": "nettoyage",
+    "order": 19
+  },
+  {
+    "slug": "entretien-ponctuel",
+    "title": "Entretien ponctuel",
+    "shortDescription": "Intervention ciblée sur demande, pour un besoin précis ou une échéance définie.",
+    "icon": "sparkle",
+    "parentSlug": "nettoyage",
+    "order": 20
+  },
+  {
+    "slug": "renovation-interieure",
+    "title": "Rénovation intérieure",
+    "shortDescription": "Travaux de rénovation en intérieur pour logements, bureaux et locaux professionnels.",
+    "icon": "tools",
+    "parentSlug": "renovation",
+    "order": 21
+  },
+  {
+    "slug": "renovation-exterieure-facades",
+    "title": "Rénovation extérieure & façades",
+    "shortDescription": "Ravalement ciblé, entretien de façades et travaux extérieurs selon faisabilité.",
+    "icon": "tools",
+    "parentSlug": "renovation",
+    "order": 22
+  },
+  {
+    "slug": "rafraichissement-interieur",
+    "title": "Rafraîchissement maison & appartement",
+    "shortDescription": "Remise à niveau esthétique avant location, reprise ou modernisation du logement.",
+    "icon": "tools",
+    "parentSlug": "renovation",
+    "order": 23
+  },
+  {
+    "slug": "murs-plafonds",
+    "title": "Murs et plafonds",
+    "shortDescription": "Préparation des supports, rebouchage et traitement des surfaces avant finition.",
+    "icon": "tools",
+    "parentSlug": "renovation",
+    "order": 24
+  },
+  {
+    "slug": "peinture-interieure",
+    "title": "Peinture intérieure",
+    "shortDescription": "Peinture de murs et plafonds avec préparation des supports et finitions soignées.",
+    "icon": "tools",
+    "parentSlug": "renovation",
+    "order": 25
+  },
+  {
+    "slug": "remise-en-etat-locative-travaux",
+    "title": "Remise en état locative",
+    "shortDescription": "Travaux de remise en état entre deux locataires ou avant mise en location.",
+    "icon": "tools",
+    "parentSlug": "renovation",
+    "order": 26
+  },
+  {
+    "slug": "finitions-retouches",
+    "title": "Finitions & retouches",
+    "shortDescription": "Derniers détails, harmonisation des surfaces et reprises avant livraison.",
+    "icon": "tools",
+    "parentSlug": "renovation",
+    "order": 27
+  },
+  {
+    "slug": "travaux-renovation",
+    "title": "Travaux de rénovation",
+    "shortDescription": "Travaux ciblés de rénovation et réparations dans le cadre d'un projet structuré.",
+    "icon": "tools",
+    "parentSlug": "renovation",
+    "order": 28
+  },
+  {
+    "slug": "reparations-interieures",
+    "title": "Réparations ciblées",
+    "shortDescription": "Interventions de réparation intérieure intégrées à un projet de remise en état.",
+    "icon": "tools",
+    "parentSlug": "renovation",
+    "order": 29
   }
 ]

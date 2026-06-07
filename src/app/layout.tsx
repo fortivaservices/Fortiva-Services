@@ -58,11 +58,16 @@ export default function RootLayout({
         <Header
           siteName={site.name}
           navigation={site.navigation}
-          ctaLabel={site.cta.primary}
+          ctaLabel={site.cta.nav}
+          contact={site.contact}
+          officialSite={site.officialSite}
+          serviceAreaLabel={site.serviceArea.base}
         />
         <main className="flex-1">{children}</main>
         <Footer
           siteName={site.name}
+          officialSite={site.officialSite}
+          siteUrl={site.url}
           footerTagline={site.footerTagline}
           navigation={site.navigation}
           serviceLinks={serviceLinks}

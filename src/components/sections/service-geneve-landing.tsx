@@ -6,13 +6,15 @@ import { ButtonLink } from "@/components/ui/button";
 import { ServiceHeroImage } from "@/components/sections/service-hero-image";
 import { FaqSection } from "@/components/sections/faq-section";
 import { CtaSection } from "@/components/sections/cta-section";
-import { InlineCtaBand } from "@/components/sections/inline-cta-band";
+import { ServiceScopeSection } from "@/components/sections/service-scope-section";
 import {
   FadeIn,
   SectionReveal,
   StaggerContainer,
   StaggerItem,
 } from "@/components/ui/motion";
+import { ServiceUseCasesSection } from "@/components/sections/service-use-cases-section";
+import { getCatalogPillarBySlug } from "@/lib/service-catalog";
 import { getSiteContent } from "@/lib/content";
 import type { ServiceGeneveLanding } from "@/types";
 
@@ -22,6 +24,7 @@ interface ServiceGeneveLandingPageProps {
 
 export function ServiceGeneveLandingPage({ landing }: ServiceGeneveLandingPageProps) {
   const site = getSiteContent();
+  const catalog = getCatalogPillarBySlug(landing.relatedServiceSlug);
   const contactHref = `/contact?service=${landing.contactServiceParam}`;
 
   return (
@@ -38,19 +41,15 @@ export function ServiceGeneveLandingPage({ landing }: ServiceGeneveLandingPagePr
           </ButtonLink>
           <ButtonLink
             href={`/services/${landing.relatedServiceSlug}`}
-            variant="outline"
+            variant="outline-inverse"
             size="lg"
-            className="border-white/30 text-content-inverse hover:bg-white/10"
           >
             Voir la fiche service
           </ButtonLink>
         </div>
       </PageHero>
 
-      <ServiceHeroImage
-        slug={landing.relatedServiceSlug}
-        title={landing.title}
-      />
+      <ServiceHeroImage slug={landing.relatedServiceSlug} title={landing.title} />
 
       <SectionReveal className="section-padding">
         <Container size="narrow">
@@ -65,7 +64,7 @@ export function ServiceGeneveLandingPage({ landing }: ServiceGeneveLandingPagePr
         </Container>
       </SectionReveal>
 
-      <SectionReveal className="section-padding bg-brand-primary/[0.03]">
+      <SectionReveal className="section-padding border-y border-surface-border bg-surface-elevated">
         <Container size="narrow">
           <FadeIn>
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-brand-accent">
@@ -75,33 +74,35 @@ export function ServiceGeneveLandingPage({ landing }: ServiceGeneveLandingPagePr
               {landing.benefits.headline}
             </h2>
           </FadeIn>
-          <StaggerContainer className="mt-12 grid gap-6 sm:grid-cols-2">
+          <ul className="mt-10 space-y-8">
             {landing.benefits.items.map((item) => (
-              <StaggerItem
-                key={item.title}
-                className="rounded-2xl border border-surface-border bg-surface-elevated p-6 shadow-soft sm:p-7"
-              >
-                <div className="pillar-accent mb-4" />
-                <h3 className="font-display text-xl font-semibold text-brand-primary">
-                  {item.title}
-                </h3>
-                <p className="mt-3 text-base leading-relaxed text-content-muted">
-                  {item.description}
-                </p>
-              </StaggerItem>
+              <FadeIn key={item.title}>
+                <li className="border-l-2 border-brand-accent/40 pl-6 sm:pl-8">
+                  <h3 className="font-display text-xl font-semibold text-brand-primary">
+                    {item.title}
+                  </h3>
+                  <p className="mt-2 max-w-2xl text-base leading-relaxed text-content-muted">
+                    {item.description}
+                  </p>
+                </li>
+              </FadeIn>
             ))}
-          </StaggerContainer>
+          </ul>
         </Container>
       </SectionReveal>
 
-      <InlineCtaBand
-        headline={site.home.inlineCta.headline}
-        description={landing.cta.description}
-        primaryLabel={landing.cta.button}
-        secondaryLabel="Parler à un conseiller"
-        trustItems={site.trustChips}
-        contactHref={contactHref}
-      />
+      {catalog && (
+        <>
+          <ServiceScopeSection
+            subservices={catalog.subservices}
+            inclusions={catalog.inclusions}
+          />
+          <ServiceUseCasesSection
+            useCases={catalog.useCases}
+            clientTypes={catalog.clientTypes}
+          />
+        </>
+      )}
 
       <SectionReveal className="section-padding">
         <Container size="narrow">
@@ -113,20 +114,20 @@ export function ServiceGeneveLandingPage({ landing }: ServiceGeneveLandingPagePr
               {landing.process.headline}
             </h2>
           </FadeIn>
-          <StaggerContainer className="mt-12 space-y-8">
+          <StaggerContainer className="mt-10 space-y-7">
             {landing.process.steps.map((step) => (
               <StaggerItem
                 key={step.step}
-                className="flex gap-6 border-l-2 border-brand-accent/35 pl-8"
+                className="flex gap-5 border-l-2 border-brand-blue/25 pl-6 sm:gap-6 sm:pl-8"
               >
-                <span className="font-display text-3xl font-bold text-brand-accent/45">
+                <span className="font-display text-2xl font-bold text-brand-blue/35 sm:text-3xl">
                   {step.step}
                 </span>
                 <div>
-                  <h3 className="font-display text-xl font-semibold text-content">
+                  <h3 className="font-display text-lg font-semibold text-content sm:text-xl">
                     {step.title}
                   </h3>
-                  <p className="mt-2 leading-relaxed text-content-muted">
+                  <p className="mt-1.5 leading-relaxed text-content-muted">
                     {step.description}
                   </p>
                 </div>
@@ -150,13 +151,10 @@ export function ServiceGeneveLandingPage({ landing }: ServiceGeneveLandingPagePr
         href={contactHref}
       />
 
-      <section className="border-t border-surface-border bg-surface-muted/40 py-12">
+      <section className="border-t border-surface-border bg-surface-muted/40 py-10">
         <Container size="narrow">
-          <p className="text-center text-sm font-semibold uppercase tracking-[0.14em] text-brand-accent">
-            Pages utiles
-          </p>
           <nav
-            className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-3 text-base"
+            className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm"
             aria-label="Liens connexes"
           >
             {landing.relatedPages.map((link) => (

@@ -3,10 +3,12 @@ import { Container } from "@/components/layout/container";
 import { Logo } from "@/components/layout/logo";
 import { DarkSection } from "@/components/ui/dark-section";
 import { formatCopyright } from "@/lib/utils";
-import type { ContactInfo, NavItem, ServiceArea, SiteLegal } from "@/types";
+import type { ContactInfo, NavItem, OfficialSite, ServiceArea, SiteLegal } from "@/types";
 
 interface FooterProps {
   siteName: string;
+  officialSite: OfficialSite;
+  siteUrl: string;
   footerTagline: string;
   navigation: NavItem[];
   serviceLinks: Array<{ label: string; href: string }>;
@@ -24,6 +26,8 @@ interface FooterProps {
 
 export function Footer({
   siteName,
+  officialSite,
+  siteUrl,
   footerTagline,
   navigation,
   serviceLinks,
@@ -41,7 +45,16 @@ export function Footer({
             <Link href="/" className="inline-block" aria-label={`${siteName} — Accueil`}>
               <Logo siteName={siteName} layout="footer" />
             </Link>
-            <p className="mt-6 max-w-sm text-base leading-relaxed text-content-inverse-muted">
+            <p className="mt-5 text-sm font-medium tracking-wide text-content-inverse-muted">
+              {officialSite.label} ·{" "}
+              <a
+                href={siteUrl}
+                className="text-content-inverse transition-colors duration-200 hover:text-brand-accent-light"
+              >
+                {officialSite.domain}
+              </a>
+            </p>
+            <p className="mt-5 max-w-sm text-base leading-relaxed text-content-inverse-muted">
               {footerTagline}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-content-inverse-subtle">
@@ -126,6 +139,7 @@ export function Footer({
                   </a>
                 </li>
                 <li className="text-content-inverse-muted">{contact.address}</li>
+                <li className="text-sm text-content-inverse-subtle">{contact.hours}</li>
                 <li className="text-sm leading-relaxed text-content-inverse-subtle">
                   {contact.responseTime}
                 </li>
